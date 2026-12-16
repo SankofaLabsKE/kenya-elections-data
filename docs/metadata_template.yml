@@ -1,0 +1,22 @@
+# Copy this file next to your data file and name it <datafile>.meta.yml
+# Example: results_county.csv  ->  results_county.csv.meta.yml
+title: ""                      # e.g. "2022 Presidential Results by County"
+election_year: 2022
+election_type: presidential    # presidential | senate | governor | national_assembly | woman_rep | mca | by_election | referendum
+geographic_level: county       # national | county | constituency | ward | polling_station
+boundary_version: ""           # e.g. "2013-onwards (47 counties, 290 constituencies)"
+status: final                  # provisional | final | gazetted
+source:
+  name: ""                     # e.g. IEBC
+  document: ""                 # e.g. "Form 34C", "Gazette Notice No. ..."
+  url: ""
+  accessed_on: 2026-01-01
+  source_license: ""           # "public record", "CC BY", or "unknown"
+original_format: ""            # PDF | Excel | CSV | HTML | scanned image
+processing:                    # plain-language list of what you did
+  - ""
+transformations_script: ""     # path, e.g. scripts/clean_2022_presidential.py
+checksum_sha256: ""            # sha256sum <datafile>
+known_issues: ""               # gaps, rounding, missing rows, doubts
+contributor: ""                # GitHub handle
+date_contributed: 2026-01-01

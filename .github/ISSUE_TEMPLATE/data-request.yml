@@ -1,0 +1,37 @@
+name: Data contribution / request
+description: Propose adding a dataset (or ask for one to be collected)
+labels: ["data", "needs-triage"]
+body:
+  - type: input
+    id: election
+    attributes:
+      label: Election year and type
+      placeholder: "2017 governor"
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Geographic level
+      options: [national, county, constituency, ward, polling_station]
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (name and URL)
+      placeholder: "IEBC, https://..."
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who will do the work?
+      options: ["I will (assign me)", "Anyone can pick this up"]
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Format, licensing, and known issues
+      description: PDF or Excel? Any restrictions on reuse? Anything missing?

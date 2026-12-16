@@ -1,0 +1,25 @@
+name: Data error
+description: Report a wrong or inconsistent number in the data
+labels: ["data-error"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File path
+      placeholder: "data/processed/2022/presidential/results_county.csv"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Give the row, the value in our data, and what you think it should be.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Link or reference to the original source showing the correct value.
+    validations:
+      required: true
