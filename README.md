@@ -17,18 +17,18 @@ This project aims to:
 
 Early stage. We are building the reference data and collecting the first datasets. See the [roadmap](../../issues) and the coverage table below.
 
-| Election | Presidential | Parliamentary | Governor / Senate | Ward (MCA) | Status |
-|----------|:-----------:|:-------------:|:-----------------:|:----------:|--------|
-| 2022     | ⬜ | ⬜ | ✅ | ⬜ | Not started |
-| 2017 (incl. repeat) | ⬜ | ⬜ | ⬜ | ⬜ | Not started |
-| 2013     | ⬜ | ⬜ | ⬜ | ⬜ | Not started |
-| 2007     | ⬜ | ⬜ | n/a | n/a | Not started |
-| 2002     | ⬜ | ⬜ | n/a | n/a | Not started |
-| 1997     | ⬜ | ⬜ | n/a | n/a | Not started |
-| 1992     | ⬜ | ⬜ | n/a | n/a | Not started |
-| Referendums (2005, 2010) | ⬜ | n/a | n/a | n/a | Not started |
+| Election | President | Governor | Senator | MP (National Assembly) | Woman Rep | MCA (Ward) | Status |
+|----------|:---------:|:--------:|:-------:|:----------------------:|:---------:|:----------:|--------|
+| 2022     | ⬜ | ✅ | ⬜ | ⬜ | ✅ | ⬜ | In progress |
+| 2017 (incl. repeat presidential) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Not started |
+| 2013     | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Not started |
+| 2007     | ⬜ | n/a | n/a | ⬜ | n/a | n/a | Not started |
+| 2002     | ⬜ | n/a | n/a | ⬜ | n/a | n/a | Not started |
+| 1997     | ⬜ | n/a | n/a | ⬜ | n/a | n/a | Not started |
+| 1992     | ⬜ | n/a | n/a | ⬜ | n/a | n/a | Not started |
+| Referendums (2005, 2010) | ⬜ | n/a | n/a | n/a | n/a | n/a | Not started |
 
-⬜ not started  🟨 in progress  ✅ complete
+⬜ not started  🟨 in progress  ✅ complete  n/a not applicable (position did not exist)
 
 ## Repository structure
 
