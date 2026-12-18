@@ -19,7 +19,7 @@ Early stage. We are building the reference data and collecting the first dataset
 
 | Election | Presidential | Parliamentary | Governor / Senate | Ward (MCA) | Status |
 |----------|:-----------:|:-------------:|:-----------------:|:----------:|--------|
-| 2022     | ⬜ | ⬜ | ⬜ | ⬜ | Not started |
+| 2022     | ⬜ | ⬜ | ✅ | ⬜ | Not started |
 | 2017 (incl. repeat) | ⬜ | ⬜ | ⬜ | ⬜ | Not started |
 | 2013     | ⬜ | ⬜ | ⬜ | ⬜ | Not started |
 | 2007     | ⬜ | ⬜ | n/a | n/a | Not started |
