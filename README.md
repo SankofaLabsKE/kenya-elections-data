@@ -19,7 +19,7 @@ Early stage. We are building the reference data and collecting the first dataset
 
 | Election | President | Governor | Senator | MP (National Assembly) | Woman Rep | MCA (Ward) | Status |
 |----------|:---------:|:--------:|:-------:|:----------------------:|:---------:|:----------:|--------|
-| 2022     | ⬜ | ✅ | ⬜ | ✅  | ✅ | ⬜ | In progress |
+| 2022     | ⬜ | ✅ | ✅ | ✅  | ✅ | ✅ | In progress |
 | 2017 (incl. repeat presidential) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Not started |
 | 2013     | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | Not started |
 | 2007     | ⬜ | n/a | n/a | ⬜ | n/a | n/a | Not started |
