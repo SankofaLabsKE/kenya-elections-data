@@ -1,0 +1,1451 @@
+﻿county_code,county_name,constituency_code,constituency_name,ward_code,ward_name,surname,other_names,party,party_abbrev,votes,status,party_as_printed
+001,Mombasa,001,Changamwe,0001,Port Reitz,Makarani,Fadhili Mwalimu,Orange Democratic Movement,ODM,3418,Elected,Orange Democratic Movement
+001,Mombasa,001,Changamwe,0002,Kipevu,Nyache,Leila Mughazo,Orange Democratic Movement,ODM,2258,Elected,Orange Democratic Movement
+001,Mombasa,001,Changamwe,0003,Airport,Omondi,Ibrahim Oyugi,Independent,IND,3181,Elected,Independent
+001,Mombasa,001,Changamwe,0004,Changamwe,Ogutu,Benard Ochieng,Orange Democratic Movement,ODM,3099,Elected,Orange Democratic Movement
+001,Mombasa,001,Changamwe,0005,Chaani,Makanga,Frankline Mbega,Independent,IND,3363,Elected,Independent
+001,Mombasa,002,Jomvu,0006,Jomvu Kuu,Mose,Joshua Ong’au,Orange Democratic Movement,ODM,2914,Elected,Orange Democratic Movement
+001,Mombasa,002,Jomvu,0007,Miritini,Baya,Kibwana Swaleh,Orange Democratic Movement,ODM,2992,Elected,Orange Democratic Movement
+001,Mombasa,002,Jomvu,0008,Mikindani,Madialo,Jacktone Oluoch,Orange Democratic Movement,ODM,6988,Elected,Orange Democratic Movement
+001,Mombasa,003,Kisauni,0009,Mjambere,Juma,Amriya Boy,Orange Democratic Movement,ODM,2736,Elected,Orange Democratic Movement
+001,Mombasa,003,Kisauni,0010,Junda,Kai,Silvester Tsuma,United Democratic Alliance,UDA,2743,Elected,United Democratic Alliance
+001,Mombasa,003,Kisauni,0011,Bamburi,Mbelle,Patrick Mwavula,Orange Democratic Movement,ODM,2795,Elected,Orange Democratic Movement
+001,Mombasa,003,Kisauni,0012,Mwakirunge,Khamis,Mwinyi Mtoto,Wiper Democratic Movement,WDM,1374,Elected,Wiper Democratic Movement
+001,Mombasa,003,Kisauni,0013,Mtopanga,Matsaki,Morgan Ndapatani,United Democratic Alliance,UDA,2478,Elected,United Democratic Alliance
+001,Mombasa,003,Kisauni,0014,Magogoni,Mohamed,Hassan Ulher,Orange Democratic Movement,ODM,2331,Elected,Orange Democratic Movement
+001,Mombasa,003,Kisauni,0015,Shanzu,Katana,Allen Rodgers,Orange Democratic Movement,ODM,4140,Elected,Orange Democratic Movement
+001,Mombasa,004,Nyali,0016,Freretown,Salim,Maryam Sharif,Orange Democratic Movement,ODM,4534,Elected,Orange Democratic Movement
+001,Mombasa,004,Nyali,0017,Ziwa La Ng’ombe,Athuman,Hamisi Nyota,Orange Democratic Movement,ODM,3497,Elected,Orange Democratic Movement
+001,Mombasa,004,Nyali,0018,Mkomani,Murimi,Eliud Kimari,Orange Democratic Movement,ODM,3846,Elected,Orange Democratic Movement
+001,Mombasa,004,Nyali,0019,Kongowea,Muigai,Samwel Mwaura,United Democratic Alliance,UDA,5064,Elected,United Democratic Allance
+001,Mombasa,004,Nyali,0020,Kadzandani,Mote,Fatuma Swaleh,Orange Democratic Movement,ODM,2957,Elected,Orange Democratic Movement
+001,Mombasa,005,Likoni,0021,Mtongwe,Kimuswa,Nusura Mwinyi,Orange Democratic Movement,ODM,2142,Elected,Orange Democratic Movement
+001,Mombasa,005,Likoni,0022,Shika Adabu,Kambi,Mwalimu Juma,Orange Democratic Movement,ODM,2682,Elected,Orange Democratic Movement
+001,Mombasa,005,Likoni,0023,Bofu,Manuari,Juma Seif,Orange Democratic Movement,ODM,2726,Elected,Orange Democratic Movement
+001,Mombasa,005,Likoni,0024,Likoni,Mwamwiri,Athman Rama,Orange Democratic Movement,ODM,1653,Elected,Orange Democratic Movement
+001,Mombasa,005,Likoni,0025,Timbwani,Mbaya,Hamisi Salim,Orange Democratic Movement,ODM,4954,Elected,Orange Democratic Movement
+001,Mombasa,006,Mvita,0026,Mji Wa Kale,Hussein,Abdirahman Abdikadir,Orange Democratic Movement,ODM,3952,Elected,Orange Democratic Movement
+001,Mombasa,006,Mvita,0027,Tudor,Baloo,Samir Gulamabbass,United Democratic Alliance,UDA,4587,Elected,United Democratic Alliance
+001,Mombasa,006,Mvita,0028,Tononoka,Sharif,Ali Omar,Orange Democratic Movement,ODM,2963,Elected,Orange Democratic Movement
+001,Mombasa,006,Mvita,0029,Shimanzi/Ganjoni,Mumba,Prischilla Mema,Orange Democratic Movement,ODM,3644,Elected,Orange Democratic Movement
+001,Mombasa,006,Mvita,0030,Majengo,Khamis,Ahmed Khamis Salim,Orange Democratic Movement,ODM,5070,Elected,Orange Democratic Movement
+002,Kwale,007,Msambweni,0031,Gombato Bongwe,Mwachaunga,Tumaini Kassim,United Democratic Alliance,UDA,3709,Elected,United Democratic Alliance
+002,Kwale,007,Msambweni,0032,Ukunda,Kitengele,Omari Hamisi,Orange Democratic Movement,ODM,4060,Elected,Orange Democratic Movement
+002,Kwale,007,Msambweni,0033,Kinondo,Maone,Juma Athumani,Jubilee Party,JP,2805,Elected,Jubilee Party
+002,Kwale,007,Msambweni,0034,Ramisi,Mwajirani,Hanifa Badi,Orange Democratic Movement,ODM,3800,Elected,Orange Democratic Movement
+002,Kwale,008,Lungalunga,0035,Pongwe Kikoneni,Mwaduga,Omar Bakari,United Democratic Alliance,UDA,2982,Elected,United Democratic Alliance
+002,Kwale,008,Lungalunga,0036,Dzombo,Chimakotsuma,Douglas,United Democratic Alliance,UDA,3242,Elected,United Democratic Alliance
+002,Kwale,008,Lungalunga,0037,Mwereni,Beny,Manza Beja,Pamoja African Alliance,PAA,2464,Elected,Pamoja African Alliance
+002,Kwale,008,Lungalunga,0038,Vanga,Mubwana,Yusufu Hassan,United Party of Independent Alliance,UPIA,1886,Elected,United Party of Independent Alliance
+002,Kwale,009,Matuga,0039,Tsimba Golini,Mwachuo,Mwaboza Omar,Independent,IND,2996,Elected,Independent
+002,Kwale,009,Matuga,0040,Waa,Mawafujo,Said Hamisi,Shirikisho Party of Kenya,SPK,2162,Elected,Shirikisho Party of Kenya
+002,Kwale,009,Matuga,0041,Tiwi,Mwachimvyomo,Juma Ali,Kenya African Democratic Union-Asili,KADU ASILI,1699,Elected,Kenya African Democratic Union-Asili
+002,Kwale,009,Matuga,0042,Kubo South,Mwolovu,Andrew Mulei,Pamoja African Alliance,PAA,1977,Elected,Pamoja African Alliance
+002,Kwale,009,Matuga,0043,Mkongani,Sengaza,Yusuf,United Democratic Movement,UDM,4192,Elected,United Democratic Movement
+002,Kwale,010,Kinango,0044,Ndavaya,Mwauchi,Ali Bedzame,Orange Democratic Movement,ODM,2578,Elected,Orange Democratic Movement
+002,Kwale,010,Kinango,0045,Puma,Ngome,James Dawah,Pamoja African Alliance,PAA,2247,Elected,Pamoja African Alliance
+002,Kwale,010,Kinango,0046,Kinango,Masyuki,Richard Itambo,United Democratic Alliance,UDA,1547,Elected,United Democratic Alliance
+002,Kwale,010,Kinango,0047,Mackinnon Road,Mwanyae,Mwagawary Mwasoko,Orange Democratic Movement,ODM,2300,Elected,Orange Democratic Movement
+002,Kwale,010,Kinango,0048,Chengoni Samburu,Shede,John Mwatela,Pamoja African Alliance,PAA,2687,Elected,Pamoja African Alliance
+002,Kwale,010,Kinango,0049,Mwavumbo,Kombo,Hamisi Mkaha,United Democratic Alliance,UDA,2000,Elected,United Democratic Alliance
+002,Kwale,010,Kinango,0050,Kasemeni,Safari,Victor Nyanje,Orange Democratic Movement,ODM,2883,Elected,Orange Democratic Movement
+003,Kilifi,011,Kilifi North,0051,Tezo,Chengo,Thomas Mumba,Pamoja African Alliance,PAA,1887,Elected,Pamoja African Aliance
+003,Kilifi,011,Kilifi North,0052,Sokoni,Katana,Ray Maro,Orange Democratic Movement,ODM,3099,Elected,Orange Democratic Movement
+003,Kilifi,011,Kilifi North,0053,Kibarani,Kea,Moses Furaha,Orange Democratic Movement,ODM,2010,Elected,Orange Democratic Movement
+003,Kilifi,011,Kilifi North,0054,Dabaso,Kombe,Emmanuel Changawa,United Democratic Alliance,UDA,2031,Elected,United Democratic Alliance
+003,Kilifi,011,Kilifi North,0055,Matsangoni,Said,Hassan Mohamed,Pamoja African Alliance,PAA,2059,Elected,Pamoja African Alliance
+003,Kilifi,011,Kilifi North,0056,Watamu,Athman,Ibrahim Abdi,Orange Democratic Movement,ODM,2155,Elected,Orange Democratic Movement
+003,Kilifi,011,Kilifi North,0057,Mnarani,Thoya,Juma Chengo,Independent,IND,2427,Elected,Independent
+003,Kilifi,012,Kilifi South,0058,Junju,Iddi,Said Juma,Orange Democratic Movement,ODM,2507,Elected,Orange Democratic Movement
+003,Kilifi,012,Kilifi South,0059,Mwarakaya,Mkadi,Stallone Humphrey,Orange Democratic Movement,ODM,3304,Elected,Orange Democratic Movement
+003,Kilifi,012,Kilifi South,0060,Shimo La Tewa,Ndundi,Haron Tete,Orange Democratic Movement,ODM,5789,Elected,Orange Democratic Movement
+003,Kilifi,012,Kilifi South,0061,Chasimba,Mbura,Ronald Kazungu,Orange Democratic Movement,ODM,3287,Elected,Orange Democratic Movement
+003,Kilifi,012,Kilifi South,0062,Mtepeni,Kahindi,Brown Safari,Orange Democratic Movement,ODM,2257,Elected,Orange Democratic Movement
+003,Kilifi,013,Kaloleni,0063,Mariakani,Musyoki,Martha Koki,Orange Democratic Movement,ODM,3176,Elected,Orange Democratic Movement
+003,Kilifi,013,Kaloleni,0064,Kayafungo,Sidi,Agnes,Amani National Congress,ANC,2049,Elected,Amani National Congress
+003,Kilifi,013,Kaloleni,0065,Kaloleni,Fondo,Jonathan Birya,Orange Democratic Movement,ODM,4148,Elected,Orange Democratic Movement
+003,Kilifi,013,Kaloleni,0066,Mwanamwinga,Ziro,Edward Kazungu,Independent,IND,1704,Elected,Independent
+003,Kilifi,014,Rabai,0067,Mwawesa,Ngome,Kalama Mumba,Shirikisho Party,SPK,738,Elected,Shirikisho Party
+003,Kilifi,014,Rabai,0068,Ruruma,Kombo,Naphtali Nyae,Jubilee Party,JP,2487,Elected,Jubilee Party
+003,Kilifi,014,Rabai,0069,Kambe/Ribe,Kubo,Morgan Mwagawe,United Democratic Alliance,UDA,2924,Elected,United Democratic Alliance
+003,Kilifi,014,Rabai,0070,Rabai/Kisurutini,Mwadena,Cantona Mae,Orange Democratic Movement,ODM,2738,Elected,Orange Democratic Movement
+003,Kilifi,015,Ganze,0071,Ganze,Maneno,Benson Karisa Ngirani,Orange Democratic Movement,ODM,3380,Elected,Orange Democratic Movement
+003,Kilifi,015,Ganze,0072,Bamba,Kadhengi,Mwambire Mohamed,Pamoja African Alliance,PAA,4971,Elected,Pamoja African Alliance
+003,Kilifi,015,Ganze,0073,Jaribuni,Shehe,Peter Safari,United Democratic Alliance,UDA,3121,Elected,United Democratic Alliance
+003,Kilifi,015,Ganze,0074,Sokoke,Mweni,Harrison Taura,Pamoja African Alliance,PAA,3837,Elected,Pamoja African Alliance
+003,Kilifi,016,Malindi,0075,Jilore,Jambo,Hamisi Mumbo,Orange Democratic Movement,ODM,1945,Elected,Orange Democratic Movement
+003,Kilifi,016,Malindi,0076,Kakuyuni,Hinzano,Morris Kitsao,United Democratic Alliance,UDA,1568,Elected,United Democratic Alliance
+003,Kilifi,016,Malindi,0077,Ganda,Wanje,Oscar Iha,Orange Democratic Movement,ODM,2999,Elected,Orange Democratic Movement
+003,Kilifi,016,Malindi,0078,Malindi Town,Ogelo,Rashid Odhiambo,Orange Democratic Movement,ODM,5029,Elected,Orange Democratic Movement
+003,Kilifi,016,Malindi,0079,Shella,Mohamed,Twaher Abdulkarim,Orange Democratic Movement,ODM,3224,Elected,Orange Democratic Movement
+003,Kilifi,017,Magarini,0080,Marafa,Baya,Emmanuel Karisa,Orange Democratic Movement,ODM,2851,Elected,Orange Democratic Movement
+003,Kilifi,017,Magarini,0081,Magarini,Kitsao,Paul Charo,Independent,IND,2432,Elected,Independent
+003,Kilifi,017,Magarini,0082,Gongoni,Mwaro,Baya Stephen,Independent,IND,3040,Elected,Independent
+003,Kilifi,017,Magarini,0083,Adu,Kahindi,Samson Zia,Pamoja African Alliance,PAA,1826,Elected,Pamoja African Alliance
+003,Kilifi,017,Magarini,0084,Garashi,Fondo,Theophilus Kalama,United Democratic Alliance,UDA,2080,Elected,United Democratic Alliance
+003,Kilifi,017,Magarini,0085,Sabaki,Baraka,Rose Benson,Pamoja African Alliance,PAA,2034,Elected,Pamoja African Alliance
+004,Tana River,018,Garsen,0086,Kipini East,Mohamed,Athman Abubakar,United Democratic Alliance,UDA,1602,Elected,Orange ic Alliance
+004,Tana River,018,Garsen,0087,Garsen South,Raha,Roda Katisha,Orange Democratic Movement,ODM,2025,Elected,Orange Democratic Movement
+004,Tana River,018,Garsen,0088,Kipini West,Wario,Musa Shora,United Democratic Alliance,UDA,1633,Elected,United Democratic Alliance
+004,Tana River,018,Garsen,0089,Garsen Central,Dela,Masha Boru,United Democratic Alliance,UDA,2123,Elected,United Democratic Alliance
+004,Tana River,018,Garsen,0090,Garsen West,Ahmed,Gabo Mahmud,United Party of Independent Alliance,UPIA,2474,Elected,United Party of Independent Alliance
+004,Tana River,018,Garsen,0091,Garsen North,Semi,Dumba Eliza,Forum for Restoration of Democracy - Kenya,FORD-K,2224,Elected,Forum for Restoration of Democracy -Kenya
+004,Tana River,019,Galole,0092,Kinakomba,Hamid,Salim Babusa,Orange Democratic Movement,ODM,1558,Elected,Orange Democratic Movement
+004,Tana River,019,Galole,0093,Mikinduni,Samwel,Paul Maro,Orange Democratic Movement,ODM,1146,Elected,Orange Democratic Movement
+004,Tana River,019,Galole,0094,Chewani,Iddi,Hamisi Deye,United Democratic Alliance,UDA,2732,Elected,United Democratic Alliance
+004,Tana River,019,Galole,0095,Wayu,Jarso,Maka Baru,Kenya African National Union,KANU,1684,Elected,Kenya African National Union
+004,Tana River,020,Bura,0096,Chewele,Bile,Yusuf Abdi,Democratic Party of Kenya,DP,2158,Elected,Democratic Party of Kenya
+004,Tana River,020,Bura,0097,Hirimani,Kodobo,Ismael Bodha,Kenya Africa National Union,KANU,2769,Elected,Kenya Africa National Union
+004,Tana River,020,Bura,0098,Bangale,Farah,Jidril Mahamud,United Party of Independent Alliance,UPIA,2142,Elected,United Party of Independent Alliance
+004,Tana River,020,Bura,0099,Sala,Barrow,Mohamud Ali,Wiper Democratic Movement,WDM,144,Elected,Wiper Democratic Movement
+004,Tana River,020,Bura,0100,Madogo,Dido,Ali Juma,Wiper Democratic Movement,WDM,2230,Elected,Wiper Democratic Movement
+005,Lamu,021,Lamu East,0101,Faza,Abubakar,Mohamed Aboud,Forum for Restoration of Democracy - Kenya,FORD-K,4006,Elected,Forum for Restoration of Democracy -Kenya
+005,Lamu,021,Lamu East,0102,Kiunga,Bwana,Bwana Mohamed,United Party of Independent Alliance,UPIA,1843,Elected,United Party of Independent Alliance
+005,Lamu,021,Lamu East,0103,Basuba,Barisa,Deko Bana,Orange Democratic Movement,ODM,363,Elected,Orange Democratic Movement
+005,Lamu,022,Lamu West,0104,Shella,Mbarak,Azhar Ali,Orange Democratic Movement,ODM,1134,Elected,Orange Democratic Movement
+005,Lamu,022,Lamu West,0105,Mkomani,Shekhuna,Shekhuna Abbas,Amani National Congress,ANC,2347,Elected,Amani National Congress
+005,Lamu,022,Lamu West,0106,Hindi,Kariuki,James Njaaga,Safina,SAFINA,1270,Elected,Safina
+005,Lamu,022,Lamu West,0107,Mkunumbi,Njuguna,Paul Kimani,Safina,SAFINA,995,Elected,Safina
+005,Lamu,022,Lamu West,0108,Hongwe,Gitonga,John Mburu,Amani National Congress,ANC,1039,Elected,Amani National Congress
+005,Lamu,022,Lamu West,0109,Witu,Farah,Suleiman Mohamed,Party of National Unity,PNU,1633,Elected,Party of National Unity
+005,Lamu,022,Lamu West,0110,Bahari,Gakonga,Francis Ngure,National Rainbow Coalition - Kenya,NARC-K,3295,Elected,National Rainbow Coalition-Kenya
+006,Taita Taveta,023,Taveta,0111,Chala,Kinyili,Anthony Mutuku,Orange Democratic Movement,ODM,2283,Elected,Orange Democratic Movement
+006,Taita Taveta,023,Taveta,0112,Mahoo,Kimuyu,Daniel Mutuku,Tujibebe Wakenya Party,JIBEBE,1739,Elected,Tujibebe Wakenya Party
+006,Taita Taveta,023,Taveta,0113,Bomani,Tondoo,Crispus Metinyoki Masaga,Pamoja African Alliance,PAA,2673,Elected,Pamoja African Alliance
+006,Taita Taveta,023,Taveta,0114,Mboghoni,Salim,Halifa Taraya,Orange Democratic Movement,ODM,2588,Elected,Orange Democratic Movement
+006,Taita Taveta,023,Taveta,0115,Mata,Wayua,Isaac Matolo,Peoples Empowerment Party,PEP,1391,Elected,Peoples Empowerment Party
+006,Taita Taveta,024,Wundanyi,0116,Wundanyi /Mbale,Mwamidi,Jimmy Mwandembe,Orange Democratic Movement,ODM,2147,Elected,Orange Democratic Movement
+006,Taita Taveta,024,Wundanyi,0117,Werugha,Maghanga,Genard Mwandau,Pamoja African Alliance,PAA,920,Elected,Pamoja African Alliance
+006,Taita Taveta,024,Wundanyi,0118,Wumingu/Kishushe,Salim,Newton Kifuso,Pamoja African Alliance,PAA,1509,Elected,Pamoja African Alliance
+006,Taita Taveta,024,Wundanyi,0119,Mwanda/Mgange,Chao,Anselm Mwadime,Pamoja African Alliance,PAA,1335,Elected,Pamoja African Alliance
+006,Taita Taveta,025,Mwatate,0120,Rong’e,Mlughu,Dorcas Mghoi,United Democratic Alliance,UDA,1822,Elected,United Democratic Alliance
+006,Taita Taveta,025,Mwatate,0121,Mwatate,Mwalegha,Joseph Kennedy,Wiper Democratic Movement,WDM,1898,Elected,Wiper Democratic Movement
+006,Taita Taveta,025,Mwatate,0122,Bura,Mng’ambwa,Anthony Warighe,Wiper Democratic Movement,WDM,1724,Elected,Wiper Democratic Movement
+006,Taita Taveta,025,Mwatate,0123,Chawia,Mabishi,Joseph Kirubai,Jubilee Party,JP,1638,Elected,Jubilee Party
+006,Taita Taveta,025,Mwatate,0124,Wusi-Kishamba,Mwakufu,Duncan Wangama,Communist Party of Kenya,CPK,1280,Elected,Communist Party of Kenya
+006,Taita Taveta,026,Voi,0125,Mbololo,Mzugha,Lawrence Mwanjala,Orange Democratic Movement,ODM,3039,Elected,Orange Democratic Movement
+006,Taita Taveta,026,Voi,0126,Sagalla,Mwambi,Brayson Masha,Wiper Democratic Movement,WDM,1169,Elected,Wiper Democratic Movement
+006,Taita Taveta,026,Voi,0127,Kaloleni,Din,Azhar Zahid,Jubilee Party,JP,3007,Elected,Jubilee Party
+006,Taita Taveta,026,Voi,0128,Marungu,Mkala,Stephen Nzai,Orange Democratic Movement,ODM,1517,Elected,Orange Democratic Movement
+006,Taita Taveta,026,Voi,0129,Kasigau,Makalo,Amos Mjomba,Pamoja African Alliance,PAA,1497,Elected,Pamoja African Alliance
+006,Taita Taveta,026,Voi,0130,Ngolia,Solomon,Jones Muganga,Wiper Democratic Movement,WDM,848,Elected,Wiper Democratic Movement
+007,Garissa,027,Garissa Township,0131,Waberi,Sugow,Abubakar Haji,Kenya African National Union,KANU,1661,Elected,Kenya African National Union
+007,Garissa,027,Garissa Township,0132,Galbet,Khalif,Abubakar Mohamed,Orange Democratic Movement,ODM,3012,Elected,Orange Democratic Movement
+007,Garissa,027,Garissa Township,0133,Township,Dagane,Hussein Mohamed,United Democratic Alliance,UDA,1178,Elected,United Democratic Alliance
+007,Garissa,027,Garissa Township,0134,Iftin,Ahmed,Musdaf Abdirashid,Amani National Congress,ANC,1360,Elected,Amani National Congress
+007,Garissa,028,Balambala,0135,Balambala,Daar,Abdi Ibrahim,Jubilee Party,JP,1318,Elected,Jubilee Party
+007,Garissa,028,Balambala,0136,Danyere,Aden,Idris Ismail,United Democratic Movement,UDM,1694,Elected,United Democratic Movement
+007,Garissa,028,Balambala,0137,Jarajara,Durow,Adan Hussein,United Democratic Movement,UDM,765,Elected,United Democratic Movement
+007,Garissa,028,Balambala,0138,Saka,Abdullahi,Abdiweli Aden,Jubilee Party,JP,832,Elected,Jubilee Party
+007,Garissa,028,Balambala,0139,Sankuri,Ali,Abdirahman Mohamed,United Democratic Movement,UDM,1304,Elected,United Democratic Movement
+007,Garissa,029,Lagdera,0140,Modogashe,Ibrahim,Mahat Abdikadir,Orange Democratic Movement,ODM,1732,Elected,Orange Democratic Movement
+007,Garissa,029,Lagdera,0141,Benane,Nurow,Abdiqayum Sugow,Orange Democratic Movement,ODM,720,Elected,Orange Democratic Movement
+007,Garissa,029,Lagdera,0142,Goreale,Sadik,Fakrudin Haji,United Democratic Alliance,UDA,722,Elected,United Democratic Alliance
+007,Garissa,029,Lagdera,0143,Maalimin,Farah,Hajir Mahat,National Agenda Party,NAP-K,1002,Elected,National Agenda Party
+007,Garissa,029,Lagdera,0144,Sabena,Abdi,Issa Aden,National Agenda Party,NAP-K,,No contest,National Agenda Party
+007,Garissa,029,Lagdera,0145,Baraki,Noor,Hassan Dahir,United Democratic Alliance,UDA,1779,Elected,United Democratic Alliance
+007,Garissa,030,Dadaab,0146,Dertu,Odowa,Aden Hassan,United Party of Independent Alliance,UPIA,1343,Elected,United Party of Independent Alliance
+007,Garissa,030,Dadaab,0147,Dadaab,Farah,Mohamed Abdi,Wiper Democratic Movement,WDM,1267,Elected,Wiper Democratic Movement
+007,Garissa,030,Dadaab,0148,Labasigale,Abdisalat,Mohamed Sheikh,Wiper Democratic Movement,WDM,1215,Elected,Wiper Democratic Movement
+007,Garissa,030,Dadaab,0149,Damajale,Hassan,Omar Abdi,Wiper Democratic Movement,WDM,3191,Elected,Wiper Democratic Movement
+007,Garissa,030,Dadaab,0150,Liboi,Sheikh,Ahmed Abdirahman,Kenya African National Union,KANU,1406,Elected,Kenya African National Union
+007,Garissa,030,Dadaab,0151,Abakaile,Dahiye,Hajir Mohamed,United Party of Independent Alliance,UPIA,3148,Elected,United Party of Independent Alliance
+007,Garissa,031,Fafi,0152,Bura,Haret,Ali Abdihakim,Jubilee Party,JP,861,Elected,Jubilee Party
+007,Garissa,031,Fafi,0153,Dekaharia,Aden,Ahmed Noor,African National Congress,ANC,996,Elected,African National Congress
+007,Garissa,031,Fafi,0154,Jarajila,Farah,Noor Sheikh,Kenya African National Union,KANU,1147,Elected,Kenya African National Union
+007,Garissa,031,Fafi,0155,Fafi,Kolosho,Hassan Aden,United Party of Independent Alliance,UPIA,802,Elected,United Party of Independent Alliance
+007,Garissa,031,Fafi,0156,Nanighi,Sigat,Abdullahi Ibrahim,United Democratic Alliance,UDA,1062,Elected,United Democratic Alliance
+007,Garissa,032,Ijara,0157,Hulugho,Said,Adow Omar,National Agenda Party of Kenya,NAP-K,1922,Elected,National Agenda Party of Kenya
+007,Garissa,032,Ijara,0158,Sangailu,Abdi,Abdi Muhyadin,National Agenda Party of Kenya,NAP-K,1956,Elected,National Agenda Party of Kenya
+007,Garissa,032,Ijara,0159,Ijara,Muhumed,Abdirahman Muktar,Jubilee Party,JP,1978,Elected,Jubilee Party
+007,Garissa,032,Ijara,0160,Masalani,Ibrahim,Yunis Abdi,National Agenda Party of Kenya,NAP-K,3251,Elected,National Agenda Party of Kenya
+008,Wajir,033,Wajir North,0161,Gurar,Muhamud,Abdisalan Mohamed,United Party of Independent Alliance,UPIA,1087,Elected,United Party of Independent Alliance
+008,Wajir,033,Wajir North,0162,Bute,Ali,Omar Mohamed,United Party of Independent Alliance,UPIA,761,Elected,United Party of Independent Alliance
+008,Wajir,033,Wajir North,0163,Korondile,Dakat,Abdirizak Ibrahim,United Democratic Alliance,UDA,1918,Elected,United Democratic Alliance
+008,Wajir,033,Wajir North,0164,Malkagufu,Abdi,Osman Ayub,Orange Democratic Movement,ODM,926,Elected,Orange Democratic Movement
+008,Wajir,033,Wajir North,0165,Batalu,Ibrahim,Adannur Abdi,Kenya African National Union,KANU,1630,Elected,Kenya African National Union
+008,Wajir,033,Wajir North,0166,Danaba,Abdirahman,Ali Mohamed,United Party of Independent Alliance,UPIA,1557,Elected,United Party of Independent Alliance
+008,Wajir,033,Wajir North,0167,Godoma,Salat,Abdikarim Adow,United Democratic Movement,UDM,969,Elected,United Democratic Movement
+008,Wajir,034,Wajir East,0168,Wagberi,Bulle,Aden Abdi,United Democratic Alliance,UDA,1113,Elected,United Democratic Alliance
+008,Wajir,034,Wajir East,0169,Towship,Ibrahim,Mahat Mohamed,National Rainbow Coalition - Kenya,NARC-K,1792,Elected,National Raibow Coalition -Kenya
+008,Wajir,034,Wajir East,0170,Barwago,Abdullahi,Aden Adow,Jubilee Party,JP,1618,Elected,Jubilee Party
+008,Wajir,034,Wajir East,0171,Khorof Harar,Ibrahim,Mohamed Salat,Orange Democratic Movement,ODM,941,Elected,Orange Democratic Movement
+008,Wajir,035,Tarbaj,0172,Elben,Aden,Yussuf Mohamed,Kenya African National Union,KANU,813,Elected,Kenya African National Union
+008,Wajir,035,Tarbaj,0173,Sarman,Farah,Mohamed Nur,National Rainbow Coalition - Kenya,NARC-K,1511,Elected,National Rainbow Coalition-Kenya
+008,Wajir,035,Tarbaj,0174,Tarbaj,Buul,Ahmedkheir Salat,National Rainbow Coalition - Kenya,NARC-K,2808,Elected,National Rainbow Coaltion-Kenya
+008,Wajir,035,Tarbaj,0175,Wargadud,Hassan,Hamud Abdi,Justice And Freedom Party,JFP,1809,Elected,Justice And Freedom Party
+008,Wajir,036,Wajir West,0176,Arbajahan,Yussuf,Abey Jimale,Orange Democratic Movement,ODM,2158,Elected,Orange Democratic Movement
+008,Wajir,036,Wajir West,0177,Hadado Athibohol,Mumin,Abdirashid Basha,United Democratic Movement,UDM,1428,Elected,United Democratic Movement
+008,Wajir,036,Wajir West,0178,Ademasajide,Haji,Mahfudha Abdullahi,Orange Democratic Movement,ODM,2249,Elected,Orange Democratic Movement
+008,Wajir,036,Wajir West,0179,Wagalla/Ganyurey,Abdi,Ibrahim Hussein,Maendeleo Chap Chap Party,MCCP,1853,Elected,Maendeleo Chap Chap Party
+008,Wajir,037,Eldas,0180,Eldas,Ali,Adan Hussein,Jubilee Party,JP,1563,Elected,Jubilee Party
+008,Wajir,037,Eldas,0181,Della,Ahmed,Yussuf Hussein,United Democratic Movement,UDM,915,Elected,United Democratic Movement
+008,Wajir,037,Eldas,0182,Lakoley South/Basir,Adan,Rashid Billow,Orange Democratic Movement,ODM,1090,Elected,Orange Democratic Movement
+008,Wajir,037,Eldas,0183,El-Nur/Tulatula,Abdi,Abdirizack Adow,Jubilee Party,JP,1993,Elected,Jubilee Party
+008,Wajir,038,Wajir South,0184,Benand,Farah,Dahaba Yussuf,Wiper Democratic Movement,WDM,2532,Elected,Wiper Democratic Movement
+008,Wajir,038,Wajir South,0185,Burder,Hussein,Abdirashid Adan,United Democratic Alliance,UDA,1871,Elected,United Democratic Alliance
+008,Wajir,038,Wajir South,0186,Dadajabulla,Mohamud,Sahal Mugow,Orange Democratic Movement,ODM,1988,Elected,Orange Democratic Movement
+008,Wajir,038,Wajir South,0187,Habaswein,Haji,Ahmed Diis,United Democratic Alliance,UDA,1426,Elected,United Democratic Alliance
+008,Wajir,038,Wajir South,0188,Lagboghol South,Mohamed,Abdikadir Dubo,Forum for Restoration of Democracy - Kenya,FORD-K,2983,Elected,Forum for the Restoration of Democracy Kenya
+008,Wajir,038,Wajir South,0189,Ibrahim Ure,Abdi,Abdi Mohamed,United Democratic Alliance,UDA,2043,Elected,United Democratic Alliance
+008,Wajir,038,Wajir South,0190,Diif,Mohamed,Ibrahim Hussein,United Democratic Alliance,UDA,1985,Elected,United Democratic Alliance
+009,Mandera,039,Mandera West,0191,Takaba South,Ibrein,Adan Nura,United Democratic Movement,UDM,2501,Elected,United Democratic Movement
+009,Mandera,039,Mandera West,0192,Takaba,Rashid,Mahdi Haji,United Democratic Movement,UDM,1568,Elected,United Democratic Movement
+009,Mandera,039,Mandera West,0193,Lagsure,Maalim,Hussein Alio,United Democratic Movement,UDM,2328,Elected,United Democratic Movement
+009,Mandera,039,Mandera West,0194,Dandu,Wariyo,Ibrahim Ali,United Democratic Alliance,UDA,2038,Elected,United Democratic Alliance
+009,Mandera,039,Mandera West,0195,Gither,Mohamed,Ahmed Rashid,United Democratic Movement,UDM,2138,Elected,United Democratic Movement
+009,Mandera,040,Banissa,0196,Banissa,Abdi,Issack Dahir,United Democratic Movement,UDM,4902,Elected,United Democratic Movement
+009,Mandera,040,Banissa,0197,Derkhale,Edin,Mohamed Ibrahim,United Democratic Movement,UDM,3559,Elected,United Democratic Movement
+009,Mandera,040,Banissa,0198,Guba,Hassan,Abdullahi Maalim,Orange Democratic Movement,ODM,523,Elected,Orange Democratic Movement
+009,Mandera,040,Banissa,0199,Malkamari,Abdi,Abdikarim Daud,United Democratic Movement,UDM,2002,Elected,United Democratic Movement
+009,Mandera,040,Banissa,0200,Kiliwehiri,Adan,Yussuf Sheikh,United Democratic Movement,UDM,2425,Elected,United Democratic Movement
+009,Mandera,041,Mandera North,0201,Ashabito,Hussein,Ismail Sheikh,United Democratic Movement,UDM,1652,Elected,United Democratic Movement
+009,Mandera,041,Mandera North,0202,Guticha,Yussuf,Mohamed Ibrahim,United Democratic Movement,UDM,1525,Elected,United Democratic Movement
+009,Mandera,041,Mandera North,0203,Morothile,Hussein,Adan Ali,United Democratic Movement,UDM,885,Elected,United Democratic Movement
+009,Mandera,041,Mandera North,0204,Rhamu,Adan,Hassan Hussein,United Democratic Movement,UDM,2343,Elected,United Democratic Movement
+009,Mandera,041,Mandera North,0205,Rhamu Dimtu,Abdille,Ilyas Jimale,Jubilee Party,JP,2289,Elected,Jubilee Party
+009,Mandera,042,Mandera South,0206,Wargadud,Muktar,Bishar Sheikh,United Party of Independent Alliance,UPIA,1711,Elected,United Party for Independent Alliance
+009,Mandera,042,Mandera South,0207,Kutulo,Ibrahim,Mohamed Rashid Golo,United Democratic Movement,UDM,3022,Elected,United Democratic Movement
+009,Mandera,042,Mandera South,0208,Elwak South,Ibrahim,Issak Derow,United Democratic Movement,UDM,937,Elected,United Democratic Movement
+009,Mandera,042,Mandera South,0209,Elwak North,Mohamed,Adan Maalim,United Democratic Movement,UDM,1814,Elected,United Democratic Movement
+009,Mandera,042,Mandera South,0210,Shimbir Fatuma,Maalim,Ibrahim Alio,United Democratic Movement,UDM,2168,Elected,United Democratic Movement
+009,Mandera,043,Mandera East,0211,Arabia,Ali,Daud Sheikh,Independent,IND,1612,Elected,Independent
+009,Mandera,043,Mandera East,0212,Township,Issak,Feisal Abdinoor,United Democratic Movement,UDM,1834,Elected,United Democratic Movement
+009,Mandera,043,Mandera East,0213,Neboi,Ali,Adan Mohamed,United Democratic Movement,UDM,1857,Elected,United Democratic Movement
+009,Mandera,043,Mandera East,0214,Khalalio,Mohamud,Mohamed Yussuf,United Democratic Movement,UDM,1973,Elected,United Democratic Movement
+009,Mandera,043,Mandera East,0215,Libehia,Mohamed,Mohamed Abdikarim,Democratic Action Party - Kenya,DAP-K,1475,Elected,Democratic Action Party
+009,Mandera,044,Lafey,0216,Sala,Hassan,Abdihakim Ali,National Rainbow Coalition - Kenya,NARC-K,764,Elected,National Alliance Rainbow Coalition - Kenya
+009,Mandera,044,Lafey,0217,Fino,Ibrahim,Abdimalik Mohamud,United Democratic Movement,UDM,689,Elected,United Democratic Movement
+009,Mandera,044,Lafey,0218,Lafey,Rahoy,Adan Hussein,Kenya African National Union,KANU,1513,Elected,Kenya African National Union
+009,Mandera,044,Lafey,0219,Waranqara,Ibrahim,Abdullahi Shukri,Jubilee Party,JP,1605,Elected,Jubilee Party
+009,Mandera,044,Lafey,0220,Alangu Gof,Hassan,Mahat Ibrahim,United Democratic Movement,UDM,1626,Elected,United Democratic Movement
+010,Marsabit,045,Moyale,0221,Butiye,Hapicha,Dida Omar,United Democratic Alliance,UDA,2457,Elected,United Democratic Alliance
+010,Marsabit,045,Moyale,0222,Sololo,Huka,Boru John,Forum for Restoration of Democracy - Kenya,FORD-K,2097,Elected,Forum for Restoration of Democracy - Kenya
+010,Marsabit,045,Moyale,0223,Heilu/Manyatta,Michal,Siba Haila,Orange Democratic Movement,ODM,1650,Elected,Orange Democratic Movement
+010,Marsabit,045,Moyale,0224,Golbo,Dida,Adi Edin,Kenya African National Union,KANU,4978,Elected,Kenya African National Union
+010,Marsabit,045,Moyale,0225,Moyale Township,Ibrahim,Mohamed Issack,United Party of Independent Alliance,UPIA,1791,Elected,United Party of Independent Alliance
+010,Marsabit,045,Moyale,0226,Uran,Ali,Halkano Konso,United Democratic Alliance,UDA,2494,Elected,United Democratic Alliance
+010,Marsabit,045,Moyale,0227,Obbu,Rare,Halkano Sora,United Democratic Movement,UDM,1560,Elected,United Democratic Movement
+010,Marsabit,046,North Horr,0228,Dukana,Adano,Boru,United Party of Independent Alliance,UPIA,2876,Elected,United Party of Independent Alliance
+010,Marsabit,046,North Horr,0229,Maikona,Diba,Buke Yattani,United Party of Independent Alliance,UPIA,3339,Elected,United Party of Independent Alliance
+010,Marsabit,046,North Horr,0230,Turbi,Galgallo,Huka Mamo,Jubilee Party,JP,2379,Elected,Jubilee Party
+010,Marsabit,046,North Horr,0231,North Horr,Ruru,Tura Elema,Kenya African National Union,KANU,2978,Elected,Kenya African National Union
+010,Marsabit,046,North Horr,0232,Illeret,Korie,James Korie,United Democratic Movement,UDM,1529,Elected,United Democratic Movement
+010,Marsabit,047,Saku,0233,Sagante Jaldesa,Guyo,Amos Wako,United Democratic Alliance,UDA,3881,Elected,United Democratic Alliance
+010,Marsabit,047,Saku,0234,Karare,Leruk,Joseph Admen,United Party of Independent Alliance,UPIA,1732,Elected,United Party of Independent Alliance
+010,Marsabit,047,Saku,0235,Marsabit Central,Godana,Jacob Elisha,United Party of Independent Alliance,UPIA,3584,Elected,United Party of Independent Alliance
+010,Marsabit,048,Laisamis,0236,Loiyangalani,Emojo,Daniel Musa,United Democratic Alliance,UDA,1543,Elected,United Democratic Alliance
+010,Marsabit,048,Laisamis,0237,Kargi/South Horr,Ogom,Christopher Matahdere,United Democratic Movement,UDM,1094,Elected,United Democratic Movement
+010,Marsabit,048,Laisamis,0238,Korr/Ngurunit,Arakhole,Daud Tamagot,Jubilee Party,JP,3087,Elected,Jubilee Party
+010,Marsabit,048,Laisamis,0239,Logo Logo,Leakono,Bernard Leakono,United Party of Independent Alliance,UPIA,1144,Elected,United Party of Independent Alliance
+010,Marsabit,048,Laisamis,0240,Laisamis,Burcha,Daniel Ltinyilan,Jubilee Party,JP,1376,Elected,Jubilee Party
+011,Isiolo,049,Isiolo North,0241,Wabera,Kiambi,Salesio,National Rainbow Coalition - Kenya,NARC-K,2353,Elected,National Rainbow Coalition - Kenya
+011,Isiolo,049,Isiolo North,0242,Bullapesa,Waithaka,David Nyoro,The Service Party,TSP,1585,Elected,The Service Party
+011,Isiolo,049,Isiolo North,0243,Chari,Meja,Abdullahi Golicha,United Democratic Movement,UDM,839,Elected,United Democratic Movement
+011,Isiolo,049,Isiolo North,0244,Cherab,Gole,Halima Abgudo,Kenya African National Union,KANU,2361,Elected,Kenya African National Union
+011,Isiolo,049,Isiolo North,0245,Ngaremara,Loyan,Peter Losu,United Democratic Alliance,UDA,2254,Elected,United Democratic Alliance
+011,Isiolo,049,Isiolo North,0246,Burat,Ewoton,Lorot Nicholas,United Democratic Alliance,UDA,2304,Elected,United Democratic Alliance
+011,Isiolo,049,Isiolo North,0247,Oldonyiro,Lemantile,Ltisirian David,Kenya African National Union,KANU,2104,Elected,Kenya African National Union
+011,Isiolo,050,Isiolo South,0248,Garba Tulla,Ali,Abdirashid Diba,United Democratic Movement,UDM,2008,Elected,United Democratic Movement
+011,Isiolo,050,Isiolo South,0249,Kinna,Dima,Jillo Abdinur,United Democratic Movement,UDM,2438,Elected,United Democratic Movement
+011,Isiolo,050,Isiolo South,0250,Sericho,Abdi,Godana Abubakar,United Democratic Movement,UDM,1760,Elected,United Democratic Movement
+012,Meru,051,Igembe South,0251,Maua,Miriti,Kangwana Duncan,Devolution Empowerment Party,DEP,2273,Elected,Devolution Empowerment Party
+012,Meru,051,Igembe South,0252,Kiegoi /Antubochiu,Joshua,Timothy Mutwiri,Independent,IND,2901,Elected,Independent
+012,Meru,051,Igembe South,0253,Athiru Gaiti,M’Mwaithia,Josphat Baariu,Independent,IND,3257,Elected,Independent
+012,Meru,051,Igembe South,0254,Akachiu,M’Mucheke,Silas Mithika,United Democratic Alliance,UDA,3079,Elected,United Democratic Alliance
+012,Meru,051,Igembe South,0255,Kanuni,Mugambi,Josphat,United Democratic Alliance,UDA,3848,Elected,United Democratic Alliance
+012,Meru,052,Igembe Central,0256,Akirang’ondu,Itumitu,Morris Ntarangwi,Jubilee Party,JP,4642,Elected,Jubilee Party
+012,Meru,052,Igembe Central,0257,Athiru Ruujine,Ambau,Julius Kabira,Party of National Unity,PNU,3526,Elected,Party of National Unity
+012,Meru,052,Igembe Central,0258,Igembe East,Mutiria,Murithi Titus,Devolution Empowerment Party,DEP,3276,Elected,Devolution Empowerment Party
+012,Meru,052,Igembe Central,0259,Njia,Murungi,Ali Mwenda,Jubilee Party,JP,4277,Elected,Jubilee Party
+012,Meru,052,Igembe Central,0260,Kangeta,Stephen,Kairi Mbijiwe,Devolution Empowerment Party,DEP,3284,Elected,Devolution Empowerment Party
+012,Meru,053,Igembe North,0261,Antuambui,Kuchiana,Mburugu Fredrick,Jubilee Party,JP,3750,Elected,Jubilee Party
+012,Meru,053,Igembe North,0262,Ntunene,Muliuki,Patrick Mwirigi,Jubilee Party,JP,3150,Elected,Jubilee Party
+012,Meru,053,Igembe North,0263,Antubetwe Kiongo,Joseph,Maore Nkunja,Devolution Empowerment Party,DEP,4076,Elected,Devolution Empowerment Party
+012,Meru,053,Igembe North,0264,Naathu,Kiunga,Joshua Mithiaru,Jubilee Party,JP,3131,Elected,Jubilee Party
+012,Meru,053,Igembe North,0265,Amwathi,Thuranira,Henry,Devolution Empowerment Party,DEP,6252,Elected,Devolution Empowerment Paarty
+012,Meru,054,Tigania West,0266,Athwana,Dionisio,Jim Muchui,United Democratic Alliance,UDA,3864,Elected,United Democratic Alliance
+012,Meru,054,Tigania West,0267,Akithii,Ithili,Mwenda Joseph,Devolution Empowerment Party,DEP,4582,Elected,Devolution Empowerment Party
+012,Meru,054,Tigania West,0268,Kianjai,Igweta,Naibae Ken Mugambi,Devolution Empowerment Party,DEP,3103,Elected,Devolution Empowerment Party
+012,Meru,054,Tigania West,0269,Nkomo,Ethaiba,John Kithinji,Devolution Empowerment Party,DEP,2021,Elected,Devolution Empowerment Party
+012,Meru,054,Tigania West,0270,Mbeu,Thuranira,John Muguna,Democratic Party of Kenya,DP,3981,Elected,Democratic Party of Kenya
+012,Meru,055,Tigania East,0271,Thangatha,Kimathi,Elijah Peter,United Democratic Alliance,UDA,4070,Elected,United Democratic Alliance
+012,Meru,055,Tigania East,0272,Mikinduri,Miriti,Julius,National Ordinary People Empowerment Union,NOPEU,3520,Elected,National Ordinary People Empowerment Union
+012,Meru,055,Tigania East,0273,Kiguchwa,Nchebere,Stephen Gakule,National Ordinary People Empowerment Union,NOPEU,2406,Elected,National Ordinary Peoples Empowerment
+012,Meru,055,Tigania East,0274,Muthara,Kiramana,Aurelio Murangiri,Party of National Unity,PNU,4151,Elected,Party of National Unity
+012,Meru,055,Tigania East,0275,Karama,Mung’athia,James Mugambi,Party of National Unity,PNU,2700,Elected,Party of National Unity
+012,Meru,056,North Imenti,0276,Municipality,Kibuko,Caleb Mutethia,United Democratic Alliance,UDA,6147,Elected,United Democratic Alliance
+012,Meru,056,North Imenti,0277,Ntima East,Mikwa,Daniel Mukoronia,Independent,IND,2579,Elected,Independent
+012,Meru,056,North Imenti,0278,Ntima West,Ntururu,Patrick Kathurima,Democratic Party,DP,5451,Elected,Democratic Party
+012,Meru,056,North Imenti,0279,Nyaki West,,,,,,Election postponed,-
+012,Meru,056,North Imenti,0280,Nyaki East,Josphat,Nicholas Kinyua,Party of National Unity,PNU,3190,Elected,Party of National Unity
+012,Meru,057,Buuri,0281,Timau,Muriungi,Martin Kimathi,Independent,IND,3498,Elected,Independent
+012,Meru,057,Buuri,0282,Kisima,Mutuma,Patrick,United Democratic Alliance,UDA,3087,Elected,United Democratic Alliance
+012,Meru,057,Buuri,0283,Kiirua/Naari,Mworongocho,Jenniffer Makena,Devolution Empowerment Party,DEP,2977,Elected,Devolution Empowerment Party
+012,Meru,057,Buuri,0284,Ruiri/Rwarera,Mwiringi,Felix Kithinji,Devolution Empowerment Party,DEP,2580,Elected,Devolution Empowerment Party
+012,Meru,058,Central Imenti,0285,Mwanganthia,Mugambi,Joseph Njuki,Devolution Empowerment Party,DEP,3316,Elected,Devolution Empowerment Party
+012,Meru,058,Central Imenti,0286,Abothuguchi Central,Mutea,Douglas,United Democratic Alliance,UDA,7167,Elected,United Democratic Alliance
+012,Meru,058,Central Imenti,0287,Abothuguchi West,Murithi,Patrick Muthuri,Independent,IND,5618,Elected,Independent
+012,Meru,058,Central Imenti,0288,Kiagu,Ngaruni,Simon Kiambi,United Democratic Alliance,UDA,3698,Elected,United Democratic Alliance
+012,Meru,057,Buuri,0289,Kibirichia,Muthuri,Jacob Mwiringi,United Democratic Alliance,UDA,3721,Elected,United Democratic Alliance
+012,Meru,059,South Imenti,0290,Mitunguu,Kaaria,Evans Mawira,United Democratic Alliance,UDA,5629,Elected,United Democratic Alliance
+012,Meru,059,South Imenti,0291,Igoji East,Paul,Damiano Muchui,Jubilee Party,JP,6273,Elected,Jubilee Party
+012,Meru,059,South Imenti,0292,Igoji West,Mbiuki,Godwin Mutembei,Devolution Empowerment Party,DEP,3659,Elected,Devolution Empowerment Party
+012,Meru,059,South Imenti,0293,Abogeta East,Thuranira,Haron Guantai,United Democratic Alliance,UDA,4623,Elected,United Democratic Alliance
+012,Meru,059,South Imenti,0294,Abogeta West,Dmk Dennis,Kiogora,Devolution Empowerment Party,DEP,6369,Elected,Devolution Empowerment Party
+012,Meru,059,South Imenti,0295,Nkuene,Itonga,Martin Koome,United Democratic Alliance,UDA,8303,Elected,United Democratic Alliance
+013,Tharaka-Nithi,060,Maara,0296,Mitheru,Ntwiga,Nevert,The Service Party,TSP,3108,Elected,The Service Party
+013,Tharaka-Nithi,060,Maara,0297,Muthambi,Gitonga,Morris Maugu,United Democratic Alliance,UDA,4341,Elected,United Democratic Alliance
+013,Tharaka-Nithi,060,Maara,0298,Mwimbi,Kabii,Jones Kinegeni,United Democratic Alliance,UDA,4167,Elected,United Democratic Alliance
+013,Tharaka-Nithi,060,Maara,0299,Ganga,Mbae,Lysbeth Gatiria,Independent,IND,4600,Elected,Independent
+013,Tharaka-Nithi,060,Maara,0300,Chogoria,Nyaga,Frankline Mawira,Independent,IND,4261,Elected,Independent
+013,Tharaka-Nithi,061,Chuka-Igambang’ombe,0301,Mariani,Mbae,Anita Karimi,United Democratic Alliance,UDA,2504,Elected,United Democratic Alliance
+013,Tharaka-Nithi,061,Chuka-Igambang’ombe,0302,Karingani,Muchiri,Godfrey Murithi,United Democratic Alliance,UDA,7110,Elected,United Democratic Alliance
+013,Tharaka-Nithi,061,Chuka-Igambang’ombe,0303,Magumoni,Nderi,Justin Kithinji S.,United Democratic Alliance,UDA,8408,Elected,United Democratic Alliance
+013,Tharaka-Nithi,061,Chuka-Igambang’ombe,0304,Mugwe,Kiriko,Jacob Murimi Ndeke,The Service Party,TSP,4732,Elected,The Service Party
+013,Tharaka-Nithi,061,Chuka-Igambang’ombe,0305,Igambang’ombe,John,Joseph Njeru,United Democratic Alliance,UDA,2633,Elected,United Democratic Alliance
+013,Tharaka-Nithi,062,Tharaka,0306,Gatunga,Mugao,Salvestas Kanyaru,Independent,IND,2447,Elected,Independent
+013,Tharaka-Nithi,062,Tharaka,0307,Mukothima,Marengo,Luke Nyagah Njeru,United Democratic Alliance,UDA,3211,Elected,United Democratic Alliance
+013,Tharaka-Nithi,062,Tharaka,0308,Nkondi,Kithuka,Gitonga Leonard,United Democratic Alliance,UDA,2515,Elected,United Democratic Alliance
+013,Tharaka-Nithi,062,Tharaka,0309,Chiakariga,Njagi,Joseph Kinyua,United Democratic Alliance,UDA,2552,Elected,United Democratic Alliance
+013,Tharaka-Nithi,062,Tharaka,0310,Marimanti,Kamunyu,Kennedy,United Democratic Alliance,UDA,5564,Elected,United Democratic Alliance
+014,Embu,063,Manyatta,0311,Ruguru/Ngandori,Muturi,Harrison Sammy,Independent,IND,3905,Elected,Independent
+014,Embu,063,Manyatta,0312,Kithimu,Karuri,Julius Njagi,United Democratic Alliance,UDA,6163,Elected,United Democratic Alliance
+014,Embu,063,Manyatta,0313,Nginda,Kithinji,Maurice Macharia,United Democratic Alliance,UDA,5645,Elected,United Democratic Alliance
+014,Embu,063,Manyatta,0314,Mbeti North,Nyaga,Peter Muriithi,United Democratic Alliance,UDA,7321,Elected,United Democratic Alliance
+014,Embu,063,Manyatta,0315,Kirimari,Swaleh,Ibrahim,United Democratic Alliance,UDA,10540,Elected,United Democratic Alliance
+014,Embu,063,Manyatta,0316,Gaturi South,Gatumu,Fredrick Mugendi,Chama Cha Kazi,CCK,4067,Elected,Chama Cha Kazi
+014,Embu,064,Runyenjes,0317,Gaturi North,Njiru,Paul Muchangi,National Rainbow Coalition - Kenya,NARC-K,2888,Elected,"National Alliance Rainbow Coalition, Kenya"
+014,Embu,064,Runyenjes,0318,Kagaari South,Nyaga,Susan Wairimu,United Democratic Alliance,UDA,3924,Elected,United Democratic Alliance
+014,Embu,064,Runyenjes,0319,Central,Njiru,Edwin Muriithi,The Service Party,TSP,48444,Elected,The Service Party
+014,Embu,064,Runyenjes,0320,Kagaari North,Njuki,Johnson Mucangi,United Democratic Alliance,UDA,3751,Elected,United Democratic Alliance
+014,Embu,064,Runyenjes,0321,Kyeni North,Mbuchi,Terry.C Wanja,United Democratic Alliance,UDA,3762,Elected,United Democratic Alliance
+014,Embu,064,Runyenjes,0322,Kyeni South,Kanyua,Barbanas Njama,United Democratic Alliance,UDA,5099,Elected,United Democratic Alliance
+014,Embu,065,Mbeere South,0323,Mwea Ward,Munyambu,Job Itumo,Party of National Unity,PNU,2976,Elected,Party of National Unity
+014,Embu,065,Mbeere South,0324,Makima,Nzangi,Philip Kinyutu,Wiper Democratic Movement,WDM,5011,Elected,Wiper Democratic Movement
+014,Embu,065,Mbeere South,0325,Mbeti South,Kiura,Murithi Njagi,Jubilee Party,JP,5327,Elected,Jubilee Party
+014,Embu,065,Mbeere South,0326,Mavuria,Mbaka,John Ngari,Devolution Empowerment Party,DEP,5243,Elected,Devolution Empowerment Party
+014,Embu,065,Mbeere South,0327,Kiambere,Mwaniki,Masters Leonard Muriuki,Devolution Empowerment Party,DEP,3463,Elected,Devolution Empowerment Party
+014,Embu,066,Mbeere North,0328,Nthawa,Githumbu,Samuel Njeru,Devolution Empowerment Party,DEP,3531,Elected,Devolution Empowerment Party
+014,Embu,066,Mbeere North,0329,Muminji,Ndwiga,Newton Kariuki,Devolution Empowerment Party,DEP,4548,Elected,Devolution Empowerment Party
+014,Embu,066,Mbeere North,0330,Evurore,Mbui,Duncan Ireri,Independent,IND,6824,Elected,Independent
+015,Kitui,067,Mwingi North,0331,Ngomeni,Ngwele,Joseph Nzungi,Independent,IND,2115,Elected,Independent
+015,Kitui,067,Mwingi North,0332,Kyuso,Mwinzi,Munyoki,Wiper Democratic Movement,WDM,2940,Elected,Wiper Democratic Movement
+015,Kitui,067,Mwingi North,0333,Mumoni,Kasinga,Titus Munyoki,Chama Cha Uzalendo,CCU,3460,Elected,Chama Cha Uzalendo
+015,Kitui,067,Mwingi North,0334,Tseikuru,Muange,Daniel Kimanzi,Wiper Democratic Movement,WDM,5521,Elected,Wiper Democratic Movement
+015,Kitui,067,Mwingi North,0335,Tharaka,Ndagara,Godfrey Muthengi,Wiper Democratic Movement,WDM,2675,Elected,Wiper Democratic Movement
+015,Kitui,068,Mwingi West,0336,Kyome/Thaana,,,,,,Election postponed,-
+015,Kitui,068,Mwingi West,0337,Nguutani,Katana,Stephen Ileve,Independent,IND,3110,Elected,Independent
+015,Kitui,068,Mwingi West,0338,Migwani,Mawia,Harrison Maluki,Wiper Democratic Movement,WDM,3067,Elected,Wiper Democratic Movement
+015,Kitui,068,Mwingi West,0339,Kiomo /Kyethani,Musyoka,Anthony Musyimi,Wiper Democratic Movement,WDM,2264,Elected,Wiper Democratic Movement
+015,Kitui,069,Mwingi Central,0340,Central,Munyasya,Benard Mwangangi,Wiper Democratic Movement,WDM,3404,Elected,Wiper Democractic Movement
+015,Kitui,069,Mwingi Central,0341,Kivou,Munyithya,Sammy Musili,Wiper Democratic Movement,WDM,2751,Elected,Wiper Democratic Movement
+015,Kitui,069,Mwingi Central,0342,Nguni,Mutua,Jeremiah Musee,National Rainbow Coalition,NARC,3343,Elected,National Rainbow Coalition
+015,Kitui,069,Mwingi Central,0343,Nuu,Kasyoka,Judith Wanza,Independent,IND,3021,Elected,Independent
+015,Kitui,069,Mwingi Central,0344,Mui,Muthami,Cornelius Ngumbau,Independent,IND,3103,Elected,Independent
+015,Kitui,069,Mwingi Central,0345,Waita,Kavula,Joseph Kasungi,Independent,IND,1670,Elected,Independent
+015,Kitui,070,Kitui West,0346,Mutonguni,Mulandi,Ndambu Benjamin,Independent,IND,3492,Elected,Independent
+015,Kitui,070,Kitui West,0347,Kauwi,Mutunga,Munyao Gabriel,National Rainbow Coalition,NARC,3565,Elected,National Rainbow Coalition
+015,Kitui,070,Kitui West,0348,Matinyani,Munyalo,Kitheka Sylvester,National Rainbow Coalition,NARC,3516,Elected,National Rainbow Coalition
+015,Kitui,070,Kitui West,0349,Kwa Mutonga/Kithumula,Maluki,Paul,United Democratic Alliance,UDA,2967,Elected,United Democratic Alliance
+015,Kitui,071,Kitui Rural,0350,Kisasi,Mutemi,Nicholas Muema,Communist Party of Kenya,CPK,3450,Elected,Communist Party of Kenya
+015,Kitui,071,Kitui Rural,0351,Mbitini,Mwanzia,Nzavu,Muungano,MUUNGANO,1665,Elected,Muungano
+015,Kitui,071,Kitui Rural,0352,Kwa Vonza/Yatta,Nding’o,Mark Kitute,Independent,IND,3885,Elected,Independent
+015,Kitui,071,Kitui Rural,0353,Kanyangi,Katula,Boniface Mukwate,Wiper Democratic Movement,WDM,2044,Elected,Wiper Democratic Movement
+015,Kitui,072,Kitui Central,0354,Miambani,Mutambu,Alex Nganga,National Rainbow Coalition,NARC,5050,Elected,National Rainbow Coalition
+015,Kitui,072,Kitui Central,0355,Township,Kimanzi,Daniel Ngoima,Wiper Democratic Movement,WDM,3591,Elected,Wiper Democratic Movement
+015,Kitui,072,Kitui Central,0356,Kyangwithya West,Nzioka,Christopher Nzilu,Wiper Democratic Movement,WDM,4222,Elected,Wiper Democratic Movement
+015,Kitui,072,Kitui Central,0357,Mulango,Kitonyo,Peter Mwanza,Independent,IND,2282,Elected,Independent
+015,Kitui,072,Kitui Central,0358,Kyangwithya East,Katumbi,Boniface Maundu,National Rainbow Coalition,NARC,2761,Elected,National Rainbow Coalition
+015,Kitui,073,Kitui East,0359,Zombe/Mwitika,Munyao,Malinga,United Democratic Alliance,UDA,2886,Elected,United Democtratic Alliance
+015,Kitui,073,Kitui East,0360,Nzambani,Mbite,Joseph Musyoka,Independent,IND,2420,Elected,Independent
+015,Kitui,073,Kitui East,0361,Chuluni,Vuthi,Mathew Ngovi,Wiper Democratic Movement,WDM,2306,Elected,Wiper Democratic Movement
+015,Kitui,073,Kitui East,0362,Voo/Kyamatu,Syengo,Zacchaeus Ivutha,Wiper Democratic Movement,WDM,1901,Elected,Wiper Democratic Movement
+015,Kitui,073,Kitui East,0363,Endau/Malalani,Mbuno,Erastus Musyoka,Wiper Democratic Movement,WDM,2046,Elected,Wiper Democratic Movement
+015,Kitui,073,Kitui East,0364,Mutitu/Kaliku,Kasele,Aron Kilonzi,United Democratic Alliance,UDA,2934,Elected,United Democtratic Alliance
+015,Kitui,074,Kitui South,0365,Ikanga/Kyatune,Musyoka,Cyrus Kisavi,Wiper Democratic Movement,WDM,7124,Elected,Wiper Democratic Movement
+015,Kitui,074,Kitui South,0366,Mutomo,Munyau,David Masaku,Jubilee Party,JP,5034,Elected,Jubilee Party
+015,Kitui,074,Kitui South,0367,Mutha,Isumail,Dominic Mwamisi,Green Thinking Action Party,GTAP,2922,Elected,Green Thinking Action Party
+015,Kitui,074,Kitui South,0368,Ikutha,Mwandia,Hussein,National Rainbow Coalition,NARC,2198,Elected,National Rainbow Coalition
+015,Kitui,074,Kitui South,0369,Kanziko,Kimuli,Kyalo,Jubilee Party,JP,1665,Elected,Jubilee Party
+015,Kitui,074,Kitui South,0370,Athi,Kieti,Muthama Musyoka,National Rainbow Coalition,NARC,3152,Elected,National Rainbow Coalition
+016,Machakos,075,Masinga,0371,Kivaa,Nzioka,Aliphonce Mutinda,Maendeleo Chap Chap Party,MCCP,4854,Elected,Maendeleo Chap Chap Party
+016,Machakos,075,Masinga,0372,Masinga Central,Mwonga,Joshua Kiilu,Wiper Democratic Movement,WDM,6294,Elected,Wiper Democratic Movement
+016,Machakos,075,Masinga,0373,Ekalakala,Mwanthi,Stephen Nzue,Wiper Democratic Movement,WDM,3406,Elected,Wiper Democratic Movement
+016,Machakos,075,Masinga,0374,Muthesya,Muindi,Daniel Musyoka,Wiper Democratic Movement,WDM,2107,Elected,Wiper Democratic Movement
+016,Machakos,075,Masinga,0375,Ndithini,Musila,Paul Muoki,Wiper Democratic Movement,WDM,2920,Elected,Wiper Democratic Movement
+016,Machakos,076,Yatta,0376,Ndalani,Kitaka,Francis Kyalo,Wiper Democratic Movement,WDM,5640,Elected,Wiper Democratic Movement
+016,Machakos,076,Yatta,0377,Matuu,Ndawa,Judas Mbili,Maendeleo Chap Chap Party,MCCP,6116,Elected,Maendeleo Chap Chap Party
+016,Machakos,076,Yatta,0378,Kithimani,Muli,Paul Mwanzia,Maendeleo Chap Chap Party,MCCP,4622,Elected,Maendeleo Chap Chap Party
+016,Machakos,076,Yatta,0379,Ikombe,Muia,Fredrick Kitetu,Wiper Democratic Movement,WDM,4403,Elected,Wiper Democratic Movement
+016,Machakos,076,Yatta,0380,Katangi,Ngui,Felix Mutunga,Wiper Democratic Movement,WDM,3151,Elected,Wiper Democratic Movement
+016,Machakos,077,Kangundo,0381,Kangudoo North,Wilson,Mathew Ndunda,Independent,IND,1829,Elected,Independent
+016,Machakos,077,Kangundo,0382,Kangundo Central,Maundu,Dickson Kavaa Musyoki,Maendeleo Chap Chap Party,MCCP,4897,Elected,Maendeleo Chap Chap Party
+016,Machakos,077,Kangundo,0383,Kangundo East,Nzeki,Everlyne Ndunge Nguli,Maendeleo Chap Chap Party,MCCP,3018,Elected,Maendeleo Chap Chap Party
+016,Machakos,077,Kangundo,0384,Kangundo West,Muli,Charles Mbuva,Grand Dream Development Party,GDDP,3502,Elected,Grand Dream Development Party
+016,Machakos,078,Matungulu,0385,Tala,Wabua,Jackson Ndaka,Wiper Democratic Movement,WDM,2203,Elected,Wiper Democratic Movement- Kenya
+016,Machakos,078,Matungulu,0386,Matungulu North,Muasya,Herskovitis Mathias,Independent,IND,1186,Elected,Independent
+016,Machakos,078,Matungulu,0387,Matungulu East,Munywoki,Julius Mutuku,United Democratic Alliance,UDA,3271,Elected,United Democratic Alliance
+016,Machakos,078,Matungulu,0388,Matungulu West,Nzau,Raphael Lucky,Wiper Democratic Movement,WDM,6508,Elected,Wiper Democratic Movement
+016,Machakos,078,Matungulu,0389,Kyeleni,Bahati,Grace,Independent,IND,2687,Elected,Independent
+016,Machakos,079,Kathiani,0390,Mitaboni,Ndolo,Philip Mutua,United Democratic Alliance,UDA,4790,Elected,United Democratic Alliance
+016,Machakos,079,Kathiani,0391,Kathiani Central,Ndambuki,Dominic Mulwa,Wiper Democratic Movement,WDM,4367,Elected,Wiper Democratic Movement
+016,Machakos,079,Kathiani,0392,Upper Kaewa/Iveti,Nzioka,Vincent Mutie,Wiper Democratic Movement,WDM,3382,Elected,Wiper Democratic Movement
+016,Machakos,079,Kathiani,0393,Lower Kaewa/Kaani,Kyule,Benjamin Kinyungu,Wiper Democratic Movement,WDM,2581,Elected,Wiper Democratic Movement
+016,Machakos,080,Mavoko,0394,Athi River,Saitieu,Jeremiah Kaloi,Wiper Democratic Movement,WDM,5771,Elected,Wiper Democratic Movement
+016,Machakos,080,Mavoko,0395,Kinanie,Kavyu,Francis Wambua,Maendeleo Chap Chap Party,MCCP,4332,Elected,Maendeleo Chap Chap
+016,Machakos,080,Mavoko,0396,Muthwani,Maitha,Dominic Ndonye,Wiper Democratic Movement,WDM,3946,Elected,Wiper Democratic Movement
+016,Machakos,080,Mavoko,0397,Syokimau Mlolongo,Ndwi-Ki,Mutinda Daniel,Wiper Democratic Movement,WDM,10025,Elected,Wiper Democratic Movement
+016,Machakos,081,Machakos Town,0398,Kalama,Musyimi,Boniface Maeke,Chama Cha Uzalendo,CCU,3946,Elected,Chama Cha Uzalendo
+016,Machakos,081,Machakos Town,0399,Mua,Mwaniki,Francis Ngunga,Maendeleo Chap Chap Party,MCCP,2681,Elected,Maendeleo Chap Chap
+016,Machakos,081,Machakos Town,0400,Mutituni,Munyao,Johana,Maendeleo Chap Chap Party,MCCP,3083,Elected,Maendeleo Chapchap
+016,Machakos,081,Machakos Town,0401,Machakos Central,Nzioka,Nicholas Kitavi,Wiper Democratic Movement,WDM,6278,Elected,Wiper Democratic Movement
+016,Machakos,081,Machakos Town,0402,Mumbuni North,Kavuu,Gideon Saul,Maendeleo Chap Chap Party,MCCP,3052,Elected,Maendeleo Chap Chap
+016,Machakos,081,Machakos Town,0403,Muvuti/Kiima Kimwe,Mulinge,Joseph Musyoki,Maendeleo Chap Chap Party,MCCP,4841,Elected,Maendeleo Chap Chap
+016,Machakos,081,Machakos Town,0404,Kola,Musembi,Eric Wambua,Party of Independent Candidate of Kenya,PICK,2184,Elected,Party of Independent Candidate of Kenya
+016,Machakos,082,Mwala,0405,Mbiuni,Kaviti,Peter Kilonzo,United Democratic Alliance,UDA,6061,Elected,United Democratic Alliance
+016,Machakos,082,Mwala,0406,Makutano/Mwala,Kisila,John Brian Kioko,Maendeleo Chap Chap Party,MCCP,4692,Elected,Maendeleo Chap Chap Party
+016,Machakos,082,Mwala,0407,Masii,Musyoka,Doughlas Muema,Maendeleo Chap Chap Party,MCCP,3265,Elected,Maendeleo Chap Chap Party
+016,Machakos,082,Mwala,0408,Muthetheni,Katiti,Boniface Kyalo,United Democratic Alliance,UDA,2700,Elected,United Democratic Alliance
+016,Machakos,082,Mwala,0409,Wamunyu,Mutuku,Justus Mulwa,Peoples Trust Party,PTP,3167,Elected,Peoples Trust Party
+016,Machakos,082,Mwala,0410,Kibauni,Wambua,Paul Mutua,Peoples Trust Party,PTP,2362,Elected,Peoples Trust Party
+017,Makueni,083,Mbooni,0411,Tulimani,Mumo,Kyalo,Wiper Democratic Movement,WDM,2699,Elected,Wiper Democratic Movement
+017,Makueni,083,Mbooni,0412,Mbooni,Mulemba,Alexander Mwanza Masila,Wiper Democratic Movement,WDM,6886,Elected,Wiper Democratic Movement
+017,Makueni,083,Mbooni,0413,Kithungo/Kitundu,Wa Katete,Kisungi Kyalo Mulinge,Wiper Democratic Movement,WDM,3242,Elected,Wiper Democratic Movement
+017,Makueni,083,Mbooni,0414,Kiteta/Kisau,Mainga,Darius Kioko,Independent,IND,3626,Elected,Independent
+017,Makueni,083,Mbooni,0415,Waia-Kako,Musyoka,Dennis Mutinda,Wiper Democratic Movement,WDM,1740,Elected,Wiper Democratic Movement
+017,Makueni,083,Mbooni,0416,Kalawa,Ndambuki,Meshack Kalii,Muungano Party,MP,3771,Elected,Muungano Party
+017,Makueni,084,Kilome,0417,Kasikeu,Kavai,Reuben Musau,Muungano Party,MP,4814,Elected,Muungano Party
+017,Makueni,084,Kilome,0418,Mukaa,Muema,Joseph Muthini,Independent,IND,2756,Elected,Independent
+017,Makueni,084,Kilome,0419,Kiima Kiu/Kalanzoni,Muema,Justus Mwanzia,Wiper Democratic Movement,WDM,3821,Elected,Wiper Democratic Movement
+017,Makueni,085,Kaiti,0420,Ukia,Kimunyi,Jackson Ndolo,Muungano Party,MP,6964,Elected,Muungano Party
+017,Makueni,085,Kaiti,0421,Kee,Yulu,Urbanus Manzu,Wiper Democratic Movement,WDM,2430,Elected,Wiper Democratic Movement
+017,Makueni,085,Kaiti,0422,Kilungu,Mbindyo,Joseph Matheka,Wiper Democratic Movement,WDM,4427,Elected,Wiper Democratic Movement
+017,Makueni,085,Kaiti,0423,Ilima,Muthoka,Jonathan Musyoki,Wiper Democratic Movement,WDM,2568,Elected,Wiper Democratic Movement
+017,Makueni,086,Makueni,0424,Wote,Boniface,Felix Mateso,Wiper Democratic Movement,WDM,3701,Elected,Wiper Democratic Movement
+017,Makueni,086,Makueni,0425,Muvau/Kikuumini,Mutinda,Elizabeth Kawembe,Muungano Party,MP,5974,Elected,Muungano Party
+017,Makueni,086,Makueni,0426,Mavindini,Kimongo,Jonathan Muunda,Muungano Party,MP,4595,Elected,Muungano Party
+017,Makueni,086,Makueni,0427,Kitise/Kithuki,Munguti,Sebastian Muli,Wiper Democratic Movement,WDM,5276,Elected,Wiper Democratic Movement
+017,Makueni,086,Makueni,0428,Kathonzweni,Maneno,Bendict Kennedy,Wiper Democratic Movement,WDM,5825,Elected,Wiper Democratic Movement
+017,Makueni,086,Makueni,0429,Nzaui/Kilili/Kalamba,Mutuku,Francis Munyao,Wiper Democratic Movement,WDM,5051,Elected,Wiper Democratic Movement
+017,Makueni,086,Makueni,0430,Mbitini,Mutua,Benard Tivu,Independent,IND,2516,Elected,Independent
+017,Makueni,087,Kibwezi West,0431,Makindu,Kilonzo,Steve Nzivo,Independent,IND,3190,Elected,Independent
+017,Makueni,087,Kibwezi West,0432,Nguumo,Mwangangi,Muthiani,Wiper Democratic Movement,WDM,3411,Elected,Wiper Democratic Movement
+017,Makueni,087,Kibwezi West,0433,Kikumbulyu North,Mbalu,Jackson Muema,Maendeleo Chap Chap Party,MCCP,2627,Elected,Maendeleo Chap Chap Party
+017,Makueni,087,Kibwezi West,0434,Kikumbulyu South,Muema,Jades Kalunda,Muungano Party,MP,3234,Elected,Muungano Party
+017,Makueni,087,Kibwezi West,0435,Nguu/Masumba,Musau,Daniel Kivuva Masika,United Democratic Alliance,UDA,3316,Elected,United Democratic Alliance
+017,Makueni,087,Kibwezi West,0436,Emali/Mulala,Kaleli,Cosmas Mutunga,Maendeleo Chap Chap Party,MCCP,2521,Elected,Maendeleo Chap Chap Party
+017,Makueni,088,Kibwezi East,0437,Masongaleni,Nzoka,Bryan Kyalo,Independent,IND,2502,Elected,Independent
+017,Makueni,088,Kibwezi East,0438,Mtito Andei,Mwania,Francis Mulwa,Wiper Democratic Movement,WDM,2617,Elected,Wiper Democratic Movement
+017,Makueni,088,Kibwezi East,0439,Thange,Katumo,Erick Musyoki,Muungano Party,MP,4320,Elected,Muungano Party
+017,Makueni,088,Kibwezi East,0440,Ivingoni/Nzambani,Mutie,Harrison Mwanzia,Muungano Party,MP,5545,Elected,Muungano Party
+018,Nyandarua,089,Kinangop,0441,Engineer,Mwangi,Gichuki James,Jubilee Party,JP,4792,Elected,Jubilee Party
+018,Nyandarua,089,Kinangop,0442,Gathara,Waruiru,Kamwana Geofrey,Independent,IND,4369,Elected,Independent
+018,Nyandarua,089,Kinangop,0443,North Kinangop,Wambugu,King'ori Edinald,United Democratic Alliance,UDA,3946,Elected,United Democratic Alliance
+018,Nyandarua,089,Kinangop,0444,Murungaru,Mwangi,Maina Ebrahim,Jubilee Party,JP,4153,Elected,Jubilee Party
+018,Nyandarua,089,Kinangop,0445,Njabini/Kiburu,Kiiru,Gachomba James,Jubilee Party,JP,3569,Elected,Jubilee Party
+018,Nyandarua,089,Kinangop,0446,Nyakio,Mwangi,Njeru Zackary,United Democratic Alliance,UDA,5654,Elected,United Democratic Alliance
+018,Nyandarua,089,Kinangop,0447,Githabai,Rimui,Kaiyani Samwel,United Democratic Alliance,UDA,3529,Elected,United Democratic Alliance
+018,Nyandarua,089,Kinangop,0448,Magumu,Ndungu,Kassana Hussein,United Democratic Alliance,UDA,4781,Elected,United Democratic Alliance
+018,Nyandarua,090,Kipipiri,0449,Wanjohi,Wanjiru,Isaac Kung’u,United Democratic Alliance,UDA,9794,Elected,United Democratic Alliance
+018,Nyandarua,090,Kipipiri,0450,Kipipiri,Ngeche,Paul Wambaire,Chama Cha Kazi,CCK,3875,Elected,Chama Cha Kazi
+018,Nyandarua,090,Kipipiri,0451,Geta,Gathirimu,Samuel Chege,United Democratic Alliance,UDA,3753,Elected,United Democratic Alliance
+018,Nyandarua,090,Kipipiri,0452,Githioro,Mbae,Isaac Kamau,United Democratic Alliance,UDA,2805,Elected,United Democratic Alliance
+018,Nyandarua,091,Ol Kalou,0453,Karau,Ndungu,Daniel Gitau,United Democratic Alliance,UDA,5348,Elected,United Democratic Alliace
+018,Nyandarua,091,Ol Kalou,0454,Kanjuiri Range,Gachino,John Thuo,United Democratic Alliance,UDA,5268,Elected,United Democratic Alliace
+018,Nyandarua,091,Ol Kalou,0455,Mirangine,Wainaina,Samuel Mathu,United Democratic Alliance,UDA,4593,Elected,United Democratic Alliace
+018,Nyandarua,091,Ol Kalou,0456,Kaimbaga,Nyagah,Elijah Mwangi,United Democratic Alliance,UDA,4180,Elected,United Democratic Alliace
+018,Nyandarua,091,Ol Kalou,0457,Rurii,Kiriga,Peter Thinji,Independent,IND,5198,Elected,Independent
+018,Nyandarua,092,Ol Jorok,0458,Gathanji,Kuria,Joseph Thuo,United Democratic Alliance,UDA,3958,Elected,United Democratic Alliance
+018,Nyandarua,092,Ol Jorok,0459,Gatimu,Chege,Duncan Githinji,Independent,IND,4436,Elected,Independent
+018,Nyandarua,092,Ol Jorok,0460,Weru,Mburu,Simon Mbogo,United Democratic Alliance,UDA,6972,Elected,United Democratic Alliance
+018,Nyandarua,092,Ol Jorok,0461,Charagita,Mburu,Paul Kiruka,United Democratic Alliance,UDA,4757,Elected,United Democratic Alliance
+018,Nyandarua,093,Ndaragwa,0462,Leshau Pondo,Kamau,Peter Gathungu,United Democratic Alliance,UDA,5318,Elected,United Democratic Alliance
+018,Nyandarua,093,Ndaragwa,0463,Kiriita,Ndirangu,Milkah Wanjiru,United Democratic Alliance,UDA,3376,Elected,United Democratic Alliance
+018,Nyandarua,093,Ndaragwa,0464,Central,Maina,Peter Mwangi,United Democratic Alliance,UDA,4951,Elected,United Democratic Alliance
+018,Nyandarua,093,Ndaragwa,0465,Shamata,Karanja,Reuben Gitau,United Democratic Alliance,UDA,6256,Elected,United Democratic Alliance
+019,Nyeri,094,Tetu,0466,Dedan Kimathi,Wahinya,Gibson Kuria,United Democratic Alliance,UDA,6783,Elected,United Democratic Alliance
+019,Nyeri,094,Tetu,0467,Wamagana,Theuri,Sabastian Mugo,United Democratic Alliance,UDA,9250,Elected,United Democratic Alliance
+019,Nyeri,094,Tetu,0468,Aguthi Gaaki,Wakibia,Stanley Ngaru,Independent,IND,3891,Elected,Independent
+019,Nyeri,095,Kieni,0469,Mweiga,Kawanjiku,Njuguna Wanjiku,United Democratic Alliance,UDA,2922,Elected,United Democratic Alliance
+019,Nyeri,095,Kieni,0470,Naromoru/Kiamathaga,Kamau,Martin Matu,United Democratic Alliance,UDA,5868,Elected,United Democratic Alliance
+019,Nyeri,095,Kieni,0471,Mwiyogo/Endarasha,Mbichi,Christopher Wambugu,United Democratic Alliance,UDA,3910,Elected,United Democratic Alliance
+019,Nyeri,095,Kieni,0472,Mugunda,Mwangi,Johnstone Kamau,United Democratic Alliance,UDA,4902,Elected,United Democratic Alliance
+019,Nyeri,095,Kieni,0473,Gatarakwa,Ndegwa,Clement Warutere,United Democratic Alliance,UDA,4937,Elected,United Democratic Alliance
+019,Nyeri,095,Kieni,0474,Thegu River,Kanyi,Patrick Wachira,Independent,IND,3282,Elected,Independent
+019,Nyeri,095,Kieni,0475,Kabaru,Wambui,Patrick Muriuki,United Democratic Alliance,UDA,4749,Elected,United Democratic Alliance
+019,Nyeri,095,Kieni,0476,Gakawa,Wachira,Charity Wangui,United Democratic Alliance,UDA,2314,Elected,United Democratic Alliance
+019,Nyeri,096,Mathira,0477,Ruguru,Muriuki,Erastus Karanja,United Democratic Alliance,UDA,6824,Elected,United Democratic Alliance
+019,Nyeri,096,Mathira,0478,Magutu,Gichuhi,Jackson Kabingu,United Democratic Alliance,UDA,2719,Elected,United Democratic Alliance
+019,Nyeri,096,Mathira,0479,Iriaini,Kabatha,David Mwangi,United Democratic Alliance,UDA,5115,Elected,United Democratic Alliance
+019,Nyeri,096,Mathira,0480,Konyu,Ndaini,Julius Kamiri,United Democratic Alliance,UDA,7438,Elected,United Democratic Alliance
+019,Nyeri,096,Mathira,0481,Kirimukuyu,Ndagita,Antony Muriithi Maina,United Democratic Alliance,UDA,4880,Elected,United Democratic Alliance
+019,Nyeri,096,Mathira,0482,Karatina Town,Weru,Watson Mburungo,United Democratic Alliance,UDA,10080,Elected,United Democratic Alliance
+019,Nyeri,097,Othaya,0483,Mahiga,Mwangi,James Kanyugo,United Democratic Alliance,UDA,4290,Elected,United Democratic Alliance
+019,Nyeri,097,Othaya,0484,Iriaini,Nyaga,Wilfred Wambari,United Democratic Alliance,UDA,5277,Elected,United Democratic Alliance
+019,Nyeri,097,Othaya,0485,Chinga,Thuku,Meshack Kiruga,United Democratic Alliance,UDA,5598,Elected,United Democratic Alliance
+019,Nyeri,097,Othaya,0486,Karima,Wanderi,Eunice Wagaki,Amani National Congress,ANC,1516,Elected,Amani National Congress
+019,Nyeri,098,Mukurweini,0487,Gikondi,Gathagu,Stephen Kigotho,United Democratic Alliance,UDA,4180,Elected,United Democratic Alliance
+019,Nyeri,098,Mukurweini,0488,Rugi,Kagwi,Cyrus Ngure,United Democratic Alliance,UDA,2733,Elected,United Democratic Alliance
+019,Nyeri,098,Mukurweini,0489,Mukurweini West,Kabaire,Atanasio Gichohi,United Democratic Alliance,UDA,6022,Elected,United Democratic Alliance
+019,Nyeri,098,Mukurweini,0490,Mukurweini Central,Kibiru,Cyrus Ndiritu,Independent,IND,6194,Elected,Independent
+019,Nyeri,099,Nyeri Town,0491,Kiganjo/Mathari,Kuruga,Margaret Muthoni,Independent,IND,4068,Elected,Independent
+019,Nyeri,099,Nyeri Town,0492,Rware,Kiragu,Simon Mbogo,United Democratic Alliance,UDA,6968,Elected,United Democratic Alliance
+019,Nyeri,099,Nyeri Town,0493,Gatitu/Muruguru,Njithi,Ziporah Wangechi,United Democratic Alliance,UDA,2825,Elected,United Democratic Alliance
+019,Nyeri,099,Nyeri Town,0494,Ruringu,Gichuki,Samuel Kariuki,United Democratic Alliance,UDA,4660,Elected,United Democratic Alliance
+019,Nyeri,099,Nyeri Town,0495,Kamakwa/Mukaro,Taiti,Jonah Kamau,United Democratic Alliance,UDA,5224,Elected,United Democratic Alliance
+020,Kirinyaga,100,Mwea,0496,Mutithi,Njamumo,Jinaro Namu,United Democratic Alliance,UDA,3372,Elected,United Democratic Alliance
+020,Kirinyaga,100,Mwea,0497,Kangai,Wambu,James Njiru,United Democratic Alliance,UDA,5395,Elected,United Democratic Alliance
+020,Kirinyaga,100,Mwea,0498,Thiba,Muthura,Joseph Kiragu,The Service Party,TSP,4826,Elected,The Service Party
+020,Kirinyaga,100,Mwea,0499,Wamumu,Njiru,Peter Gitonga,Jubilee Party,JP,4206,Elected,Jubilee Party
+020,Kirinyaga,100,Mwea,0500,Nyangati,Ndambiri,Kenneth Mwendia,United Democratic Alliance,UDA,5477,Elected,United Democratic Alliance
+020,Kirinyaga,100,Mwea,0501,Murinduko,Nyaga,Charles Nyamu,The Service Party,TSP,3398,Elected,The Service Party
+020,Kirinyaga,100,Mwea,0502,Gathigiriri,Ngahu,Benson Waweru,United Democratic Alliance,UDA,2369,Elected,United Democratic Alliance
+020,Kirinyaga,100,Mwea,0503,Tebere,Karinga,Peter Muthii,United Democratic Alliance,UDA,8373,Elected,United Democratic Alliance
+020,Kirinyaga,101,Gichugu,0504,Kabare,Mbogo,Isaiah Muriithi,United Democratic Alliance,UDA,7248,Elected,United Democratic Alliance
+020,Kirinyaga,101,Gichugu,0505,Baragwi,Mathenge,David Munyi,United Democratic Alliance,UDA,7437,Elected,United Democratic Alliance
+020,Kirinyaga,101,Gichugu,0506,Njukiini,Kathuri,Timothy Kariuki,United Democratic Alliance,UDA,5522,Elected,United Democratic Alliance
+020,Kirinyaga,101,Gichugu,0507,Ngariama,Mbungu,Daniel Muriithi,United Democratic Alliance,UDA,5507,Elected,United Democratic Alliance
+020,Kirinyaga,101,Gichugu,0508,Karumandi,Muriithi,Caroline Wanjiku,United Democratic Alliance,UDA,4834,Elected,United Democratic Alliance
+020,Kirinyaga,102,Ndia,0509,Mukure,Muriuki,Thomas Mwangi,United Democratic Alliance,UDA,6475,Elected,United Democratic Alliance
+020,Kirinyaga,102,Ndia,0510,Kiine,Gakuru,Geoffrey Murimi,United Democratic Alliance,UDA,7268,Elected,United Democratic Alliance
+020,Kirinyaga,102,Ndia,0511,Kariti,Kariuki,Jeremiah Makimi,United Democratic Alliance,UDA,5934,Elected,United Democratic Alliance
+020,Kirinyaga,103,Kirinyaga Central,0512,Mutira,Wangui,David Kinyua,United Democratic Alliance,UDA,10417,Elected,United Democratic Alliance
+020,Kirinyaga,103,Kirinyaga Central,0513,Kanyekiini,Maina,Waziri Moses Migwi,United Democratic Alliance,UDA,8597,Elected,United Democratic Alliance
+020,Kirinyaga,103,Kirinyaga Central,0514,Kerugoya,Muchina,Eric Muriithi,United Democratic Alliance,UDA,6925,Elected,United Democratic Alliance
+020,Kirinyaga,103,Kirinyaga Central,0515,Inoi,Karimi,Fredrick Maina,United Democratic Alliance,UDA,6085,Elected,United Democratic Alliance
+021,Murang’a,104,Kangema,0516,Kanyenya-Ini,Wairimu,Grace Nduta,United Democratic Alliance,UDA,3963,Elected,United Democratic Alliance
+021,Murang’a,104,Kangema,0517,Muguru,Maina,Moses Muchiri,United Democratic Alliance,UDA,8703,Elected,United Democratic Alliance
+021,Murang’a,104,Kangema,0518,Rwathia,Mwangi,Keneth Kamau,United Democratic Alliance,UDA,2266,Elected,United Democratic Alliance
+021,Murang’a,105,Mathioya,0519,Gitugi,Wairagu,Edwin Mwangi,United Democratic Alliance,UDA,7896,Elected,United Democratic Alliance
+021,Murang’a,105,Mathioya,0520,Kiru,Gathoni,Morris Thuku,United Democratic Alliance,UDA,5120,Elected,United Democratic Alliance
+021,Murang’a,105,Mathioya,0521,Kamacharia,Mwangi,Gerald Wambugu,Independent,IND,4894,Elected,Independent
+021,Murang’a,106,Kiharu,0522,Wangu,Gichia,Margaret Wanjiku,Amani National Congress,ANC,4650,Elected,Amani National Congress
+021,Murang’a,106,Kiharu,0523,Mugoiri,Mwangi,John Kamwaga,United Democratic Alliance,UDA,6829,Elected,United Democratic Alliance
+021,Murang’a,106,Kiharu,0524,Mbiri,Njeri,Benard Ruiru,United Democratic Alliance,UDA,5758,Elected,United Democratic Alliance
+021,Murang’a,106,Kiharu,0525,Township,Karina,Charles Machigo,United Democratic Alliance,UDA,7439,Elected,United Democratic Alliance
+021,Murang’a,106,Kiharu,0526,Murarandia,Njuguna,Peter Munga,Independent,IND,3825,Elected,Independent
+021,Murang’a,106,Kiharu,0527,Gaturi,Njeri,Gathee Wa,Independent,IND,5223,Elected,Independent
+021,Murang’a,107,Kigumo,0528,Kahumbu,Njoroge,Chefman Isaac,United Democratic Alliance,UDA,2975,Elected,United Democratic Alliance
+021,Murang’a,107,Kigumo,0529,Muthithi,Mbau,Boniface Nganga,Independent,IND,3943,Elected,Independent
+021,Murang’a,107,Kigumo,0530,Kigumo,Njoroge,Caroline Wairimu,Amani National Congress,ANC,2953,Elected,Amani National Congress
+021,Murang’a,107,Kigumo,0531,Kangari,Mirara,Moses Macharia,United Democratic Alliance,UDA,6134,Elected,United Democratic Alliance
+021,Murang’a,107,Kigumo,0532,Kinyona,Mbugua,Liz Muthoni,United Democratic Alliance,UDA,6732,Elected,United Democratic Alliance
+021,Murang’a,108,Maragwa,0533,Kimorori/Wempa,Warisper,Elizabeth Wambui Mwangi,United Democratic Alliance,UDA,13359,Elected,United Democratic Alliance
+021,Murang’a,108,Maragwa,0534,Makuyu,Mwaura,Thomas Muteti,United Democratic Alliance,UDA,4488,Elected,United Democtratic Alliance
+021,Murang’a,108,Maragwa,0535,Kambiti,Njaramba,Chomba Laban,United Democratic Alliance,UDA,4758,Elected,United Democratic Alliance
+021,Murang’a,108,Maragwa,0536,Kamahuha,Kabera,James Karanja,Independent,IND,4879,Elected,Independent
+021,Murang’a,108,Maragwa,0537,Ichagaki,Muchoki,Hilary Muigai,United Democratic Alliance,UDA,4347,Elected,United Democratic Alliance
+021,Murang’a,108,Maragwa,0538,Nginda,Kamau,John Mwangi,United Democratic Alliance,UDA,8515,Elected,United Democratic Alliance
+021,Murang’a,109,Kandara,0539,Ng'araria,Wamwea,Simon Mwaura,United Democratic Alliance,UDA,4533,Elected,United Democratic Alliance
+021,Murang’a,109,Kandara,0540,Muruka,Ngugi,Peter Murigi,United Democratic Alliance,UDA,4442,Elected,United Democratic Alliance
+021,Murang’a,109,Kandara,0541,Kagundu-Ini,Ngigi,Samson Mukora,United Democratic Alliance,UDA,4041,Elected,United Democratic Alliance
+021,Murang’a,109,Kandara,0542,Gaichanjiru,Munyua,John Kamau,United Democratic Alliance,UDA,2494,Elected,United Democratic Alliance
+021,Murang’a,109,Kandara,0543,Ithiru,Wasary,Francis Kibe Kamau,United Democratic Alliance,UDA,8629,Elected,United Democratic Alliance
+021,Murang’a,109,Kandara,0544,Ruchu,Maina,Naomi Nyambura,United Democratic Alliance,UDA,4397,Elected,United Democratic Alliance
+021,Murang’a,110,Gatanga,0545,Ithanga,Makau,Alex Ndunda,Party of National Unity,PNU,2864,Elected,Party of National Unity
+021,Murang’a,110,Gatanga,0546,Kakuzi/Mitubiri,Kimani,Steven Mugai,United Democratic Alliance,UDA,3360,Elected,United Democratic Alliance
+021,Murang’a,110,Gatanga,0547,Mugumo-Ini,Wanyoike,Alex Wainaina,United Democratic Alliance,UDA,4379,Elected,United Democratic Alliance
+021,Murang’a,110,Gatanga,0548,Kihumbi-Ini,Mungai,Moses Gachui,United Democratic Alliance,UDA,6259,Elected,United Democratic Alliance
+021,Murang’a,110,Gatanga,0549,Gatanga,Ngugi,John Kibaiya,United Democratic Alliance,UDA,5446,Elected,United Democratic Alliance
+021,Murang’a,110,Gatanga,0550,Kariara,Mbatia,Jeremiah Clement Gichobe,United Democratic Alliance,UDA,6096,Elected,United Democratic Alliance
+022,Kiambu,111,Gatundu South,0551,Kiamwangi,Wanjiku,Kungu Smart,Tujibebe Wakenya Party,JIBEBE,4323,Elected,Tujibebe Wakenya Party
+022,Kiambu,111,Gatundu South,0552,Kiganjo,Waweru,Julius Kahura,Independent,IND,3357,Elected,Independent
+022,Kiambu,111,Gatundu South,0553,Ndarugu,Ndiba,John Njinu,United Democratic Alliance,UDA,6167,Elected,United Democratic Alliance
+022,Kiambu,111,Gatundu South,0554,Ngenda,Kigara,Joe Githui,Jubilee Party,JP,4327,Elected,Jubilee Party
+022,Kiambu,112,Gatundu North,0555,Gituamba,Wanyiri,Francis Murima,United Democratic Alliance,UDA,4437,Elected,United Democratic Alliance
+022,Kiambu,112,Gatundu North,0556,Githobokoni,Munyua,Moses Kiarie,United Democratic Alliance,UDA,2522,Elected,United Democratic Alliance
+022,Kiambu,112,Gatundu North,0557,Chania,Kibuu,Joseph Mwangi,United Democratic Alliance,UDA,6131,Elected,United Democratic Alliance
+022,Kiambu,112,Gatundu North,0558,Mangu,Mburu,Patrick Mwangi,United Democratic Alliance,UDA,5483,Elected,United Democratic Alliance
+022,Kiambu,113,Juja,0559,Murera,Wambiri,Moses Ngatha,United Democratic Alliance,UDA,4308,Elected,United Democratic Alliance
+022,Kiambu,113,Juja,0560,Theta,Munana,Moses Muiruri,United Democratic Alliance,UDA,9759,Elected,United Democratic Alliance
+022,Kiambu,113,Juja,0561,Juja,Mwangi,Jeremiah Kiama,Chama Cha Kazi,CCK,8660,Elected,Chama Cha Kazi
+022,Kiambu,113,Juja,0562,Witeithie,Ngugi,Patrick Mwiberi,United Democratic Alliance,UDA,7170,Elected,United Democratic Alliance
+022,Kiambu,113,Juja,0563,Kalimoni,Mucheke,Godffrey Waiyaki,United Democratic Alliance,UDA,6681,Elected,United Democratic Alliance
+022,Kiambu,114,Thika Town,0564,Township,Kimani,Kennedy Kentams Mwangi,United Democratic Alliance,UDA,10538,Elected,United Democratic Alliance
+022,Kiambu,114,Thika Town,0565,Kamenu,Mungai,Peter Mburu,United Democratic Alliance,UDA,19899,Elected,United Democratic Alliance
+022,Kiambu,114,Thika Town,0566,Hospital,Njue,John Njiru,United Democratic Alliance,UDA,7457,Elected,United Democratic Alliance
+022,Kiambu,114,Thika Town,0567,Gatuanyaga,Jackma,Jackson Karanja Kungu,United Democratic Alliance,UDA,2521,Elected,United Democratic Alliance
+022,Kiambu,114,Thika Town,0568,Ngoliba,Njama,Joachim Mwangi,Jubilee Party,JP,2280,Elected,Jubilee Party
+022,Kiambu,115,Ruiru,0569,Gitothua,Kamande,John Njogu,United Democratic Alliance,UDA,4459,Elected,United Democratic Alliance
+022,Kiambu,115,Ruiru,0570,Biashara,Nduta,Kimani,Tujibebe Wakenya Party,JIBEBE,9388,Elected,Tujibebe Wakenya Party
+022,Kiambu,115,Ruiru,0571,Gatongora,Kuria,Daniel Gitau,United Democratic Alliance,UDA,3317,Elected,United Democratic Alliance
+022,Kiambu,115,Ruiru,0572,Kahawa / Sukari,Obudho,Kennedy Odhiambo,Jubilee Party,JP,2101,Elected,Jubilee Party
+022,Kiambu,115,Ruiru,0573,Kahawa Wendani,Sinne,Brian Simiyu,United Democratic Alliance,UDA,3504,Elected,United Democratic Alliance
+022,Kiambu,115,Ruiru,0574,Kiuu,Mbugua,Zacharia Macharia,United Democratic Alliance,UDA,6341,Elected,United Democratic Alliance
+022,Kiambu,115,Ruiru,0575,Mwiki,Anampiu,Donna Kendi,United Democratic Alliance,UDA,9569,Elected,United Democratic Alliance
+022,Kiambu,115,Ruiru,0576,Mwihoko,Gikanga,George Ng’ang’a,Chama Cha Kazi,CCK,2690,Elected,Chama Cha Kazi
+022,Kiambu,116,Githunguri,0577,Githunguri,Kamau,Joseph Muhinja,United Democratic Alliance,UDA,9915,Elected,United Democratic Alliance
+022,Kiambu,116,Githunguri,0578,Githiga,Wanjiku,Ruth Waithira,United Democratic Alliance,UDA,7008,Elected,United Democratic Alliance
+022,Kiambu,116,Githunguri,0579,Ikinu,Thuo,Cedric Gachunga,United Democratic Alliance,UDA,3925,Elected,United Democratic Alliance
+022,Kiambu,116,Githunguri,0580,Ngewa,Gitau,Charles Kangethe,United Democratic Alliance,UDA,4886,Elected,United Democratic Alliance
+022,Kiambu,116,Githunguri,0581,Komothai,Wanyutu,Waweru,Chama Cha Kazi,CCK,3591,Elected,Chama Cha Kazi
+022,Kiambu,117,Kiambu,0582,Ting’ang’a,Mwaura,Lawrence,Tujibebe Wakenya Party,JIBEBE,3465,Elected,Tujibebe Wakenya Party
+022,Kiambu,117,Kiambu,0583,Ndumberi,Nyokabi,David Chogi,United Democratic Alliance,UDA,4891,Elected,United Democratic Alliance
+022,Kiambu,117,Kiambu,0584,Riabai,Gachui,Hezron Mwangi,United Democratic Alliance,UDA,4327,Elected,United Democratic Alliance
+022,Kiambu,117,Kiambu,0585,Township,Wanjiru,Francis Koina,United Democratic Alliance,UDA,12331,Elected,United Democratic Alliance
+022,Kiambu,118,Kiambaa,0586,Cianda,Kienjeku,Joseph Koigi,United Democratic Alliance,UDA,3546,Elected,United Democratic Alliance
+022,Kiambu,118,Kiambaa,0587,Karuri,Wainaina,Peter Njoroge,Tujibebe Wakenyaparty,JIBEBE,5605,Elected,Tujibebe Wakenyaparty
+022,Kiambu,118,Kiambaa,0588,Ndenderu,Wanjiru,David Mwaura,United Democratic Alliance,UDA,7517,Elected,United Democratic Alliance
+022,Kiambu,118,Kiambaa,0589,Muchatha,Kamau,Kenneth Karanja,United Democratic Alliance,UDA,6674,Elected,United Democratic Alliance
+022,Kiambu,118,Kiambaa,0590,Kihara,Muthondu,John Ngure,Jubilee Party,JP,4468,Elected,Jubilee Party
+022,Kiambu,119,Kabete,0591,Gitaru,Karanja,Jane Thogori,United Democratic Alliance,UDA,5245,Elected,United Democratic Alliance
+022,Kiambu,119,Kabete,0592,Muguga,Thumbi,Peter Kamau,United Democratic Alliance,UDA,6818,Elected,United Democratic Alliance
+022,Kiambu,119,Kabete,0593,Nyadhuna,Ngugi,Edward Kinyanjui,United Democratic Alliance,UDA,5135,Elected,United Democratic Alliance
+022,Kiambu,119,Kabete,0594,Kabete,Hinga,Grace,United Democratic Alliance,UDA,3720,Elected,United Democratic Alliance
+022,Kiambu,119,Kabete,0595,Uthiru,Ndungu,Erick Warugu,United Democratic Alliance,UDA,3977,Elected,United Democratic Alliance
+022,Kiambu,120,Kikuyu,0596,Karai,Kimani,Samuel Njoroge Icembe,United Democratic Alliance,UDA,5072,Elected,United Democratic Alliance
+022,Kiambu,120,Kikuyu,0597,Nachu,Kimani,George Njoroge,United Democratic Alliance,UDA,6327,Elected,United Democratic Alliance
+022,Kiambu,120,Kikuyu,0598,Sigona,Munyaka,Naphtaly Ngugi,United Democratic Alliance,UDA,9384,Elected,United Democratic Alliance
+022,Kiambu,120,Kikuyu,0599,Kikuyu,Kamau,James Boro,United Democratic Alliance,UDA,6851,Elected,United Democratic Alliance
+022,Kiambu,120,Kikuyu,0600,Kinoo,Kimani,Evanson Muigu,United Democratic Alliance,UDA,5333,Elected,United Democratic Alliance
+022,Kiambu,121,Limuru,0601,Bibirioni,Kamau,Christopher Ireri,United Democratic Alliance,UDA,6426,Elected,United Democratic Alliance
+022,Kiambu,121,Limuru,0602,Limuru Central,Nduta,Josephine Muongi,United Democratic Alliance,UDA,9971,Elected,United Democratic Alliance
+022,Kiambu,121,Limuru,0603,Limuru East,Wambui,Paul Macharia,United Democratic Alliance,UDA,3925,Elected,United Democratic Alliance
+022,Kiambu,121,Limuru,0604,Ngecha-Tigoni,Ngaruiya,Patrick Kimani,United Democratic Alliance,UDA,6201,Elected,United Democratic Alliance
+022,Kiambu,121,Limuru,0605,Ndeiya,Mbuiyu,Nelson Munga,United Democratic Alliance,UDA,4997,Elected,United Democratic Alliance
+022,Kiambu,122,Lari,0606,Kinale,Kiranga,Dominic Mbugua,United Democratic Alliance,UDA,5624,Elected,United Democratic Alliance
+022,Kiambu,122,Lari,0607,Kijabe,Wamwere,Stephen Nyutu,United Democratic Alliance,UDA,9235,Elected,United Democratic Alliance
+022,Kiambu,122,Lari,0608,Nyanduma,Chege,Beth Wanjiku,United Democratic Alliance,UDA,6386,Elected,United Democratic Alliance
+022,Kiambu,122,Lari,0609,Kamburu,Wainaina,Samuel Mbeere,Independent,IND,2836,Elected,Independent
+022,Kiambu,122,Lari,0610,Lari/Kirenga,Githing’a,Josphat Kinyanjui,Independent,IND,3248,Elected,Independent
+023,Turkana,123,Turkana North,0611,Kaeris,Napion,Patrick Ewoton,United Democratic Alliance,UDA,2767,Elected,United Democratic Alliance
+023,Turkana,123,Turkana North,0612,Lake Zone,Ekwar,Michael Egelan,United Democratic Alliance,UDA,2115,Elected,United Democratic Alliance
+023,Turkana,123,Turkana North,0613,Lapur,Michael,Ewoi Emase,United Democratic Alliance,UDA,1544,Elected,United Democratic Alliance
+023,Turkana,123,Turkana North,0614,Kaaleng/ Kaikor,Ebei,Abdi Fatar Kapua,United Democratic Alliance,UDA,2191,Elected,United Democratic Alliance
+023,Turkana,123,Turkana North,0615,Kibish,Aule,Naoyakope Ebenyo,Mabadiliko Party of Kenya,MAPK,1115,Elected,Mabadiliko Party of Kenya
+023,Turkana,123,Turkana North,0616,Nakalale,Kalimapus,Dedan Ngingaskou,Orange Democratic Movement,ODM,2673,Elected,Orange Democratic Movement
+023,Turkana,124,Turkana West,0617,Kakuma,Lokwee,Emoni Eliud,Jubilee Party,JP,6657,Elected,Jubilee Party
+023,Turkana,124,Turkana West,0618,Lopur,Eweet,Topos Gilbert,United Democratic Alliance,UDA,2253,Elected,United Democratic Alliance
+023,Turkana,124,Turkana West,0619,Letea,Namuya,Francis Ngimusia,Jubilee Party,JP,1545,Elected,Jubilee Party
+023,Turkana,124,Turkana West,0620,Songot,Bethwel,Lochor Kobongin,United Democratic Alliance,UDA,1742,Elected,United Democratic Alliance
+023,Turkana,124,Turkana West,0621,Kalobeyei,Apuron,Julius Edung,Jubilee Party,JP,1549,Elected,Jubilee Party
+023,Turkana,124,Turkana West,0622,Lokichoggio,Ekipor,Lobwin Vincent,Jubilee Party,JP,1025,Elected,Jubilee Party
+023,Turkana,124,Turkana West,0623,Nanaam,Ekuwam,Philip Lomoria,United Democratic Alliance,UDA,1305,Elected,United Democratic Alliance
+023,Turkana,125,Turkana Central,0624,Kerio Delta,Lotiang,David Ekod,United Democratic Alliance,UDA,3317,Elected,United Democratic Alliance
+023,Turkana,125,Turkana Central,0625,Kangatotha,Lonyait,Alany Mathew,United Democratic Alliance,UDA,3440,Elected,United Democratic Alliance
+023,Turkana,125,Turkana Central,0626,Kalokol,Ebenyo,Michael Epem,Independent,IND,1625,Elected,Independent
+023,Turkana,125,Turkana Central,0627,Lodwar Township,Itabo,Ruth Kuya,United Democratic Alliance,UDA,2611,Elected,United Democratic Alliance
+023,Turkana,125,Turkana Central,0628,Kanamkemer,Loyelei,James Ikeny,United Democratic Alliance,UDA,1962,Elected,United Democratic Alliance
+023,Turkana,126,Loima,0629,Kotaruk Lobei,Lemuya,Anarclet Esekhon,Forum for Restoration of Democracy - Kenya,FORD-K,1531,Elected,Forum for Restoration of Democracy- Kenya
+023,Turkana,126,Loima,0630,Turkwel,Edukon,Stephen Ekamais,United Democratic Alliance,UDA,3992,Elected,United Democratic Alliance
+023,Turkana,126,Loima,0631,Loima,Amojong,Mark Akeru,United Democratic Alliance,UDA,1112,Elected,United Democratic Alliance
+023,Turkana,126,Loima,0632,Lokiriama Lorengippi,Lopayo,Lomuria Lawrence,Orange Democratic Movement,ODM,1227,Elected,Orange Democratic Movement
+023,Turkana,127,Turkana South,0633,Kaputir,Ekaale,Aemun Michael,United Democratic Alliance,UDA,1243,Elected,United Democratic Alliance
+023,Turkana,127,Turkana South,0634,Katilu,Etubon,William Samal,United Democratic Alliance,UDA,3862,Elected,United Democratic Alliance
+023,Turkana,127,Turkana South,0635,Lobokat,Elimlim,Samwel Aliwo,United Democratic Alliance,UDA,909,Elected,United Democratic Alliance
+023,Turkana,127,Turkana South,0636,Kalapata,Nauyongorot,Linus Echeme,United Democratic Alliance,UDA,894,Elected,United Democratic Alliance
+023,Turkana,127,Turkana South,0637,Lokichar,Lomodo,Lokaale Samwel,Jubilee Party,JP,3522,Elected,Jubilee Party
+023,Turkana,128,Turkana East,0638,Kapedo/Napeitom,Lolim,Willy Nalimo,Orange Democratic Movement,ODM,772,Elected,Orange Democratic Movement
+023,Turkana,128,Turkana East,0639,Katilia,Alphonse,Loteder A,Independent,IND,1680,Elected,Independent
+023,Turkana,128,Turkana East,0640,Lokori/Kochodin,Ngasike,Willy Napuyo,United Democratic Alliance,UDA,2887,Elected,United Democratic Alliance
+024,West Pokot,129,Kapenguria,0641,Riwo,Alukulem,David Jumaa,United Democratic Alliance,UDA,3118,Elected,United Democratic Alliance
+024,West Pokot,129,Kapenguria,0642,Kapenguria,Mastaluk,Richard Achekek,United Democratic Alliance,UDA,3760,Elected,United Democratic Alliance
+024,West Pokot,129,Kapenguria,0643,Mnagei,Todosia,Richard Ruto,United Democratic Alliance,UDA,5289,Elected,United Democratic Alliance
+024,West Pokot,129,Kapenguria,0644,Siyoi,Serem,Esther Chemtai,United Democratic Alliance,UDA,2646,Elected,United Democratic Alliance
+024,West Pokot,129,Kapenguria,0645,Endugh,Siywat,Plimo Victor,Kenya Africa National Union,KANU,3135,Elected,Kenya Africa National Union
+024,West Pokot,129,Kapenguria,0646,Sook,Poghen,Martin Komongiro,United Democratic Alliance,UDA,2761,Elected,United Democratic Alliance
+024,West Pokot,130,Sigor,0647,Sekerr,Mengich,Jane Chepaty,Kenya Union Party,KUP,5170,Elected,Kenya Union Party
+024,West Pokot,130,Sigor,0648,Masool,Chekeruk,Wilson Pkerker,Kenya African National Union,KANU,3347,Elected,Kenya African National Union
+024,West Pokot,130,Sigor,0649,Lomut,Toungole,Jacob Pkiach,United Democratic Alliance,UDA,4032,Elected,United Democratic Alliance
+024,West Pokot,130,Sigor,0650,Weiwei,Longarinyang,Moiben David,Kenya African National Union,KANU,4633,Elected,Kenya African National Union
+024,West Pokot,131,Kacheliba,0651,Suam,Akasile,Emmanuel Lochaun,Kenya African National Union,KANU,3333,Elected,Kenya African National Union
+024,West Pokot,131,Kacheliba,0652,Kodich,Loktary,Paul Ywapamoy,Jubilee Party,JP,2899,Elected,Jubilee Party
+024,West Pokot,131,Kacheliba,0653,Kasei,Losia,Krop Francis,United Democratic Alliance,UDA,2944,Elected,United Democratic Alliance
+024,West Pokot,131,Kacheliba,0654,Kapchok,Lokor,Yerer Peter,Kenya Union Party,KUP,3208,Elected,Kenya Union Party
+024,West Pokot,131,Kacheliba,0655,Kiwawa,Chumel,Joshua,Kenya Union Party,KUP,3194,Elected,Kenya Union Party
+024,West Pokot,131,Kacheliba,0656,Alale,Giratum,Johnbosco,United Democratic Alliance,UDA,3548,Elected,United Demoractic Alliance
+024,West Pokot,132,Pokot South,0657,Chepareria,Lokomol,Patrick Patey,Kenya Union Party,KUP,6390,Elected,Kenya Union Party
+024,West Pokot,132,Pokot South,0658,Batei,Yusuf,Long’iro,United Democratic Alliance,UDA,6223,Elected,United Democratic Alliance
+024,West Pokot,132,Pokot South,0659,Lelan,Korwasia,James Kapeli,Independent,IND,3761,Elected,Independent
+024,West Pokot,132,Pokot South,0660,Tapach,Korinyang,Samwel Timtim,Kenya Union Party,KUP,4830,Elected,Kenya Union Party
+025,Samburu,133,Samburu West,0661,Lodokejek,Lekuchula,David Leinas,United Democratic Alliance,UDA,1563,Elected,United Democratic Alliance
+025,Samburu,133,Samburu West,0662,Suguta Marmar,Leleruk,James Koileken,Kenya African National Union,KANU,2629,Elected,Kenya African National Union
+025,Samburu,133,Samburu West,0663,Maralal,Loloju,Joseph Lekoren,Jubilee Party,JP,5460,Elected,Jubilee Party
+025,Samburu,133,Samburu West,0664,Loosuk,Lenamparasio,Phelix Caunda,United Democratic Alliance,UDA,2126,Elected,United Democratic Alliance
+025,Samburu,133,Samburu West,0665,Poro,Leerte,Patrick,Amani National Congress,ANC,1084,Elected,Amani National Congress
+025,Samburu,134,Samburu North,0666,Elbarta,Leitoro,Jeremiah Loitemu,Jubilee Party,JP,1429,Elected,Jubilee Party
+025,Samburu,134,Samburu North,0667,Nachola,Lorunyei,Lawrence Sebastian,United Democratic Alliance,UDA,878,Elected,United Democratic Alliance
+025,Samburu,134,Samburu North,0668,Ndoto,Lealmusia,Ali,Party of National Unity,PNU,2305,Elected,Party of National Unity
+025,Samburu,134,Samburu North,0669,Nyiro,Lemoosa,Maura Lekuram,Jubilee Party,JP,1965,Elected,Jubilee Party
+025,Samburu,134,Samburu North,0670,Angata Nanyekie,Leshimpiro,Paul Husima,Jubilee Party,JP,1300,Elected,Jubilee Party
+025,Samburu,134,Samburu North,0671,Baawa,Lenanguram,James Ntiituk,Jubilee Party,JP,959,Elected,Jubilee Party
+025,Samburu,135,Samburu East,0672,Waso,Lpesina,Kelvin Lemantaan,United Democratic Alliance,UDA,2366,Elected,United Democratic Alliance
+025,Samburu,135,Samburu East,0673,Wamba West,Lemartile,Francis Ltirisen,Jubilee Party,JP,1993,Elected,Jubilee Party
+025,Samburu,135,Samburu East,0674,Wamba East,Lelenkeju,Jackson Layan,United Democratic Alliance,UDA,1372,Elected,United Democratic Alliance
+025,Samburu,135,Samburu East,0675,Wamba North,Lentukunye,Christopher,Jubilee Party,JP,1765,Elected,Jubilee Party
+026,Trans Nzoia,136,Kwanza,0676,Kapomboi,Were,Kefa Wafula Karoli,United Democratic Alliance,UDA,4619,Elected,United Democratic Alliance
+026,Trans Nzoia,136,Kwanza,0677,Kwanza,Lubano,Sarah Nekesa Simiyu,Democratic Action Party - Kenya,DAP-K,2476,Elected,Democratic Action Party
+026,Trans Nzoia,136,Kwanza,0678,Keiyo,Mugushu,Kennedy Muthee,Orange Democratic Movement,ODM,2593,Elected,Orange Democratic Movement
+026,Trans Nzoia,136,Kwanza,0679,Bidii,Gitau,James Mwangi,United Democratic Alliance,UDA,3068,Elected,United Democratic Alliance
+026,Trans Nzoia,137,Endebess,0680,Chepchoina,Chakali,Peter Barasa,United Democratic Alliance,UDA,3597,Elected,United Democratic Alliance
+026,Trans Nzoia,137,Endebess,0681,Endebess,Ndiwa,Kibet,United Democratic Alliance,UDA,2599,Elected,United Democratic Alliance
+026,Trans Nzoia,137,Endebess,0682,Matumbei,Mutai,Margaret Kapsulel,United Democratic Alliance,UDA,4778,Elected,United Democratic Alliance
+026,Trans Nzoia,138,Saboti,0683,Kinyoro,Kipekee,Andrew Kibet,United Democratic Alliance,UDA,4656,Elected,United Democratic Alliance
+026,Trans Nzoia,138,Saboti,0684,Matisi,Mahanga,Obed Mwale,African National Congress,ANC,5180,Elected,African National Congress
+026,Trans Nzoia,138,Saboti,0685,Tuwani,Were,Francis Obingo,Orange Democratic Movement,ODM,4792,Elected,Orange Democrati Movement
+026,Trans Nzoia,138,Saboti,0686,Saboti,Chelott,Bonface Wanyonyi,Democratic Action Party - Kenya,DAP-K,3080,Elected,Democratic Action Party of Kenya
+026,Trans Nzoia,138,Saboti,0687,Machewa,Wambwa,Geofrey Kisiangani,Forum for Restoration of Democracy - Kenya,FORD-K,3181,Elected,Forum for Restoration of Democracy - Kenya
+026,Trans Nzoia,139,Kiminini,0688,Kiminini,Machinga,Joshua Amwai,Forum for Restoration of Democracy - Kenya,FORD-K,1877,Elected,Forum for Restoration of Democracy - Kenya
+026,Trans Nzoia,139,Kiminini,0689,Waitaluk,Bks,Lusweti Furaha,Forum for Restoration of Democracy - Kenya,FORD-K,3647,Elected,Forum for Restoration of Democracy - Kenya
+026,Trans Nzoia,139,Kiminini,0690,Sirende,Weswa,Alfred Wafula,Democratic Action Party - Kenya,DAP-K,2272,Elected,Democratic Action Party -Kenya
+026,Trans Nzoia,139,Kiminini,0691,Hospital,Wafula,Erick Wekhomba,Democratic Action Party - Kenya,DAP-K,2561,Elected,Democratic Action Party -Kenya
+026,Trans Nzoia,139,Kiminini,0692,Sikhendu,Kutitila,Andrew Sichangi,Democratic Action Party - Kenya,DAP-K,2450,Elected,Democratic Action Party -Kenya
+026,Trans Nzoia,139,Kiminini,0693,Nabiswa,Jamanuru,Martin Simiyu,Democratic Action Party - Kenya,DAP-K,5366,Elected,Democratic Action Party -Kenya
+026,Trans Nzoia,140,Cherangany,0694,Sinyerere,Chingi,John Makhanu,Democratic Action Party - Kenya,DAP-K,3385,Elected,Democratic Action Party-Kenya
+026,Trans Nzoia,140,Cherangany,0695,Makutano,Rono,Emily Chepchirchir,Independent,IND,2228,Elected,Independent
+026,Trans Nzoia,140,Cherangany,0696,Kaplamai,Mosbei,Daniel Kiprugut,United Democratic Alliance,UDA,2926,Elected,United Democratic Alliance
+026,Trans Nzoia,140,Cherangany,0697,Motosiet,Kurgat,Jacquiline,United Democratic Alliance,UDA,5897,Elected,United Democratic Alliance
+026,Trans Nzoia,140,Cherangany,0698,Cherangany/Suwerwa,Koech,Edwin Kosgei,United Democratic Alliance,UDA,5522,Elected,United Democratic Alliance
+026,Trans Nzoia,140,Cherangany,0699,Chepsiro/Kiptoror,Birir,Abraham Kipchumba Kirwa,United Democratic Alliance,UDA,3481,Elected,United Democratic Alliance
+026,Trans Nzoia,140,Cherangany,0700,Sitatunga,Tanui,Simon Murei,United Democratic Alliance,UDA,4303,Elected,United Democratic Alliance
+027,Uasin Gishu,141,Soy,0701,Mo's Bridge,Kimaiyo,Patrick Kimeli,Independent,IND,4138,Elected,Independent
+027,Uasin Gishu,141,Soy,0702,Kapkures,Tarus,David Kiptoo,United Democratic Alliance,UDA,3164,Elected,United Democratic Alliance
+027,Uasin Gishu,141,Soy,0703,Ziwa,Kodi,Ngeti Ezekiel,United Democratic Alliance,UDA,11144,Elected,United Democratic Alliance
+027,Uasin Gishu,141,Soy,0704,Segero/Barsombe,Maina,Nathan Malamoch,United Democratic Alliance,UDA,7148,Elected,United Democratic Alliance
+027,Uasin Gishu,141,Soy,0705,Kipsomba,Boroswa,Mary Goretti,United Democratic Alliance,UDA,4652,Elected,United Democratic Alliance
+027,Uasin Gishu,141,Soy,0706,Soy,Kiptanui,Chirchir Isaack,United Democratic Alliance,UDA,4704,Elected,United Democratic Alliance
+027,Uasin Gishu,141,Soy,0707,Kuinet/Kapsuswa,Chepchirchir,Sugut Rebecca,United Democratic Alliance,UDA,8164,Elected,United Democratic Alliance
+027,Uasin Gishu,142,Turbo,0708,Ngenyilel,Natui,Benjamin Kimeli,United Democratic Alliance,UDA,5856,Elected,United Democratic Alliance
+027,Uasin Gishu,142,Turbo,0709,Tapsagoi,Bitok,Nicholas Kipruto,United Democratic Alliance,UDA,11233,Elected,United Democratic Alliance
+027,Uasin Gishu,142,Turbo,0710,Kamagut,Sawe,Samuel Kipsang,United Democratic Alliance,UDA,9952,Elected,United Democratic Alliance
+027,Uasin Gishu,142,Turbo,0711,Kiplombe,Lagat,Gilbert Kipchumb,United Democratic Alliance,UDA,9534,Elected,United Democratic Alliance
+027,Uasin Gishu,142,Turbo,0712,Kapsaos,Samoei,Isaac Kibet,United Democratic Alliance,UDA,3961,Elected,United Democratic Alliance
+027,Uasin Gishu,142,Turbo,0713,Huruma,Wanjohi,Peter Kimani,Jubilee Party,JP,8003,Elected,Jubilee Pary
+027,Uasin Gishu,143,Moiben,0714,Tembelio,Kapkea,Evans Kipruto,United Democratic Alliance,UDA,8967,Elected,United Democratic Alliance
+027,Uasin Gishu,143,Moiben,0715,Sergoit,Keitany,David Biwott,United Democratic Alliance,UDA,7090,Elected,United Democratic Alliance
+027,Uasin Gishu,143,Moiben,0716,Karuna/Meibeki,Serem,James Kiprotich,United Democratic Alliance,UDA,8684,Elected,United Democratic Alliance
+027,Uasin Gishu,143,Moiben,0717,Moiben,Toroitich,Hillary Kipchumba,United Democratic Alliance,UDA,6952,Elected,United Democratic Alliance
+027,Uasin Gishu,143,Moiben,0718,Kimumu,Malel,Sarah Jelagat,United Democratic Alliance,UDA,11915,Elected,United Democratic Alliance
+027,Uasin Gishu,144,Ainabkoi,0719,Kapsoya,Kemboi,Isaack Kirwa,United Democratic Alliance,UDA,6877,Elected,United Democratic Alliance
+027,Uasin Gishu,144,Ainabkoi,0720,Kaptagat,Ngetich,Jonathan Kiprop,United Democratic Alliance,UDA,8242,Elected,United Democratic Alliance
+027,Uasin Gishu,144,Ainabkoi,0721,Ainabkoi/Olare,Chepkonga,Gilbert Kiptoo,United Democratic Alliance,UDA,8202,Elected,United Democratic Alliance
+027,Uasin Gishu,145,Kapseret,0722,Simat/Kapseret,Kebeney,Moses Kipchumba,United Democratic Alliance,UDA,10210,Elected,United Democratic Alliance
+027,Uasin Gishu,145,Kapseret,0723,Kipkenyo,Letting,David Kimeli,United Democratic Alliance,UDA,5004,Elected,United Democratic Alliance
+027,Uasin Gishu,145,Kapseret,0724,Ngeria,Kering,Richard Kipkirong,United Democratic Alliance,UDA,4738,Elected,United Democratic Alliance
+027,Uasin Gishu,145,Kapseret,0725,Megun,Sang,Julius Kibet,United Democratic Alliance,UDA,4351,Elected,United Democratic Alliance
+027,Uasin Gishu,145,Kapseret,0726,Langas,Mwangi,Francis Muya,Jubilee Party,JP,5859,Elected,Jubilee Party
+027,Uasin Gishu,146,Kesses,0727,Racecourse,Kiptanui,Amos Kimeli,United Democratic Alliance,UDA,9431,Elected,United Democratic Alliance
+027,Uasin Gishu,146,Kesses,0728,Cheptiret/Kipchamo,Koskei,Gilbert Kipsang,Independent,IND,6638,Elected,Independent
+027,Uasin Gishu,146,Kesses,0729,Tulwet/Chuiyat,Songok,Julius Kiptoo,United Democratic Alliance,UDA,12081,Elected,United Democratic Alliance
+027,Uasin Gishu,146,Kesses,0730,Tarakwa,Rugut,Thomas Kipyego,United Democratic Alliance,UDA,10330,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,147,Marakwet East,0731,Kapyego,Chebet,Joseph Kipkorir,United Democratic Alliance,UDA,3458,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,147,Marakwet East,0732,Sambirir,Suter,Paul Kipkemoi,United Democratic Alliance,UDA,5643,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,147,Marakwet East,0733,Endo,Kibiwott,Jeremiah Kiptum,United Democratic Alliance,UDA,6709,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,147,Marakwet East,0734,Embobur/Embolot,Kipyatich,Paul Kipchumba,United Democratic Alliance,UDA,3021,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,148,Marakwet West,0735,Lelan,Kurgat,Pricillah Jepkoech,United Democratic Alliance,UDA,7626,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,148,Marakwet West,0736,Sengwer,Kiptoo,Asbel Kisang,Independent,IND,3654,Elected,Independent
+028,Elgeyo Marakwet,148,Marakwet West,0737,Cherang’any/Chebororowa,Kosgei,Evans Kimutai,United Democratic Alliance,UDA,6088,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,148,Marakwet West,0738,Moiben /Kuserwo,Kiplagat,Hillary Kipchirchir,United Democratic Alliance,UDA,5230,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,148,Marakwet West,0739,Kapsowar,Kipruto,Joshua,United Democratic Alliance,UDA,8892,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,148,Marakwet West,0740,Arror,Mutwol,Justine Kosgei,Independent,IND,2333,Elected,Independent
+028,Elgeyo Marakwet,149,Keiyo North,0741,Emsoo,Cheboiboch,Christopher Kangogo,United Democratic Alliance,UDA,2887,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,149,Keiyo North,0742,Kamariny,Cheptiony,Benjamin Kipkemboi,United Democratic Alliance,UDA,10841,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,149,Keiyo North,0743,Kapchemutwa,Cheruiyot,Stephen Kemboi,United Democratic Alliance,UDA,11196,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,149,Keiyo North,0744,Tambach,Chesire,Dominic,United Democratic Alliance,UDA,4823,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,150,Keiyo South,0745,Kaptarakwa,Kimutai,Mathew Cheruiyot,United Democratic Alliance,UDA,4953,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,150,Keiyo South,0746,Chepkorio,Koima,John Kimeli,United Democratic Alliance,UDA,10591,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,150,Keiyo South,0747,Soy North,Chepseba,Simeon Kibet,United Democratic Alliance,UDA,4652,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,150,Keiyo South,0748,Soy South,Tanui,Jonah Korir,United Democratic Alliance,UDA,5949,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,150,Keiyo South,0749,Kabiemit,Barsulai,Alfred Kipkoech,United Democratic Alliance,UDA,4880,Elected,United Democratic Alliance
+028,Elgeyo Marakwet,150,Keiyo South,0750,Metkei,Kibire,Lawi Kipng’etich,United Democratic Alliance,UDA,3140,Elected,United Democratic Alliance
+029,Nandi,151,Tinderet,0751,Songhor/Soba,Chelulei,Raymond Kipkoech,United Democratic Alliance,UDA,12501,Elected,United Democratic Alliance
+029,Nandi,151,Tinderet,0752,Tindiret,Birech,Paul Kipkemboi,United Democratic Alliance,UDA,7623,Elected,United Democratic Alliance
+029,Nandi,151,Tinderet,0753,Chemelil/Chemase,Martin,Douglas,United Democratic Alliance,UDA,4069,Elected,United Democratic Alliance
+029,Nandi,151,Tinderet,0754,Kapsimotwo,Korir,Korir Edwin Kipchumba,United Democratic Alliance,UDA,3836,Elected,United Democratic Alliance
+029,Nandi,152,Aldai,0755,Kabwareng,Kagoni,Hassan Majani,Forum for Restoration of Democracy - Kenya,FORD-K,3201,Elected,Forum for Restoration of Democracy - Kenya
+029,Nandi,152,Aldai,0756,Terik,Kirwa,Eliud,Independent,IND,2500,Elected,Independent
+029,Nandi,152,Aldai,0757,Kemeloi Maraba,Kutto,Trufosa Jelagat,United Democratic Alliance,UDA,5949,Elected,United Democratic Alliance
+029,Nandi,152,Aldai,0758,Kobujoi,Sang,Mathew Kiprotich,United Democratic Alliance,UDA,6453,Elected,United Democratic Alliance
+029,Nandi,152,Aldai,0759,Kaptumo Kaboi,Mosbei,Isaac Yitzhak,United Democratic Alliance,UDA,9517,Elected,United Democratic Alliance
+029,Nandi,152,Aldai,0760,Koyo Ndurio,Sangutei,Davies Boor,United Democratic Alliance,UDA,8757,Elected,United Democratic Alliance
+029,Nandi,153,Nandi Hills,0761,Nandi Hills,Kiprop,Edwin,United Democratic Alliance,UDA,10236,Elected,United Democratic Alliance
+029,Nandi,153,Nandi Hills,0762,Chepkunyuk,Keter,John Kiprotich,United Democratic Alliance,UDA,9353,Elected,United Democratic Alliance
+029,Nandi,153,Nandi Hills,0763,Ol’lessos,Maina,Isaiah,United Democratic Alliance,UDA,6146,Elected,United Democratic Alliance
+029,Nandi,153,Nandi Hills,0764,Kapchorua,Bett,Richard Kipkosgei,United Democratic Alliance,UDA,5716,Elected,United Democratic Alliance
+029,Nandi,154,Chesumei,0765,Chemundu/Kapngetung,Keter,Julius Kipruto,United Democratic Alliance,UDA,5335,Elected,United Democratic Alliance
+029,Nandi,154,Chesumei,0766,Kosirai,Keino,Sarah Rubety,Independent,IND,6093,Elected,Independent
+029,Nandi,154,Chesumei,0767,Lelmokwo/Ngechek,Arusei,Julius Kipkosgei,United Democratic Alliance,UDA,6359,Elected,United Democratic Alliance
+029,Nandi,154,Chesumei,0768,Kaptel/Kamoiywo,Bett,Josphat Kiptoo,United Democratic Alliance,UDA,8772,Elected,United Democratic Alliance
+029,Nandi,154,Chesumei,0769,Kiptuiya,Kevolwe,Geoffrey Imbuchi,Amani National Congress,ANC,2536,Elected,Amani National Congress
+029,Nandi,155,Emgwen,0770,Chepkumia,Sang,Wilson Kipkirui,United Democratic Alliance,UDA,3947,Elected,United Democratic Alliance
+029,Nandi,155,Emgwen,0771,Kapkangani,Kirongo,Eliud K.,Amani National Congress,ANC,2234,Elected,Amani National Congress
+029,Nandi,155,Emgwen,0772,Kapsabet,Matata,Benjamin Kerich,United Democratic Alliance,UDA,7901,Elected,United Democratice Alliance
+029,Nandi,155,Emgwen,0773,Kilibwoni,Kipchumba,Emmanuel,United Democratic Alliance,UDA,19894,Elected,United Democratic Alliance
+029,Nandi,156,Mosop,0774,Chepterwai,Jepkemei,Lucy,United Democratic Alliance,UDA,5418,Elected,United Democratic Alliance
+029,Nandi,156,Mosop,0775,Kipkaren,Kogo,Gideon Kipkemei,United Democratic Alliance,UDA,5753,Elected,United Democratic Alliance
+029,Nandi,156,Mosop,0776,Kurgung/Surungai,Rotich,Ezra Kipchirchir,United Democratic Alliance,UDA,5529,Elected,United Democratic Alliance
+029,Nandi,156,Mosop,0777,Kabiyet,Kiplagat,Walter,United Democratic Alliance,UDA,5770,Elected,United Democratic Alliance
+029,Nandi,156,Mosop,0778,Ndalat,Kemboi,Nicholas Kipkorir,United Democratic Alliance,UDA,6328,Elected,United Democratic Alliance
+029,Nandi,156,Mosop,0779,Kabisaga,Sum,Silahs Cyrus Kipkoech,United Democratic Alliance,UDA,6788,Elected,United Democratc Alliance
+029,Nandi,156,Mosop,0780,Sangalo/Kebulonik,Kogo,Silas Kipkemboi,United Democratic Alliance,UDA,3242,Elected,United Democratic Alliance
+030,Baringo,157,Tiaty,0781,Tirioko,Limo,Sam Lourien,Kenya African National Union,KANU,2502,Elected,Kenya African National Union
+030,Baringo,157,Tiaty,0782,Kolowa,Loluka,Makal Solomon,Kenya African National Union,KANU,3183,Elected,Kenya African National Union
+030,Baringo,157,Tiaty,0783,Ribkwo,Loreria,Daniel Tuwit,Kenya African National Union,KANU,2612,Elected,Kenya African National Union
+030,Baringo,157,Tiaty,0784,Silale,Lomaringoria,B Clement Alexander,Kenya African National Union,KANU,1528,Elected,Kenya African National Union
+030,Baringo,157,Tiaty,0785,Loiyamorock,Cheporiot,Losile Maria,Kenya African National Union,KANU,1995,Elected,Kenya African National Union
+030,Baringo,157,Tiaty,0786,Tangulbei/Korrossi,Mailuk,Shadrack Akeno,Kenya African National Union,KANU,3334,Elected,Kenya African National Union
+030,Baringo,157,Tiaty,0787,Churo/Amaya,Siriti,Diana,Kenya Union Party,KUP,2230,Elected,Kenya Union Party
+030,Baringo,158,Baringo North,0788,Barwessa,Lang’at,Josphat Lokorio,United Democratic Alliance,UDA,6378,Elected,United Democratic Alliance
+030,Baringo,158,Baringo North,0789,Kabartonjo,Kiplagat,Symon Kimuge,United Democratic Alliance,UDA,4890,Elected,United Democratic Alliance
+030,Baringo,158,Baringo North,0790,Saimo Kipsaraman,Aengwo,John Chongwo,United Democratic Alliance,UDA,3583,Elected,United Democratic Alliance
+030,Baringo,158,Baringo North,0791,Saimo Soi,Chebon,Michael Chepkeres,United Democratic Alliance,UDA,4017,Elected,United Democratic Alliance
+030,Baringo,158,Baringo North,0792,Bartabwa,Telieny,David Sitoi,United Democratic Alliance,UDA,5027,Elected,United Democratic Alliance
+030,Baringo,159,Baringo Central,0793,Kabarnet,Tarus,Ernest Kibet,United Democratic Alliance,UDA,5050,Elected,United Democratic Alliance
+030,Baringo,159,Baringo Central,0794,Sacho,Lagat,John Tarus,United Democratic Alliance,UDA,2425,Elected,United Democratic Alliance
+030,Baringo,159,Baringo Central,0795,Tenges,Kigen,Henry Kipkurui,United Democratic Alliance,UDA,2711,Elected,United Democratic Alliance
+030,Baringo,159,Baringo Central,0796,Ewalel/ Chapchap,Serem,Ayub Kibet Keitany,Independent,IND,2924,Elected,Independent
+030,Baringo,159,Baringo Central,0797,Kapropita,Kurui,Alex Kiprono,United Democratic Alliance,UDA,4052,Elected,United Democratic Alliance
+030,Baringo,160,Baringo South,0798,Marigat,Lemlem,Nixon,United Democratic Alliance,UDA,6013,Elected,United Democratic Alliance
+030,Baringo,160,Baringo South,0799,Ilchamus,Lekakimon,Wesley Lemweli,Orange Democratic Movement,ODM,4166,Elected,Orange Democratic Movement
+030,Baringo,160,Baringo South,0800,Mochongoi,Kimosop,Nicholas Kipruto,United Democratic Alliance,UDA,4776,Elected,United Democratic Alliance
+030,Baringo,160,Baringo South,0801,Mukutani,Lolgisoi,Paul,Jubilee Party,JP,2085,Elected,Jubilee Party
+030,Baringo,161,Mogotio,0802,Mogotio,Sialo,Mark Kimiring,United Democratic Alliance,UDA,9337,Elected,United Democratic Alliance
+030,Baringo,161,Mogotio,0803,Emining,Tallam,Purity Jepkemoi,United Democratic Alliance,UDA,4501,Elected,United Democratic Alliance
+030,Baringo,161,Mogotio,0804,Kisanana,Cheboiwo,Jacob Kiprotich,United Democratic Alliance,UDA,5724,Elected,United Democratic Alliance
+030,Baringo,162,Eldama Ravine,0805,Lembus,Koech,Benjamin,United Democratic Alliance,UDA,4761,Elected,United Democratic Alliance
+030,Baringo,162,Eldama Ravine,0806,Lembus Kwen,Tallam,Lawi Kipchumba,United Democratic Alliance,UDA,4528,Elected,United Democratic Alliance
+030,Baringo,162,Eldama Ravine,0807,Ravine,Ngotie,Julius Kimutai,United Democratic Alliance,UDA,,No contest,United Democratic Alliance
+030,Baringo,162,Eldama Ravine,0808,Memberes Maji Mazuri,Kuria,Solomon Kariuki,United Democratic Alliance,UDA,4005,Elected,United Democratic Alliance
+030,Baringo,162,Eldama Ravine,0809,Lembus Perkerra,Kiprono,Kennedy Benjamin,United Democratic Alliance,UDA,5589,Elected,United Democratic Alliance
+030,Baringo,162,Eldama Ravine,0810,Koibateck,Kipsang,Robert Kiplagat,United Democratic Alliance,UDA,3467,Elected,United Democratic Alliance
+031,Laikipia,163,Laikipia West,0811,Ol-Moran,Wairimu,George Karuiru,United Democratic Alliance,UDA,3979,Elected,United Democratic Alliance
+031,Laikipia,163,Laikipia West,0812,Rumuruti Township,Maina,John Gichuki,United Democratic Alliance,UDA,5584,Elected,United Democratic Alliance
+031,Laikipia,163,Laikipia West,0813,Githiga,Macharia,Joseph Gitahi,United Democratic Alliance,UDA,6645,Elected,United Democratic Alliance
+031,Laikipia,163,Laikipia West,0814,Marmanet,Kimani,Simon Kanyutu,Independent,IND,6638,Elected,Independent
+031,Laikipia,163,Laikipia West,0815,Igwamiti,John,Irene Wachuka,United Democratic Alliance,UDA,8935,Elected,United Democratic Alliance
+031,Laikipia,163,Laikipia West,0816,Salama,Gatati,Samuel Mugambi,The Service Party,TSP,2245,Elected,The Service Party
+031,Laikipia,164,Laikipia East,0817,Ngobit,Kibui,Catherine Nyokabi,United Democratic Alliance,UDA,5069,Elected,United Democratic Alliance
+031,Laikipia,164,Laikipia East,0818,Tigithi,Muturi,Nicholas Mwaniki,United Democratic Alliance,UDA,2952,Elected,United Democratic Alliance
+031,Laikipia,164,Laikipia East,0819,Thingithu,Kamau,Stephen Ndiritu,United Democratic Alliance,UDA,5055,Elected,United Democratic Alliance
+031,Laikipia,164,Laikipia East,0820,Nanyuki,Wambui,Anthony Theuri,United Democratic Alliance,UDA,11347,Elected,United Democratic Alliance
+031,Laikipia,164,Laikipia East,0821,Umande,Muchemi,Daniel Mugweru,United Democratic Alliance,UDA,5120,Elected,United Democratic Alliance
+031,Laikipia,165,Laikipia North,0822,Sosian,Parleto,Lekopien Sammy,Orange Democratic Movement,ODM,3592,Elected,Orange Democratic Movement
+031,Laikipia,165,Laikipia North,0823,Segera,Lowaya,Salim Edung,United Democratic Alliance,UDA,1500,Elected,United Democratic Alliance
+031,Laikipia,165,Laikipia North,0824,Mugogodo West,Nicholas,Lempaira Korkole,Orange Democratic Movement,ODM,1340,Elected,Orange Democratic Movement
+031,Laikipia,165,Laikipia North,0825,Mugogodo East,Leshuel,Paul Kirenyi,Independent,IND,2198,Elected,Independent
+032,Nakuru,166,Molo,0826,Marioshoni,Langat,Bernard Kipngetich,United Democratic Alliance,UDA,3919,Elected,United Democratic Alliance
+032,Nakuru,166,Molo,0827,Elburgon,Mwaura,Njuguna,Independent,IND,7289,Elected,Independent
+032,Nakuru,166,Molo,0828,Turi,Macharia,John Mwangi,Jubilee Party,JP,5273,Elected,Jubilee Party
+032,Nakuru,166,Molo,0829,Molo,Nganga,Joseph Ngware,United Democratic Alliance,UDA,7184,Elected,United Democratic Alliance
+032,Nakuru,167,Njoro,0830,Mau Narok,Ndegwa,Cyrus Dida,United Democratic Alliance,UDA,5415,Elected,United Democratic Alliance
+032,Nakuru,167,Njoro,0831,Mauche,Koros,Moses Ngeny,United Democratic Alliance,UDA,9962,Elected,United Democratic Alliance
+032,Nakuru,167,Njoro,0832,Kihingo,Karanja,Simon Kamau,Jubilee Party,JP,2835,Elected,Jubilee Party
+032,Nakuru,167,Njoro,0833,Nessuit,Tonui,Samwel Kipkemoi,United Democratic Alliance,UDA,4286,Elected,United Democratic Alliance
+032,Nakuru,167,Njoro,0834,Lare,Ndiritu,Philip Wanjohi,Jubilee Party,JP,6953,Elected,Jubilee Party
+032,Nakuru,167,Njoro,0835,Njoro,Hezy,Ezekiah Kung’u Kariuki,Independent,IND,6028,Elected,Independent
+032,Nakuru,168,Naivasha,0836,Biashara,Macharia,Elijah Mwaura,United Democratic Alliance,UDA,4424,Elected,United Democractic Alliance
+032,Nakuru,168,Naivasha,0837,Hells Gate,Gicanga,Viginia Wamaitha,Jubilee Party,JP,10175,Elected,Jubilee Party
+032,Nakuru,168,Naivasha,0838,Lakeview,Mbugua,Alex Ndungu,United Democratic Alliance,UDA,4654,Elected,United Democractic Alliance
+032,Nakuru,168,Naivasha,0839,Mai Mahiu,Chege,Eliud Kamau,United Democratic Alliance,UDA,6518,Elected,United Democractic Alliance
+032,Nakuru,168,Naivasha,0840,Maiella,Gituku,Jane Wanjiru,United Democratic Alliance,UDA,6717,Elected,United Democratic Alliance
+032,Nakuru,168,Naivasha,0841,Olkaria,Palanga,Peter Wanjala M.,Orange Democratic Movement,ODM,3439,Elected,Orange Democratic Movement
+032,Nakuru,168,Naivasha,0842,Naivasha East,Karanja,Stanley,United Democratic Alliance,UDA,4165,Elected,United Democractic Alliance
+032,Nakuru,168,Naivasha,0843,Viwandani,Muraya,Joseph Mwangi,United Democratic Alliance,UDA,6148,Elected,United Democractic Alliance
+032,Nakuru,169,Gilgil,0844,Gilgil,Njoroge,Rose Gathoni,United Democratic Alliance,UDA,5873,Elected,United Democratic Alliance
+032,Nakuru,169,Gilgil,0845,Elementaita,Nene,George Wang’ang’a,Safina Party,SAFINA,4310,Elected,Safina Party
+032,Nakuru,169,Gilgil,0846,Mbaruk/Eburu,Ngigi,Michael Gathanwa,United Democratic Alliance,UDA,4614,Elected,United Democratic Alliance
+032,Nakuru,169,Gilgil,0847,Malewa West,Kuria,Francis Mungai,United Democratic Alliance,UDA,3355,Elected,United Democratic Alliance
+032,Nakuru,169,Gilgil,0848,Murindati,Maina,Peter Njoroge,United Democratic Alliance,UDA,5712,Elected,United Democratic Alliance
+032,Nakuru,170,Kuresoi South,0849,Amalo,Langat,Robert Kipyegon,United Democratic Alliance,UDA,7200,Elected,United Democratic Alliance
+032,Nakuru,170,Kuresoi South,0850,Keringet,Mutai,William,United Democratic Alliance,UDA,10552,Elected,United Democratic Alliance
+032,Nakuru,170,Kuresoi South,0851,Kiptagich,Chepkoech,Rose,United Democratic Alliance,UDA,6833,Elected,United Democratic Alliance
+032,Nakuru,170,Kuresoi South,0852,Tinet,Lang 'at,Paul Kipkorir,United Democratic Alliance,UDA,6221,Elected,United Democratic Alliance
+032,Nakuru,171,Kuresoi North,0853,Kiptororo,Bor,Alex,United Democratic Alliance,UDA,5511,Elected,United Democratic Allinace
+032,Nakuru,171,Kuresoi North,0854,Nyota,Langat,Wesley Kipkurui,United Democratic Alliance,UDA,8782,Elected,United Democratic Allianace
+032,Nakuru,171,Kuresoi North,0855,Sirikwa,Langat,Emmanuel,United Democratic Alliance,UDA,4121,Elected,United Democratic Alliance
+032,Nakuru,171,Kuresoi North,0856,Kamara,Maritim,John Kipngetich,United Democratic Alliance,UDA,5990,Elected,United Democratic Alliance
+032,Nakuru,172,Subukia,0857,Subukia,Makori,Isabella Kerubo,United Democratic Alliance,UDA,8308,Elected,United Democratic Alliance
+032,Nakuru,172,Subukia,0858,Waseges,Murage,Elijah Mwangi,Independent,IND,4525,Elected,Idependent
+032,Nakuru,172,Subukia,0859,Kabazi,Tallam,George Cheruiyot,United Democratic Alliance,UDA,5672,Elected,United Democratic Alliance
+032,Nakuru,173,Rongai,0860,Menengai West,Rottok,Isaac Kiptisya,United Democratic Alliance,UDA,5127,Elected,United Democratic Alliance
+032,Nakuru,173,Rongai,0861,Soin,Naburuki,Degaulle Elibas,United Democratic Alliance,UDA,5701,Elected,United Democratic Alliance
+032,Nakuru,173,Rongai,0862,Visoi,Megek,Chemutai Hellen,United Democratic Alliance,UDA,5938,Elected,United Democratic Alliance
+032,Nakuru,173,Rongai,0863,Mosop,Langat,Alex Kipkoech Arap,United Democratic Alliance,UDA,4524,Elected,United Democratic Alliance
+032,Nakuru,173,Rongai,0864,Solai,Morogo,Nixon Kiprotich,Independent,IND,3661,Elected,Independent
+032,Nakuru,174,Bahati,0865,Dundori,Mwangi,James Gathuita,United Democratic Alliance,UDA,5953,Elected,United Democractic Alliance
+032,Nakuru,174,Bahati,0866,Kabatini,Ng’ang’a,Leah Wambui,Independent,IND,4204,Elected,Independent
+032,Nakuru,174,Bahati,0867,Kiamaina,Warege,Paul Waweru,United Democratic Alliance,UDA,7315,Elected,United Democractic Alliance
+032,Nakuru,174,Bahati,0868,Lanet/Umoja,Ngarama,Samuel Mwangi Kamau,United Democratic Alliance,UDA,4312,Elected,United Democractic Alliance
+032,Nakuru,174,Bahati,0869,Bahati,Mwathi,Grace Wambui,United Democratic Alliance,UDA,7143,Elected,United Democractic Alliance
+032,Nakuru,175,Nakuru Town West,0870,Barut,Kirui,Benard Kiprotich,United Democratic Alliance,UDA,2510,Elected,United Democratic Alliance
+032,Nakuru,175,Nakuru Town West,0871,London,Gatuso,Benard Maina Kariuki,Jubilee Party,JP,5372,Elected,Jubilee Party
+032,Nakuru,175,Nakuru Town West,0872,Kaptembwo,Kajwang,Peter Mwamba,Orange Democratic Movement,ODM,5989,Elected,Orange Democratic Movement
+032,Nakuru,175,Nakuru Town West,0873,Kapkures,Rutto,Robert Kiplangat,United Democratic Alliance,UDA,3775,Elected,United Democratic Alliance
+032,Nakuru,175,Nakuru Town West,0874,Rhoda,Gachiri,John Macharia,United Democratic Alliance,UDA,2704,Elected,United Democratic Alliance
+032,Nakuru,175,Nakuru Town West,0875,Shaabab,Macharia,David Wathiai,United Democratic Alliance,UDA,5876,Elected,United Democratic Alliance
+032,Nakuru,176,Nakuru Town East,0876,Biashara,Fadhili,Hamisi Msuri,United Democratic Alliance,UDA,7220,Elected,United Democratic Alliance
+032,Nakuru,176,Nakuru Town East,0877,Kivumbini,Alukutsa,Neto Sakwa,Independent,IND,2885,Elected,Independent
+032,Nakuru,176,Nakuru Town East,0878,Flamingo,Muraya,David Kihumba,Independent,IND,4090,Elected,Independent
+032,Nakuru,176,Nakuru Town East,0879,Menengai,Wachira,Wajeff Wilson Mwangi,Jubilee Party,JP,6410,Elected,Jubilee Party
+032,Nakuru,176,Nakuru Town East,0880,Nakuru East,Kanyere,Antony Charles Kamau,United Democratic Alliance,UDA,6996,Elected,United Democratic Alliance
+033,Narok,177,Kilgoris,0881,Kilgoris Central,Morintat,Leina,Independent,IND,3846,Elected,Independent
+033,Narok,177,Kilgoris,0882,Keyian,Mukut,Mark K.,Independent,IND,3276,Elected,Independent
+033,Narok,177,Kilgoris,0883,Angata Barikoi,Koech,Joseph Kibeigo,United Democratic Alliance,UDA,3536,Elected,United Democratic Alliance
+033,Narok,177,Kilgoris,0884,Shankoe,Yiamboi,Moses Olaimerri,United Democratic Alliance,UDA,4661,Elected,United Democratic Alliance
+033,Narok,177,Kilgoris,0885,Kimintet,Ntokoyuan,Sangau Ole,Chama Cha Mashinani,CCM,3107,Elected,Chama Cha Mashinani
+033,Narok,177,Kilgoris,0886,Lolgorian,Seme,Michael Ololdikir,Jubilee Party,JP,5662,Elected,Jubilee Party
+033,Narok,178,Emurua Dikirr,0887,Ilkerin,Koskey,Kiprono Ezekiel,Amani National Congress,ANC,2552,Elected,Amani National Congress
+033,Narok,178,Emurua Dikirr,0888,Oloimasani,,,,,,Election postponed,-
+033,Narok,178,Emurua Dikirr,0889,Mogondo,Kipsang,Mibei Kennedy,United Democratic Alliance,UDA,3003,Elected,United Democratic Alliance
+033,Narok,178,Emurua Dikirr,0890,Kapsasian,Kipkorir,Ngok Jackson,United Democratic Alliance,UDA,3493,Elected,United Democratic Alliance
+033,Narok,179,Narok North,0891,Olpusimoru,Naimodu,James Leparan,Orange Democratic Movement,ODM,2175,Elected,Orange Democratic Movement
+033,Narok,179,Narok North,0892,Olokurto,Kishoyian,Joshua Tumpes,Jubilee Party,JP,4676,Elected,Jubilee Party
+033,Narok,179,Narok North,0893,Narok Town,Kudate,Lucas Ntalamea Ole,Orange Democratic Movement,ODM,7753,Elected,Orange Democratic Movement
+033,Narok,179,Narok North,0894,Nkareta,Kuyioni,Nkaluena Ole,Orange Democratic Movement,ODM,3172,Elected,Orange Democratic Movement
+033,Narok,179,Narok North,0895,Olorropil,Murguyia,Wilson Mateya,Ubuntu Peoples Forum,UPF,2702,Elected,Ubuntu Peoples Forum
+033,Narok,179,Narok North,0896,Melili,Dapash,Isaac Salau,Jubilee Party,JP,7072,Elected,Jubilee Party
+033,Narok,180,Narok East,0897,Mosiro,Olorgeso,Maika Eliud,United Democratic Alliance,UDA,6714,Elected,United Democratic Alliance
+033,Narok,180,Narok East,0898,Ildamat,Kutingala,Elijah Maison,Jubilee Party,JP,3719,Elected,Jubilee Party
+033,Narok,180,Narok East,0899,Keekonyokie,Kimiti,Erastus Lemiso,Jubilee Party,JP,2458,Elected,Jubilee Party
+033,Narok,180,Narok East,0900,Suswa,Kisotu,Salaash Nickson,Jubilee Party,JP,3485,Elected,Jubilee Party
+033,Narok,181,Narok South,0901,Majimoto Naroosura,Kilerai,Pariken Daniel,Orange Democratic Movement,ODM,8088,Elected,Orange Democratic Movement
+033,Narok,181,Narok South,0902,Ololulunga,Dominic,Shonkoi Lemein,United Democratic Alliance,UDA,3628,Elected,United Democratic Alliance
+033,Narok,181,Narok South,0903,Melelo,David,Lekuta Ole Sulunye,United Democratic Alliance,UDA,3296,Elected,United Democratic Alliance
+033,Narok,181,Narok South,0904,Loita,Shuma,Olonoku Manchau,Chama Cha Mashinani,CCM,3898,Elected,Chama Cha Mashinani
+033,Narok,181,Narok South,0905,Sogoo,Hillary,Kipngeno,United Democratic Alliance,UDA,3814,Elected,United Democratic Alliance
+033,Narok,181,Narok South,0906,Sagamian,Stephen,Kiprotich Koech,United Democratic Alliance,UDA,2776,Elected,United Democratic Alliance
+033,Narok,182,Narok West,0907,Ilmotiok,Duncan,Bore,United Democratic Alliance,UDA,9209,Elected,United Democratic Alliance
+033,Narok,182,Narok West,0908,Mara,Kipngeno,Chepkwony,Independent,IND,3812,Elected,Independent
+033,Narok,182,Narok West,0909,Siana,Sikona,Moses Ole,United Democratic Alliance,UDA,6601,Elected,United Democratic Alliance
+033,Narok,182,Narok West,0910,Naikarra,Mako,Timothy Ole,United Democratic Alliance,UDA,4803,Elected,United Democratic Alliance
+034,Kajiado,183,Kajiado North,0911,Olkeri,Kinuthia,Stephen Ngatho,United Democratic Alliance,UDA,9115,Elected,United Democratic Alliance
+034,Kajiado,183,Kajiado North,0912,Ongata Rongai,Masila,Titus Matheka,United Democratic Alliance,UDA,4623,Elected,United Democratic Alliance
+034,Kajiado,183,Kajiado North,0913,Nkaimurunya,Mutiga,James Maina,United Democratic Alliance,UDA,6188,Elected,United Democratic Alliance
+034,Kajiado,183,Kajiado North,0914,Oloolua,Gor,Eli Ochieng,Orange Democratic Movement,ODM,4001,Elected,Orange Democratic Movement
+034,Kajiado,183,Kajiado North,0915,Ngong,Mbiriri,James Mwaura,United Democratic Alliance,UDA,6103,Elected,United Democratic Alliance
+034,Kajiado,184,Kajiado Central,0916,Purko,Saitoti,Simon Mumeita,Wiper Democratic Movement,WDM,1649,Elected,Wiper Democratic Movement
+034,Kajiado,184,Kajiado Central,0917,Ildamat,Mutunkei,Joseph,Jubilee Party,JP,2222,Elected,Jubilee Party
+034,Kajiado,184,Kajiado Central,0918,Dalalekutuk,Loisa,John Ntione Lemayian,United Democratic Alliance,UDA,7187,Elected,United Democratic Alliance
+034,Kajiado,184,Kajiado Central,0919,Matapato North,Orikai,Abraham Osoi,Wiper Democratic Movement,WDM,4768,Elected,Wiper Democratic Movement
+034,Kajiado,184,Kajiado Central,0920,Matapato South,Mutunkei,David Nkanini,Orange Democratic Movement,ODM,5202,Elected,Orange Democtratic Movement
+034,Kajiado,185,Kajiado East,0921,Kaputiei North,Olowasa,Joshua Kintei,Orange Democratic Movement,ODM,5835,Elected,Orange Democratic Movement
+034,Kajiado,185,Kajiado East,0922,Kitengela,Matuyia,Paul Kipamet,Orange Democratic Movement,ODM,6194,Elected,Orange Democratic Movement
+034,Kajiado,185,Kajiado East,0923,Oloosirkon/Sholinke,Kisemei,Stephen Rais Marush,United Democratic Alliance,UDA,4783,Elected,United Democratic Alliance
+034,Kajiado,185,Kajiado East,0924,Kenyawa Poka,Moloma,Bernard Supeet,Orange Democratic Movement,ODM,5678,Elected,Orange Democratic Movement
+034,Kajiado,185,Kajiado East,0925,Imaroro,Kokan,Daniel Memusi,United Democratic Alliance,UDA,3963,Elected,United Democratic Alliance
+034,Kajiado,186,Kajiado West,0926,Keekonyokie,Semeyian,Amos Solitei,Jubilee Party,JP,5423,Elected,Jubilee Party
+034,Kajiado,186,Kajiado West,0927,Iloodokilani,Saigilu,Joshua Saitoti,United Democratic Alliance,UDA,4443,Elected,United Democratic Alliance
+034,Kajiado,186,Kajiado West,0928,Magadi,Keses,Kiresian Isaac,Orange Democratic Movement,ODM,4837,Elected,Orange Democratic Movement
+034,Kajiado,186,Kajiado West,0929,Ewuaso Oo Nkidongi,Torris,Joseph Karatina,Orange Democratic Movement,ODM,3574,Elected,Orange Democratic Movement
+034,Kajiado,186,Kajiado West,0930,Mosiro,Koroine,Koilekan Jonathan,United Democratic Alliance,UDA,1948,Elected,United Democratic Alliance
+034,Kajiado,187,Kajiado South,0931,Entonet/Lenkisim,Muterian,Paul Metui,United Democratic Alliance,UDA,3885,Elected,United Democratic Alliance
+034,Kajiado,187,Kajiado South,0932,Imbirikani/Eselenkei,Kanka,Timothy Saigilu,United Democratic Alliance,UDA,4394,Elected,United Democratic Alliance
+034,Kajiado,187,Kajiado South,0933,Kuku,Lemomo,Edwin Lewuantai,Orange Democratic Movement,ODM,8292,Elected,Orange Democtratic Movement
+034,Kajiado,187,Kajiado South,0934,Rombo,Angaine,Jackson Ningori,United Democratic Alliance,UDA,4347,Elected,United Democratic Alliance
+034,Kajiado,187,Kajiado South,0935,Kimana,Nina,James Kuya,United Democratic Alliance,UDA,3071,Elected,United Democratic Alliance
+035,Kericho,188,Kipkelion East,0936,Londiani,Vincent,Korir Kipkirui,United Democratic Alliance,UDA,9098,Elected,United Democratic Alliance
+035,Kericho,188,Kipkelion East,0937,Kedowa Kimugul,Richard,Cheruiyot Langat,United Democratic Alliance,UDA,11000,Elected,United Democratic Alliance
+035,Kericho,188,Kipkelion East,0938,Chepseon,David,Maritim Kipkorir,United Democratic Alliance,UDA,9095,Elected,United Democratic Alliance
+035,Kericho,188,Kipkelion East,0939,Tendeno Sorget,Moses,Rotich Cheruiyot,United Democratic Alliance,UDA,4081,Elected,United Democratic Alliance
+035,Kericho,189,Kipkelion West,0940,Kunyak,Koskei,Simon,United Democratic Alliance,UDA,4196,Elected,United Democratic Alliance
+035,Kericho,189,Kipkelion West,0941,Kamasian,Rono,Philip Kingetich,United Democratic Alliance,UDA,7232,Elected,United Democratic Alliance
+035,Kericho,189,Kipkelion West,0942,Kipkelion,Ruto,Anthony Kibet,United Democratic Alliance,UDA,5892,Elected,United Democratic Alliance
+035,Kericho,189,Kipkelion West,0943,Chilchila,Kipngeno,Hezron,United Democratic Alliance,UDA,12593,Elected,United Democratic Alliance
+035,Kericho,190,Ainamoi,0944,Kapsoit,Chirchir,Paul Kibiegon,United Democratic Alliance,UDA,9598,Elected,United Democratic Alliance
+035,Kericho,190,Ainamoi,0945,Ainamoi,Bett,Cheruiyot,United Democratic Alliance,UDA,7819,Elected,United Democratic Alliance
+035,Kericho,190,Ainamoi,0946,Kapkugerwet,Cheruiyot,Martin Kiplangat,United Democratic Alliance,UDA,6509,Elected,United Democratic Alliance
+035,Kericho,190,Ainamoi,0947,Kipchebor,Eric,Kipkirui Bett,United Democratic Alliance,UDA,4264,Elected,United Democratic Alliance
+035,Kericho,190,Ainamoi,0948,Kipchimchim,Mutai,Philiph Kipngenoh,United Democratic Alliance,UDA,3288,Elected,United Democratic Alliance
+035,Kericho,190,Ainamoi,0949,Kapsaos,Bii,Kiptoo Paul,United Democratic Alliance,UDA,7243,Elected,United Democratic Alliance
+035,Kericho,191,Bureti,0950,Kisiara,Kiprob,Ngetich Gilbert,United Democratic Alliance,UDA,7010,Elected,United Democratic Alliance
+035,Kericho,191,Bureti,0951,Tebesonik,Kirui,Kipngeno,Independent,IND,4744,Elected,Independent
+035,Kericho,191,Bureti,0952,Cheboin,Terer,Francis Kiplangat,United Democratic Alliance,UDA,6301,Elected,United Democratic Alliance
+035,Kericho,191,Bureti,0953,Chemosot,Mibey,Anita Cherono,United Democratic Alliance,UDA,7648,Elected,United Democratic Alliance
+035,Kericho,191,Bureti,0954,Litein,Kirui,Vincent Kipngeno,United Democratic Alliance,UDA,9719,Elected,United Democratic Alliance
+035,Kericho,191,Bureti,0955,Cheplanget,Bosuben,Hillary Kibet,United Democratic Alliance,UDA,8617,Elected,United Democratic Alliance
+035,Kericho,191,Bureti,0956,Kapkatet,Birir,Amos Kimutai,United Democratic Alliance,UDA,8649,Elected,United Democratic Alliance
+035,Kericho,192,Belgut,0957,Waldai,Siele,Julius Kipkorir,United Democratic Alliance,UDA,12614,Elected,United Democratic Alliance
+035,Kericho,192,Belgut,0958,Kabianga,Mutai,Dominic Kipkirui,Independent,IND,8701,Elected,Independent
+035,Kericho,192,Belgut,0959,Cheptororiet/Seretut,Rotich,Haron Kipkemoi,United Democratic Alliance,UDA,4769,Elected,United Democratic Alliance
+035,Kericho,192,Belgut,0960,Chaik,Korir,Mathew Kipkurui,Independent,IND,2926,Elected,Independent
+035,Kericho,192,Belgut,0961,Kapsuser,Kemoi,Peter Kibet,United Democratic Alliance,UDA,6925,Elected,United Democratic Alliance
+035,Kericho,193,Sigowet/Soin,0962,Sigowet Ward,Rogony,Kiprotich,United Democratic Alliance,UDA,11816,Elected,United Democratic Alliance
+035,Kericho,193,Sigowet/Soin,0963,Kaplelartet Ward,Bii,Erick Kiprop,United Democratic Alliance,UDA,7447,Elected,United Democratic Alliance
+035,Kericho,193,Sigowet/Soin,0964,Soliat Ward,Kipkoech,Albert,United Democratic Alliance,UDA,6040,Elected,United Democratic Alliance
+035,Kericho,193,Sigowet/Soin,0965,SoinWard,Rop,Naaman Kipsigei,United Democratic Alliance,UDA,7432,Elected,United Democratic Alliance
+036,Bomet,194,Sotik,0966,Ndanai/Abosi,Kirui,Paul Kipyegon,United Democratic Alliance,UDA,6978,Elected,United Democratic Alliance
+036,Bomet,194,Sotik,0967,Chemagel,Busienei,Dennis Kiprotich,United Democratic Alliance,UDA,8713,Elected,United Democratic Alliance
+036,Bomet,194,Sotik,0968,Kipsonoi,Peter,Ronoh,United Democratic Alliance,UDA,9916,Elected,United Democratic Alliance
+036,Bomet,194,Sotik,0969,Kapletundo,Nathan,Kibet,United Democratic Alliance,UDA,10105,Elected,United Democratic Alliance
+036,Bomet,194,Sotik,0970,Rongena/Manaret,Rosaline,Cheptoo,United Democratic Alliance,UDA,5284,Elected,United Democratic Alliance
+036,Bomet,195,Chepalungu,0971,Kong’asis,Ngeno,Dennis Kiplangat,Chama Cha Mashinani,CCM,6116,Elected,Chama Cha Mashinani
+036,Bomet,195,Chepalungu,0972,Nyangores,Samoel,Joseah Kipkoech,United Democratic Alliance,UDA,6740,Elected,United Democratic Alliance
+036,Bomet,195,Chepalungu,0973,Sigor,Peter,Mutai Kipkirui,United Democratic Alliance,UDA,6838,Elected,United Democratic Alliance
+036,Bomet,195,Chepalungu,0974,Chebunyo,Benard,Kimutai Rotich,Independent,IND,6241,Elected,Independent
+036,Bomet,195,Chepalungu,0975,Siongiroi,Ngetich,Kibet V,Chama Cha Mashinani,CCM,6743,Elected,Chama Cha Mashinani
+036,Bomet,196,Bomet East,0976,Merigi,Langat,Peter Kipkorir,Independent,IND,7229,Elected,Independent
+036,Bomet,196,Bomet East,0977,Kembu,Langat,Benard Kipkorir,United Democratic Alliance,UDA,5513,Elected,United Democratic Alliance
+036,Bomet,196,Bomet East,0978,Longisa,Koech,Stephen Changmorik Kipngetich,United Democratic Alliance,UDA,8623,Elected,United Democratic Alliance
+036,Bomet,196,Bomet East,0979,Kipreres,Korir,Philiph Kiplangat,United Democratic Alliance,UDA,4176,Elected,United Democratic Alliance
+036,Bomet,196,Bomet East,0980,Chemaner,Ruttoh,Richard Cheruiyot,United Democratic Alliance,UDA,4725,Elected,United Democratic Alliance
+036,Bomet,197,Bomet Central,0981,Silibwet Township,Chepkemoi,Anne,Independent,IND,7762,Elected,Independent
+036,Bomet,197,Bomet Central,0982,Ndaraweta,Kirui,Dancel Kipngeno,United Democratic Alliance,UDA,5690,Elected,United Democratic Alliance
+036,Bomet,197,Bomet Central,0983,Singorwet,Kipkirui,Josphat,Independent,IND,5064,Elected,Independent
+036,Bomet,197,Bomet Central,0984,Chesoen,Rotich,Leonard Kipkoech,United Democratic Alliance,UDA,6784,Elected,United Democratic Alliance
+036,Bomet,197,Bomet Central,0985,Mutarakwa,Robert,Kiprono Langat,United Democratic Alliance,UDA,3772,Elected,United Democratic Alliance
+036,Bomet,198,Konoin,0986,Chepchabas,Wesley,Kiprotich,United Democratic Alliance,UDA,3529,Elected,United Democratic Alliance
+036,Bomet,198,Konoin,0987,Kimulot,Kirui,Eric Kiprono,United Democratic Alliance,UDA,8651,Elected,United Democratic Alliance
+036,Bomet,198,Konoin,0988,Mogogosiek,Rotich,Ernest Kipkemoi,United Democratic Alliance,UDA,12825,Elected,United Democratic Alliance
+036,Bomet,198,Konoin,0989,Boito,Langat,Charles Kipyegon,United Democratic Alliance,UDA,6916,Elected,United Democratic Alliance
+036,Bomet,198,Konoin,0990,Embomos,Cheruiyot,Japhet Kipkirui,United Democratic Alliance,UDA,11539,Elected,United Democratic Alliance
+037,Kakamega,199,Lugari,0991,Mautuma,Anyona,Charles Ogachi,United Democratic Party,UDP,2679,Elected,United Democratic Party
+037,Kakamega,199,Lugari,0992,Lugari,Amutete,Grey Moi,United Democratic Party,UDP,1764,Elected,United Democratic Party
+037,Kakamega,199,Lugari,0993,Lumakanda,Mulama,Benard Wanyonyi,Orange Democratic Movement,ODM,3963,Elected,Orange Democratic Movement
+037,Kakamega,199,Lugari,0994,Chekalini,Kwomah,Titus Marachi,Amani National Congress,ANC,2465,Elected,Amani National Congress
+037,Kakamega,199,Lugari,0995,Chevaywa,Pius,Barlex Samuel Juma,Amani National Congress,ANC,2969,Elected,Amani National Congress
+037,Kakamega,199,Lugari,0996,Lwandeti,Mukhwami,Dan,Maendeleo Democratic Party,MDP,2136,Elected,Maendeleo Democratic Party
+037,Kakamega,200,Likuyani,0997,Likuyani,Mafunga,Brian,Orange Democratic Movement,ODM,4469,Elected,Orange Democratic Movement
+037,Kakamega,200,Likuyani,0998,Sango,Lutilo,Kennedy Sudi,United Democratic Party,UDP,2161,Elected,United Democratic Party
+037,Kakamega,200,Likuyani,0999,Kongoni,Kundu,Robert Makhanu,Democratic Action Party - Kenya,DAP-K,3657,Elected,Democratic Action Party-Kenya
+037,Kakamega,200,Likuyani,1000,Nzoia,Chapurukha,Collins Sifuna,Orange Democratic Movement,ODM,4911,Elected,Orange Democratic Movement
+037,Kakamega,200,Likuyani,1001,Sinoko,Mix,Antony Wangila,Orange Democratic Movement,ODM,2618,Elected,Orange Democratic Movement
+037,Kakamega,201,Malava,1002,West Kabras,Ndakwa,David Athman,Amani National Congress,ANC,4570,Elected,Amani National Congress
+037,Kakamega,201,Malava,1003,Chemuche,Sikolia,Geoffrey,Democratic Action Party - Kenya,DAP-K,4614,Elected,Democratic Action Party
+037,Kakamega,201,Malava,1004,East Kebras,Musiya,Kepha Sachile,Amani National Congress,ANC,2387,Elected,Amani National Congress
+037,Kakamega,201,Malava,1005,Butali Chegulo,Inzofu,Kevin Mahelo,United Democratic Alliance,UDA,3595,Elected,Undited Democratic Alliance
+037,Kakamega,201,Malava,1006,Manda Shivanga,Kivishi,David,Pamoja African Alliance,PAA,2401,Elected,Pamoja African Alliance
+037,Kakamega,201,Malava,1007,Shirugu-Mugai,Wanami,Peter,United Democratic Alliance,UDA,1571,Elected,United Democratic Alliance
+037,Kakamega,201,Malava,1008,South Kabras,Panyoko,Josphat J. Wakukha,Forum for Restoration of Democracy - Kenya,FORD-K,4500,Elected,Ford Kenya
+037,Kakamega,202,Lurambi,1009,Butsotso East,Kamadi,Dickson Lovegah,Amani National Congress,ANC,3535,Elected,Amani National Congress
+037,Kakamega,202,Lurambi,1010,Butsotso South,Shiosho,Gildon Opati,Orange Democratic Movement,ODM,2551,Elected,Orange Democratic Movement
+037,Kakamega,202,Lurambi,1011,Butsotso Central,Ambale,Evance Goeffry,Maendeleo Democratic Party,MDP,2402,Elected,Maendeleo Democratic Party
+037,Kakamega,202,Lurambi,1012,Sheywe,Musundi,Moses,Amani National Congress,ANC,5504,Elected,Amani National Congress
+037,Kakamega,202,Lurambi,1013,Mahiakalo,Auka,Modesta Lungatso,Orange Democratic Movement,ODM,1839,Elected,Orange Democratic Movement
+037,Kakamega,202,Lurambi,1014,Shirere,Ikunza,David Murila,Orange Democratic Movement,ODM,2417,Elected,Orange Democratic Movement
+037,Kakamega,203,Navakholo,1015,Ingotse-Matiha,Andati,Lumbasi Absolom,Amani National Congress,ANC,2723,Elected,Amani National Congress
+037,Kakamega,203,Navakholo,1016,Shinoyi-Shikomari-Esumeyia,Akosi,Boniface Sakwa,Amani National Congress,ANC,2248,Elected,Amani National Congress
+037,Kakamega,203,Navakholo,1017,Bunyala West,Mang'eni,Sebastian Juma,Democratic Action Party - Kenya,DAP-K,2141,Elected,Democratic Action Party-Kenya
+037,Kakamega,203,Navakholo,1018,Bunyala East,Nato,Rodgers Mwangala,Amani National Congress,ANC,2087,Elected,Amani National Congress
+037,Kakamega,203,Navakholo,1019,Bunyala Central,Were,Benjamin ochwaya,Orange Democratic Movement,ODM,2471,Elected,Orange Democratic Movement
+037,Kakamega,204,Mumias West,1020,Mumias Central,Nyangweso,Ali Okomba,Orange Democratic Movement,ODM,2926,Elected,Orange Democratic Movement
+037,Kakamega,204,Mumias West,1021,Mumias North,,,,,,Election postponed,-
+037,Kakamega,204,Mumias West,1022,Etenje,Obwakah,Eddie Makokha,Kenya African National Union,KANU,2547,Elected,Kenya African National Union
+037,Kakamega,204,Mumias West,1023,Musanda,Omusula,Joseph Omusinde,Orange Democratic Movement,ODM,4093,Elected,Orange Democratic Movement
+037,Kakamega,205,Mumias East,1024,Lusheya/Lubinu,Anzetse,Timothy Mayabi,Orange Democratic Movement,ODM,3702,Elected,Orange Democratic Movement
+037,Kakamega,205,Mumias East,1025,Malaha/ Isongo/Makunga,Walunya,Peter . I.,Amani National Congress,ANC,2995,Elected,Amani National Congress
+037,Kakamega,205,Mumias East,1026,East Wanga,Washika,Francis Ekutu,United Democratic Alliance,UDA,3023,Elected,United Democratic Alliance
+037,Kakamega,206,Matungu,1027,Koyonzo,Okumu,Donald Odhiambo,Orange Democratic Movement,ODM,3097,Elected,Orange Democratic Movement
+037,Kakamega,206,Matungu,1028,Kholera,Wesonga,Tingili Karim,Amani National Congress,ANC,4123,Elected,Amani National Congress
+037,Kakamega,206,Matungu,1029,Khalaba,Osanga,Bonface Lubanga,Orange Democratic Movement,ODM,3744,Elected,Orange Democratic Movement
+037,Kakamega,206,Matungu,1030,Mayoni,Watitwa,Fredrick Washika,United Democratic Alliance,UDA,3275,Elected,United Democratic Alliance
+037,Kakamega,206,Matungu,1031,Namamali,Anyanyi,Bonface Mabuka,Amani National Congress,ANC,3385,Elected,Amani National Congress
+037,Kakamega,207,Butere,1032,Marama West,Omukunda,Milton Boaz,Orange Democratic Movement,ODM,3931,Elected,Orange Democratic Movement
+037,Kakamega,207,Butere,1033,Marama Central,Maina,Phillip Ondako,Orange Democratic Movement,ODM,5976,Elected,Orange Democratic Movement
+037,Kakamega,207,Butere,1034,Shianda Marenyo,Obonyo,Geoffrey Ondiro,Orange Democratic Movement,ODM,4464,Elected,Orange Democratic Movement
+037,Kakamega,207,Butere,1035,Marama North,Nandwa,Charles Edwin Lisunu,Orange Democratic Movement,ODM,2632,Elected,Orange Democratic Movement
+037,Kakamega,207,Butere,1036,Marama South,Omung'ala,William Opuka,Orange Democratic Movement,ODM,3672,Elected,Orange Democratic Movement
+037,Kakamega,208,Khwisero,1037,Kisa North,Etabale,James Omutachi,Independent,IND,3302,Elected,Independent
+037,Kakamega,208,Khwisero,1038,Kisa East,Maloba,Stephen,Independent,IND,1793,Elected,Independent
+037,Kakamega,208,Khwisero,1039,Kisa West,Omboko,Bernard Shisia,Orange Democratic Movement,ODM,3552,Elected,Orange Democratic Movement
+037,Kakamega,208,Khwisero,1040,Kisa Central,Saya,Joseph Handman,Kenya African National Union,KANU,2816,Elected,Kenya African National Union
+037,Kakamega,209,Shinyalu,1041,Isukha North,Llanziva,Helemina Shikokoti,Orange Democratic Movement,ODM,2513,Elected,Orange Democratic Movement
+037,Kakamega,209,Shinyalu,1042,Murhanda,Shilosio,Elphas Litsanga,Orange Democratic Movement,ODM,3276,Elected,Orange Democratic Movement
+037,Kakamega,209,Shinyalu,1043,Isukha Central,Danstone,Muchikha Mukofu,Orange Democratic Movement,ODM,5097,Elected,Orange Democratic Movement
+037,Kakamega,209,Shinyalu,1044,Isukha South,Lwanga,Charles Misicko,Orange Democratic Movement,ODM,2173,Elected,Orange Democratic Movement
+037,Kakamega,209,Shinyalu,1045,Isukha East,Shitiabayi,Bernard Isindu,Orange Democratic Movement,ODM,2539,Elected,Orange Democratic Movement
+037,Kakamega,209,Shinyalu,1046,Isukha West,Segero,Samuel Mullavu,Democratic Action Party - Kenya,DAP-K,1533,Elected,Democratic Action Party
+037,Kakamega,210,Ikolomani,1047,Idakho South,Mukhala,Stephen,Orange Democratic Movement,ODM,2331,Elected,Orange Democratic Movement
+037,Kakamega,210,Ikolomani,1048,Idakho East,Muyeyia,Silas Shiyenji,Orange Democratic Movement,ODM,4421,Elected,Orange Democratic Movement
+037,Kakamega,210,Ikolomani,1049,Idakho North,Omukongolo,Gladys Malenya,Orange Democratic Movement,ODM,3191,Elected,Orange Democratic Movement
+037,Kakamega,210,Ikolomani,1050,Idakho Central,Liyayi,Archeadious Likhako,Independent,IND,2279,Elected,Independent
+038,Vihiga,211,Vihiga,1051,Lugaga/Wamuluma,Muhindi,Fredrick Mavisi,Orange Democratic Movement,ODM,2359,Elected,Orange Democratic Movement
+038,Vihiga,211,Vihiga,1052,South Maragoli,Kigumba,Patrick Mahagwa,Orange Democratic Movement,ODM,1676,Elected,Orange Democratic Movement
+038,Vihiga,211,Vihiga,1053,Central Maragoli,Pauline,Amwata Endesia,Orange Democratic Movement,ODM,2805,Elected,Orange Democratic Movement
+038,Vihiga,211,Vihiga,1054,Mungoma,Mugata,Albert Ala,Orange Democratic Movement,ODM,2663,Elected,Orange Democratic Movement
+038,Vihiga,212,Sabatia,1055,Lyaduywa /Izava,Abudiku,Duncan Nkrumah,Independent,IND,2485,Elected,Independent
+038,Vihiga,212,Sabatia,1056,West Sabatia,Gidali,Frankline Muhindi,Independent,IND,3228,Elected,Independent
+038,Vihiga,212,Sabatia,1057,Chavakali,Yalwala,Gladys Inyanje,Progressive Party of Kenya,PPOK,1839,Elected,Progressive Party of Kenya
+038,Vihiga,212,Sabatia,1058,North Maragoli,Ivusa,Domnic Baraka,Amani National Congress,ANC,2422,Elected,Amani National Congress
+038,Vihiga,212,Sabatia,1059,Wodanga,Mwatia,Vincent Atsiaya,Amani National Congress,ANC,2736,Elected,Amani National Congress
+038,Vihiga,212,Sabatia,1060,Busali,Kegode,Florence Anganoi,Amani National Congress,ANC,3448,Elected,Amani National Congress
+038,Vihiga,213,Hamisi,1061,Shiru,Mwashi,David Lusava,Orange Democratic Movement,ODM,2241,Elected,Orange Democratic Movement
+038,Vihiga,213,Hamisi,1062,Gisambai,Obamo,Erick Odei,Amani National Congress,ANC,2442,Elected,Amani National Congress
+038,Vihiga,213,Hamisi,1063,Shamakhokho,Muhiga,Richard Shugh,United Democratic Party,UDP,4062,Elected,United Democratic Party
+038,Vihiga,213,Hamisi,1064,Banja,Ayugu,Collins Anyanje,Orange Democratic Movement,ODM,2033,Elected,Orange Democratic Movement
+038,Vihiga,213,Hamisi,1065,Muhudu,Amunyanyi,Bonface Shanga,Independent,IND,3000,Elected,Independent
+038,Vihiga,213,Hamisi,1066,Tambua,Mboku,Manoah Karage,Orange Democratic Movement,ODM,2790,Elected,Orange Democratic Movement
+038,Vihiga,213,Hamisi,1067,Jepkoyai,Caleb,Gaduve Ndolo,Forum for Restoration of Democracy - Kenya,FORD-K,2913,Elected,Ford Kenya
+038,Vihiga,214,Luanda,1068,Luanda Township,Onjiri,David Donald Nabakwe,Democratic Action Party - Kenya,DAP-K,2863,Elected,Democratic Action Party-Kenya
+038,Vihiga,214,Luanda,1069,Wemilabi,Akhwale,Patrick J O,Orange Democratic Movement,ODM,2316,Elected,Orange Democratic Movement
+038,Vihiga,214,Luanda,1070,Mwibona,Anguche,Zakayo Manyasa,Orange Democratic Movement,ODM,2115,Elected,Orange Democratic Movement
+038,Vihiga,214,Luanda,1071,Luanda South,Elegwa,Kelvin Njiro,Orange Democratic Movement,ODM,3828,Elected,Orange Democratic Movement
+038,Vihiga,214,Luanda,1072,Emabungo,Okoba,Michael Katai,Maendeleo Chap Chap Party,MCCP,1923,Elected,Maendeleo Chap Chap
+038,Vihiga,215,Emuhaya,1073,North East Bunyore,Esipirah,Aineah Hellam,Amani National Congress,ANC,4022,Elected,Amani National Congress
+038,Vihiga,215,Emuhaya,1074,Central Bunyore,Tirra,Paul Ananda,Amani National Congress,ANC,4687,Elected,Amani National Congress
+038,Vihiga,215,Emuhaya,1075,West Bunyore,Osore,Wimsy Manoah,Amani National Congress,ANC,4125,Elected,Amani National Congress
+039,Bungoma,216,Mt Elgon,1076,Cheptais,Chemorion,Cheseto Martin,United Democratic Alliance,UDA,3823,Elected,United Democratic Alliance
+039,Bungoma,216,Mt Elgon,1077,Chesikaki,Psero,Jacob Marugaa,Independent,IND,3419,Elected,Independent
+039,Bungoma,216,Mt Elgon,1078,Chepyuk,Franklin,Simotwo Korir,Forum for Restoration of Democracy - Kenya,FORD-K,2856,Elected,Forum for Restoration Democracy of Kenya
+039,Bungoma,216,Mt Elgon,1079,Kapkateny,Kirong,Joan Chemayiek,United Democratic Alliance,UDA,3566,Elected,United Democratic Alliance
+039,Bungoma,216,Mt Elgon,1080,Kaptama,Masai,Francis Chemion,United Democratic Alliance,UDA,4993,Elected,United Democratic Alliance
+039,Bungoma,216,Mt Elgon,1081,Elgon,Tendet,George Kwemoi,Independent,IND,3125,Elected,Independent
+039,Bungoma,217,Sirisia,1082,Namwela,Nangulu,Charles Simiyu,Forum for Restoration of Democracy - Kenya,FORD-K,4354,Elected,Forum for Restoration of Democracy-Kenya
+039,Bungoma,217,Sirisia,1083,Malakisi/ South Kulisiru,Naboelela,Everlyne Mutiembu,Jubilee Party,JP,4261,Elected,Jubilee Party
+039,Bungoma,217,Sirisia,1084,Lwandanyi,Barasa,Tony Khaoya,Forum for Restoration of Democracy - Kenya,FORD-K,2839,Elected,Forum for Restoration of Democracy-Kenya
+039,Bungoma,218,Kabuchai,1085,Kabuchai/Chwele,Mukhongo,James Barasa,Forum for Restoration of Democracy - Kenya,FORD-K,4520,Elected,Ford Kenya
+039,Bungoma,218,Kabuchai,1086,West Nalondo,Wandabusi,Kimeta Polycarp,Forum for Restoration of Democracy - Kenya,FORD-K,5075,Elected,Ford Kenya
+039,Bungoma,218,Kabuchai,1087,Bwake/Luuya,Opwora,Edwin Wekesa,Forum for Restoration of Democracy - Kenya,FORD-K,6575,Elected,Ford Kenya
+039,Bungoma,218,Kabuchai,1088,Mukuyuni,Museveni,Meshack Wekesa Simiyu,Forum for Restoration of Democracy - Kenya,FORD-K,4484,Elected,Ford Kenya
+039,Bungoma,219,Bumula,1089,South Bukusu,Sudi,Isaiah Busolo,United Democratic Alliance,UDA,3280,Elected,United Democratic Alliance
+039,Bungoma,219,Bumula,1090,Bumula,Khaemba,Hentry Nyongesa,United Democratic Alliance,UDA,2418,Elected,United Democratic Alliance
+039,Bungoma,219,Bumula,1091,Khasoko,Otsiulah,Benjamin Jeremiah,Forum for Restoration of Democracy - Kenya,FORD-K,1712,Elected,Forum for Restoration of Democracy-Kenya
+039,Bungoma,219,Bumula,1092,Kabula,Wangila,Vitalis Sifuna,Democratic Action Party - Kenya,DAP-K,2270,Elected,Democratic Action Party-Kenya
+039,Bungoma,219,Bumula,1093,Kimaeti,Wambulwa,Jackson Ouma,Forum for Restoration of Democracy - Kenya,FORD-K,4210,Elected,Forum for Restoration of Democracy-Kenya
+039,Bungoma,219,Bumula,1094,West Bukusu,Mukoyandali,Job Lumbwani,Democratic Action Party - Kenya,DAP-K,2969,Elected,Democratic Action Party-Kenya
+039,Bungoma,219,Bumula,1095,Siboti,Kundu,Orize Wanjala,United Democratic Alliance,UDA,2345,Elected,United Democratic Alliance
+039,Bungoma,220,Kanduyi,1096,Bukembe West,Namunyu,Anthony Luseneka,Democratic Action Party - Kenya,DAP-K,2185,Elected,Democratic Action Party Kenya
+039,Bungoma,220,Kanduyi,1097,Bukembe East,Peter,Caleb Wanjala,Forum for Restoration of Democracy - Kenya,FORD-K,3284,Elected,Forum for Restoration of Democracy-Kenya
+039,Bungoma,220,Kanduyi,1098,Township,Kuloba,Jeremiah,Democratic Action Party - Kenya,DAP-K,2465,Elected,Democratic Action Party Kenya
+039,Bungoma,220,Kanduyi,1099,Khalaba,Makhanu,Cornelius Wanjala,Democratic Action Party - Kenya,DAP-K,2883,Elected,Democratic Action Partykenya
+039,Bungoma,220,Kanduyi,1100,Musikoma,Makari,George Wasike,Forum for Restoration of Democracy - Kenya,FORD-K,2600,Elected,Forum for Restoration of Democracy-Kenya
+039,Bungoma,220,Kanduyi,1101,East Sanga’alo,Nganga,Everton Sifuna,Democratic Action Party - Kenya,DAP-K,2820,Elected,Democratic Action Party of Kenya
+039,Bungoma,220,Kanduyi,1102,Marakaru Tuuti,Juma,Joseph Nyongesa,Forum for Restoration of Democracy - Kenya,FORD-K,4502,Elected,Forum for Restoration of Democracy-Kenya
+039,Bungoma,220,Kanduyi,1103,West Sang’alo,Mukhwana,Godfrey Wanyama,Independent,IND,3873,Elected,Independent
+039,Bungoma,221,Webuye East,1104,Mihuu,Makhanu,Violet Namaemba,Forum for Restoration of Democracy - Kenya,FORD-K,6108,Elected,Forum for Restoration of Democracy- Kenya
+039,Bungoma,221,Webuye East,1105,Ndivisi,Mukhanya Kmn,Alfred Wekesa,Democratic Action Party - Kenya,DAP-K,3061,Elected,Democratic Action Party of Kenya
+039,Bungoma,221,Webuye East,1106,Maraka,Mutoka,Ali Machani,Orange Democratic Movement,ODM,3767,Elected,Orange Democratic Movement
+039,Bungoma,222,Webuye West,1107,Misikhu,Masungo,Miliah Nanyoka,Democratic Action Party - Kenya,DAP-K,3664,Elected,Democratic Action Party-Kenya
+039,Bungoma,222,Webuye West,1108,Sitikho,Sundukwa,Grace,Forum for Restoration of Democracy - Kenya,FORD-K,3653,Elected,Forum for Restoration of Democracy-Kenya
+039,Bungoma,222,Webuye West,1109,Matulo,Simiyu,Stephen Kaiser,Forum for Restoration of Democracy - Kenya,FORD-K,5642,Elected,Forum for Restoration of Democracy-Kenya
+039,Bungoma,222,Webuye West,1110,Bokoli,Kawa,Jack Zakayo,United Democratic Alliance,UDA,3754,Elected,United Democratic Alliance
+039,Bungoma,223,Kimilili,1111,Kibingei,Waliaula,Aggrey Mulongo,Democratic Action Party - Kenya,DAP-K,2512,Elected,Democratic Action Party -Kenya
+039,Bungoma,223,Kimilili,1112,Kimilili,Mukhongo,Christine Cunera,United Democratic Alliance,UDA,1842,Elected,United Democratic Alliance
+039,Bungoma,223,Kimilili,1113,Maeni,Owongo,Idd Chamawi,Forum for Restoration of Democracy - Kenya,FORD-K,2714,Elected,Forum for Restoration of Democracy- Kenya
+039,Bungoma,223,Kimilili,1114,Kamukuywa,Obama,Abraham Kimungui Waliekeke,United Democratic Alliance,UDA,2867,Elected,United Democratic Alliance
+039,Bungoma,224,Tongaren,1115,Mbakalo,Kikechi,Benard Wekesa,Forum for Restoration of Democracy - Kenya,FORD-K,1900,Elected,Ford Kenya
+039,Bungoma,224,Tongaren,1116,Naitiri/Kabuyefwe,Waiti,Wafula Waiti,Forum for Restoration of Democracy - Kenya,FORD-K,2674,Elected,Ford Kenya
+039,Bungoma,224,Tongaren,1117,Milima,Sikuku,Jerusa Aleu,Forum for Restoration of Democracy - Kenya,FORD-K,1777,Elected,Ford Kenya
+039,Bungoma,224,Tongaren,1118,Tongaren,Ipara,Johnston Okasida,Maendeleo Chap Chap Party,MCCP,3818,Elected,Maendeleo Chap Chap
+039,Bungoma,224,Tongaren,1119,Soysambu/Mitua,Wamalwa,Stephen Wafula,Forum for Restoration of Democracy - Kenya,FORD-K,3364,Elected,Ford-Kenya
+039,Bungoma,224,Tongaren,1120,Ndalu/Tabani,Chikati,Timothy Chitekei,Democratic Action Party - Kenya,DAP-K,2294,Elected,Democratic Action Party Kenya
+040,Busia,225,Teso North,1121,Malaba Central,Ochalu,Ronald Baamu Kakyada,Orange Democratic Movement,ODM,4197,Elected,Orange Democratic Movement
+040,Busia,225,Teso North,1122,Malaba North,Omanyala,Patrick Geoffrey,Wiper Democratic Movement,WDM,1785,Elected,Wiper Democratic Movement
+040,Busia,225,Teso North,1123,Angurai South,Eseme,Joseph Anthony,Democratic Action Party - Kenya,DAP-K,2480,Elected,Democratice Action Party – Kenya
+040,Busia,225,Teso North,1124,Angurai North,Wamalwa,Isaac,Democratic Action Party - Kenya,DAP-K,2458,Elected,Democratic Action Party Kenya
+040,Busia,225,Teso North,1125,Angurai East,Karai,David Parapara,Maendeleo Chap Chap Party,MCCP,1067,Elected,Maendeleo Chap Chap
+040,Busia,225,Teso North,1126,Malaba South,Mamai,Bonface Ekada,Mazingira Green Party,MDG,3627,Elected,Mazingira Green Party
+040,Busia,226,Teso South,1127,Angorom,Ong’ole,James Adung’osi,Orange Democratic Movement,ODM,5597,Elected,Orange Democratic Movement
+040,Busia,226,Teso South,1128,Chakol South,Musumba,Denzil Edung’ot,Orange Democratic Movement,ODM,2659,Elected,Orange Democratic Movement
+040,Busia,226,Teso South,1129,Chakol North,Onjole,Dalmas Ekilejo,Democratic Action Party - Kenya,DAP-K,2931,Elected,Democratic Action Party-Kenya
+040,Busia,226,Teso South,1130,Amukura West,Ekabten,Bonface Erute,United Democratic Alliance,UDA,1859,Elected,United Democratic Alliance
+040,Busia,226,Teso South,1131,Amukura East,Emureit,Leonard,Orange Democratic Movement,ODM,2160,Elected,Orange Democratic Movement
+040,Busia,226,Teso South,1132,Amukura Central,Okello,Paul Odhiambo,National Reconstruction Alliance,NRA,3281,Elected,National Reconstruction Alliance
+040,Busia,227,Nambale,1133,Nambale Township,Rupia,Kennedy Ouma,Democratic Action Party - Kenya,DAP-K,4167,Elected,Democratic Action Party of Kenya
+040,Busia,227,Nambale,1134,Bukhayo North/Waltsi,Jakaa,Gardy Obara,Movement for Democracy and Growth,MDG,2198,Elected,Movement for Democracy and Growth
+040,Busia,227,Nambale,1135,Bukhayo East,Wandera,Eunice Wesonga,Orange Democratic Movement,ODM,2761,Elected,Orange Democratic Movement
+040,Busia,227,Nambale,1136,Bukhayo Central,Makokha,Bonventure Okwach,National Reconstruction Alliance,NRA,2351,Elected,National Reconstruction Alliance
+040,Busia,228,Matayos,1137,Bukhayo West,Talam,Peter Kipkoech,Orange Democratic Movement,ODM,5884,Elected,Orange Democratic Movement.
+040,Busia,228,Matayos,1138,Mayenje,Mudibo,Richard Okello,Orange Democratic Movement,ODM,2703,Elected,Orange Democratic Movement.
+040,Busia,228,Matayos,1139,Matayos South,Okinda,Denis Wafula,Orange Democratic Movement,ODM,3585,Elected,Orange Democratic Movement.
+040,Busia,228,Matayos,1140,Busibwabo,Zakayo,Harrisson Nyongesa,Orange Democratic Movement,ODM,2328,Elected,Orange Democratic Movement.
+040,Busia,228,Matayos,1141,Burumba,Opondo,Tony Onyango.,Orange Democratic Movement,ODM,7750,Elected,Orange Democratic Movement.
+040,Busia,229,Butula,1142,Marachi West,Kuria,Simon Maina,Movement for Democracy and Growth,MDG,3053,Elected,Movement for Democracy and Growth
+040,Busia,229,Butula,1143,Kingandole,Ogochi,Johnvoster Ouma,Orange Democratic Movement,ODM,3720,Elected,Orange Democratic Movement
+040,Busia,229,Butula,1144,Marachi Central,Masinde,Shadrack O,Orange Democratic Movement,ODM,2198,Elected,Orange Democratic Movement
+040,Busia,229,Butula,1145,Marachi East,Ayieko,Alexander Otsieno,Orange Democratic Movement,ODM,2553,Elected,Orange Democratic Movement
+040,Busia,229,Butula,1146,Marachi North,Kubasu,Zaccheaus Adukeyi,Movement for Democracy and Growth,MDG,2557,Elected,Movement for Democracy and Growth
+040,Busia,229,Butula,1147,Elugulu,Wandera,Josephat,Orange Democratic Movement,ODM,2856,Elected,Orange Democratic Movement
+040,Busia,230,Funyula,1148,Namboboto Nambuku,Okumu,Haggai Wonder,National Reconstruction Alliance,NRA,3524,Elected,National Reconstruction Alliance
+040,Busia,230,Funyula,1149,Nangina,Makabwa,Johnstone Bwire,Orange Democratic Movement,ODM,4305,Elected,Orange Democratic Movement
+040,Busia,230,Funyula,1150,Ageng’a Nanguba,Obada,Camulus Ojiambo,Orange Democratic Movement,ODM,6835,Elected,Orange Democratic Movement
+040,Busia,230,Funyula,1151,Bwiri,Kanoti,Beatrice Phemmy,Independent,IND,2457,Elected,Independent
+040,Busia,231,Budalangi,1152,Bunyala Central,Omumi,John Alfred,Orange Democratic Movement,ODM,2318,Elected,Orange Democratic Movement
+040,Busia,231,Budalangi,1153,Bunyala North,Alianda,Sylvanus Maindi,Orange Democratic Movement,ODM,4165,Elected,Orange Democratic Movement
+040,Busia,231,Budalangi,1154,Bunyala West,Okonya,Calbenz Michael,Orange Democratic Movement,ODM,5891,Elected,Orange Democratic Movement
+040,Busia,231,Budalangi,1155,Bunyala South,Oyango,Stephen Nasiagi,Orange Democratic Movement,ODM,3685,Elected,Orange Democratic Movement
+041,Siaya,232,Ugenya,1156,West Ugenya,Odongo,Andericus Oduor,Orange Democratic Movement,ODM,6096,Elected,Orange Democratic Movement
+041,Siaya,232,Ugenya,1157,Ukwala,Omondi,Joseph Peter,Orange Democratic Movement,ODM,5737,Elected,Orange Democratic Movement
+041,Siaya,232,Ugenya,1158,North Ugenya,Adala,Benard Onyango,Orange Democratic Movement,ODM,7140,Elected,Orange Democratic Movement
+041,Siaya,232,Ugenya,1159,East Ugenya,Omoro,Fredrick Oluoch,Orange Democratic Movement,ODM,6561,Elected,Orange Democratic Movement
+041,Siaya,233,Ugunja,1160,Sidindi,Apodo,John Otieno,Orange Democratic Movement,ODM,8252,Elected,Orange Democratic Movement
+041,Siaya,233,Ugunja,1161,Sigomere,Omolo,Andrew Omwende,Orange Democratic Movement,ODM,7094,Elected,Orange Democratic Movement
+041,Siaya,233,Ugunja,1162,Ugunja,Otieno,Edwin Martin,Orange Democratic Movement,ODM,13124,Elected,Orange Democratic Movement
+041,Siaya,234,Alego Usonga,1163,Usonga,Madialo,Sylvester Otieno,Orange Democratic Movement,ODM,3942,Elected,Orange Democratic Movement
+041,Siaya,234,Alego Usonga,1164,West Alego,Okumu,Felix Ouma,Orange Democratic Movement,ODM,7934,Elected,Orange Democratic Movement
+041,Siaya,234,Alego Usonga,1165,Central Alego,Ragen,David Omondi,Orange Democratic Movement,ODM,11587,Elected,Orange Democratic Movement
+041,Siaya,234,Alego Usonga,1166,Siaya Township,Otare,James Obiero,Orange Democratic Movement,ODM,10780,Elected,Orange Democratic Movement
+041,Siaya,234,Alego Usonga,1167,North Alego,Odawa,Vincent Otieno,Orange Democratic Movement,ODM,6188,Elected,Orange Democratic Movement
+041,Siaya,234,Alego Usonga,1168,South East Alego,Madowo,Scholastica Masidis Owoko,Orange Democratic Movement,ODM,17164,Elected,Orange Democratic Movement
+041,Siaya,235,Gem,1169,North Gem,Abuba,Philip Obonyo Oluoch,Federal Party of Kenya,FPK,6990,Elected,Federal Party of Kenya
+041,Siaya,235,Gem,1170,West Gem,Okwirry,Achieng Susan,Orange Democratic Movement,ODM,5513,Elected,Orange Democratic Movement
+041,Siaya,235,Gem,1171,Central Gem,Anyango,Sylas Madingu,Orange Democratic Movement,ODM,7337,Elected,Orange Democratic Movement
+041,Siaya,235,Gem,1172,Yala Township,Onyango,William Kinyanyi,Orange Democratic Movement,ODM,6824,Elected,Orange Democratic Movement
+041,Siaya,235,Gem,1173,East Gem,Ochieng,Seth Baraka,Orange Democratic Movement,ODM,4107,Elected,Orange Democratic Movement
+041,Siaya,235,Gem,1174,South Gem,,,,,,Election postponed,-
+041,Siaya,236,Bondo,1175,West Yimbo,Angule,Simon Otieno,Independent,IND,5552,Elected,Independent
+041,Siaya,236,Bondo,1176,Central Sakwa,Otieno,Joseph Bismark Olang’o,Orange Democratic Movement,ODM,5848,Elected,Orange Democratic Movement
+041,Siaya,236,Bondo,1177,South Sakwa,Achieng,Eunice Rahel,Orange Democratic Movement,ODM,6554,Elected,Orange Democratic Movement
+041,Siaya,236,Bondo,1178,Yimbo East,Otieno,Francis Otiato,Orange Democratic Movement,ODM,5985,Elected,Orange Democratic Movement
+041,Siaya,236,Bondo,1179,West Sakwa,Odinga,Truphosa Apondi Osewe,Orange Democratic Movement,ODM,8557,Elected,Orange Democratic Movement
+041,Siaya,236,Bondo,1180,North Sakwa,Arika,Oliver Otieno,Orange Democratic Movement,ODM,14002,Elected,Orange Democratic Movement
+041,Siaya,237,Rarieda,1181,East Asembo,Onguuru,Gordon Onyango,United Democratic Movement,UDM,5722,Elected,United Democratic Movement
+041,Siaya,237,Rarieda,1182,West Asembo,Okeyo,Mark Okeyo,Orange Democratic Movement,ODM,5598,Elected,Orange Democratic Movement
+041,Siaya,237,Rarieda,1183,North Woma,Bonyo,Washington Booker,Orange Democratic Movement,ODM,9379,Elected,Orange Democratic Movement
+041,Siaya,237,Rarieda,1184,South Woma,Otieno,Michael Omondi,Orange Democratic Movement,ODM,5225,Elected,Orange Democratic Movement
+041,Siaya,237,Rarieda,1185,West Woma,Obuya,Justus Oguta,Orange Democratic Movement,ODM,8144,Elected,Orange Democratic Movement
+042,Kisumu,238,Kisumu East,1186,Kajulu,Adega,Benson Ambuti,Orange Democratic Movement,ODM,12826,Elected,Orange Democratic Movement
+042,Kisumu,238,Kisumu East,1187,Kolwa East,Rakwach,Reuben Okoth,Orange Democratic Movement,ODM,5325,Elected,Orange Democratic Movement
+042,Kisumu,238,Kisumu East,1188,Manyatta B’,Nereah,Akoth Okombo,Orange Democratic Movement,ODM,7993,Elected,Orange Democratic Movement
+042,Kisumu,238,Kisumu East,1189,Nyalenda A’,Boitone,Ratib Ahmed,Orange Democratic Movement,ODM,7758,Elected,Orange Democratic Movement
+042,Kisumu,238,Kisumu East,1190,Kolwa Central,Okoth,Kevin Odhiambo,Orange Democratic Movement,ODM,11727,Elected,Orange Democratic Movement
+042,Kisumu,239,Kisumu West,1191,South West Kisumu,Obonyo,Jenipher Akeyo,Orange Democratic Movement,ODM,7670,Elected,Orange Democratic Movement
+042,Kisumu,239,Kisumu West,1192,Central Kisumu,Okoyo,Zacharia Mbuya,Orange Democratic Movement,ODM,9282,Elected,Orange Democratic Movement
+042,Kisumu,239,Kisumu West,1193,Kisumu North,Dedeh,Samuel Otieno,Orange Democratic Movement,ODM,9210,Elected,Orange Democratic Movement
+042,Kisumu,239,Kisumu West,1194,West Kisumu,Ouko,Kenedy Odhiambo,Orange Democratic Movement,ODM,6132,Elected,Orange Democratic Movement
+042,Kisumu,239,Kisumu West,1195,North West,Jagongo,Vincent Onyango,Orange Democratic Movement,ODM,5477,Elected,Orange Democratic Movement
+042,Kisumu,240,Kisumu Central,1196,Railways,Omollo,Samwel Onyango,Orange Democratic Movement,ODM,12793,Elected,Orange Democratic Movement
+042,Kisumu,240,Kisumu Central,1197,Migosi,Oyoo,Pamela Awuor,Orange Democratic Movement,ODM,8349,Elected,Orange Democratic Movement
+042,Kisumu,240,Kisumu Central,1198,Shaurimoyo/Kaloleni,Odhiambo,Carren Ajwang,Orange Democratic Movement,ODM,9813,Elected,Orange Democratic Movement
+042,Kisumu,240,Kisumu Central,1199,Market Milimani,Ochieng,Seth,Orange Democratic Movement,ODM,13567,Elected,Orange Democratic Movement
+042,Kisumu,240,Kisumu Central,1200,Kondele,Omieno,Oketch Joachim,Orange Democratic Movement,ODM,10562,Elected,Orange Democratic Movement
+042,Kisumu,240,Kisumu Central,1201,Nyalenda B’,Were,James Oyugi,Orange Democratic Movement,ODM,8358,Elected,Orange Democratic Movement
+042,Kisumu,241,Seme,1202,West Seme,Othuthu,George Abaja,Orange Democratic Movement,ODM,9822,Elected,Orange Democratic Movement
+042,Kisumu,241,Seme,1203,Central Seme,Biko,Mildred Achieng,Orange Democratic Movement,ODM,5053,Elected,Orange Democratic Movement
+042,Kisumu,241,Seme,1204,East Seme,Okumu,Seth Ogutu,Orange Democratic Movement,ODM,6255,Elected,Orange Democratic Movement
+042,Kisumu,241,Seme,1205,North Seme,Omuya,Millicent Atieno,Orange Democratic Movement,ODM,5827,Elected,Orange Democratic Movement
+042,Kisumu,242,Nyando,1206,East Kano/Wawidhi,Ochele,Moses Odhiambo,Orange Democratic Movement,ODM,3676,Elected,Orange Democratic Movement
+042,Kisumu,242,Nyando,1207,Awasi/Onjiko,Ngeta,Maurice,Orange Democratic Movement,ODM,5756,Elected,Orange Democratic Movement
+042,Kisumu,242,Nyando,1208,Ahero,Ooko,Kennedy Omondiodm,Orange Democratic Movement,ODM,7710,Elected,Orange Democratic Movement
+042,Kisumu,242,Nyando,1209,Kabonyo/Kanyagwal,Oiko,Benny Pete,Orange Democratic Movement,ODM,3574,Elected,Orange Democratic Movement
+042,Kisumu,242,Nyando,1210,Kobura,Bill,Oliver,Independent,IND,7460,Elected,Independent
+042,Kisumu,243,Muhoroni,1211,Miwani,Warindo,Geofrey,Orange Democratic Movement,ODM,4507,Elected,Orange Democratic Movement
+042,Kisumu,243,Muhoroni,1212,Ombeyi,Onditi,Tom Onditi,Orange Democratic Movement,ODM,6118,Elected,Orange Democratic Movement
+042,Kisumu,243,Muhoroni,1213,Masogo Nyangoma,Nyasuna,Habil Omondi,Orange Democratic Movement,ODM,5878,Elected,Orange Democratic Movement
+042,Kisumu,243,Muhoroni,1214,Chemelil,Odari,Fredrick Ochieng Adonija,Orange Democratic Movement,ODM,6395,Elected,Orange Democratic Movement
+042,Kisumu,243,Muhoroni,1215,Muhoroni Koru,K’omudho,Vitalis Oliewo,Orange Democratic Movement,ODM,6942,Elected,Orange Democratic Movement
+042,Kisumu,244,Nyakach,1216,South West Nyakach,Olima,Gard Okoth,Orange Democratic Movement,ODM,3991,Elected,Orange Democratic Movement
+042,Kisumu,244,Nyakach,1217,North Nyakach,Nyaoke,Tom Odhiambo,Orange Democratic Movement,ODM,9396,Elected,Orange Democratic Movement
+042,Kisumu,244,Nyakach,1218,Central Nyakach,Obuya,Vincent Odhiambo,Orange Democratic Movement,ODM,8590,Elected,Orange Democratic Movement
+042,Kisumu,244,Nyakach,1219,West Nyakach,Omolo,James Ochieng,Orange Democratic Movement,ODM,6258,Elected,Orange Democratic Movement
+042,Kisumu,244,Nyakach,1220,South East Nyakach,Owade,Patrick Lumumba,Orange Democratic Movement,ODM,6533,Elected,Orange Democratic Movement
+043,Homa Bay,245,Kasipul,1221,West Kasipul,Bondo,Vickins,Independent,IND,4041,Elected,Independent
+043,Homa Bay,245,Kasipul,1222,South Kasipul,Ongondo,Zakayo Okuma,Orange Democratic Movement,ODM,4862,Elected,Orange Democratic Movement
+043,Homa Bay,245,Kasipul,1223,Central Kasipul,Obondo,Bob Benard,Orange Democratic Movement,ODM,4283,Elected,Orange Democratic Movement
+043,Homa Bay,245,Kasipul,1224,East Kamagak,Oyugi,Dorine Aoko,Orange Democratic Movement,ODM,4565,Elected,Orange Democratic Movement
+043,Homa Bay,245,Kasipul,1225,West Kamagak,Noah,Billy Odhiambo,Orange Democratic Movement,ODM,4640,Elected,Orange Democratic Movement
+043,Homa Bay,246,Kabondo Kasipul,1226,Kabondo East,Oloo,Alice Weke,Orange Democratic Movement,ODM,6644,Elected,Orange Democratic Movement Party
+043,Homa Bay,246,Kabondo Kasipul,1227,Kabondo West,Nyakomitta,Peter Sungu,Orange Democratic Movement,ODM,5160,Elected,Orange Democratic Movement Party
+043,Homa Bay,246,Kabondo Kasipul,1228,Kokwanyo/Kakelo,Miruka,Paul Barry,Orange Democratic Movement,ODM,5487,Elected,Orange Democratic Movement Party
+043,Homa Bay,246,Kabondo Kasipul,1229,Kojwach,Ogada,Joan Minsari,Orange Democratic Movement,ODM,4275,Elected,Orange Democratic Movement Party
+043,Homa Bay,247,Karachuonyo,1230,West Karachuonyo,Lieta,Samuel Okuta,Orange Democratic Movement,ODM,4011,Elected,Orange Democratic Movement
+043,Homa Bay,247,Karachuonyo,1231,North Karachuonyo,Odongo,Daniel Ouma,Orange Democratic Movement,ODM,6707,Elected,Orange Democratic Movement
+043,Homa Bay,247,Karachuonyo,1232,Central,Onyango,Lazarus Ojango,Orange Democratic Movement,ODM,4784,Elected,Orange Democratic Movement
+043,Homa Bay,247,Karachuonyo,1233,Kanyaluo,Ongoro,Jeff Ochieng,Orange Democratic Movement,ODM,5368,Elected,Orange Democratic Movement
+043,Homa Bay,247,Karachuonyo,1234,Kibiri,Odera,George Odiwuor,Independent,IND,3727,Elected,Independent
+043,Homa Bay,247,Karachuonyo,1235,Wangchieng,Obuya,Victor Otieno,Orange Democratic Movement,ODM,8762,Elected,Orange Democratic Movement
+043,Homa Bay,247,Karachuonyo,1236,Kendu Bay Town,Adinda,Tom Adhiambo,Orange Democratic Movement,ODM,6482,Elected,Orange Democratic Movement
+043,Homa Bay,248,Rangwe,1237,West Gem,Ware,Patric Ogeja,Orange Democratic Movement,ODM,3363,Elected,Orange Democratic Movement
+043,Homa Bay,248,Rangwe,1238,East Gem,Odok,Paul Owade,Independent,IND,5442,Elected,Independent
+043,Homa Bay,248,Rangwe,1239,Kagan,Odhiambo,David Hamiltone,Independent,IND,4432,Elected,Independent
+043,Homa Bay,248,Rangwe,1240,Kochia,Nyangi,Michael Ojala,Orange Democratic Movement,ODM,9293,Elected,Orange Democratic Movement
+043,Homa Bay,249,Homa Bay Town,1241,Homa Bay Central,Ondiek,Monoflorita,Orange Democratic Movement,ODM,7322,Elected,Orange Democratic Movement
+043,Homa Bay,249,Homa Bay Town,1242,Homa Bay Arujo,Otieno,Tonny Okoth,Independent,IND,4323,Elected,Independent
+043,Homa Bay,249,Homa Bay Town,1243,Homa Bay West,Obwana,Samwel Ogono,Independent,IND,2369,Elected,Independent
+043,Homa Bay,249,Homa Bay Town,1244,Homa Bay East,Erick,Omollo,Orange Democratic Movement,ODM,9131,Elected,Orange Democratic Movement
+043,Homa Bay,250,Ndhiwa,1245,Kwabwai,Ouma,Ogindo Richard,Orange Democratic Movement,ODM,4314,Elected,Orange Democratic Movement
+043,Homa Bay,250,Ndhiwa,1246,Kanyadoto,Agawo,Lentana Adoto Apopo,Orange Democratic Movement,ODM,4824,Elected,Orange Democratic Movement
+043,Homa Bay,250,Ndhiwa,1247,Kanyikela,Kasera,Wanjala Sylvance,Orange Democratic Movement,ODM,1906,Elected,Orange Democratic Movement
+043,Homa Bay,250,Ndhiwa,1248,Kabuoch North,Khiri,Kahiri Boaz,Orange Democratic Movement,ODM,9278,Elected,Orange Democratic Movement
+043,Homa Bay,250,Ndhiwa,1249,Kabuoch South/Pala,Adongo,Walter Otieno,Independent,IND,4991,Elected,Independent
+043,Homa Bay,250,Ndhiwa,1250,Kanyamwa Kologi,Oloo,David Ohiambo,Orange Democratic Movement,ODM,3912,Elected,Orange Democratic Movement
+043,Homa Bay,250,Ndhiwa,1251,Kanyamwa Kosewe,Owaka,Nicholas Otieno,Orange Democratic Movement,ODM,5716,Elected,Orange Democratic Movement
+043,Homa Bay,251,Suba North,1252,Mfangano,Ojwang,Joseph Tom,Orange Democratic Movement,ODM,2707,Elected,Orange Democratic Movement
+043,Homa Bay,251,Suba North,1253,Rusinga,Okomo,Samwel Oking’,Orange Democratic Movement,ODM,5381,Elected,Orange Democratic Movement
+043,Homa Bay,251,Suba North,1254,Kasgunga,Odongo,Raphael Ouma,Orange Democratic Movement,ODM,3715,Elected,Orange Democratic Movement
+043,Homa Bay,251,Suba North,1255,Gembe,Molo,Reuben Odhiambo,Orange Democratic Movement,ODM,3622,Elected,Orange Democratic Movement
+043,Homa Bay,251,Suba North,1256,Lambwe,Salim,Sophie Akinyi,Orange Democratic Movement,ODM,4224,Elected,Orange Democratic Movement
+043,Homa Bay,252,Suba South,1257,Gwassi South,Onyango,Susan Akoth,Independent,IND,5039,Elected,Independent
+043,Homa Bay,252,Suba South,1258,Gwassi North,Sharon,Joseph,Orange Democratic Movement,ODM,6125,Elected,Orange Democratic Movement
+043,Homa Bay,252,Suba South,1259,Kaksingri West,Okoth,Victor Owuor Uhuru,Orange Democratic Movement,ODM,5732,Elected,Orange Democratic Movement
+043,Homa Bay,252,Suba South,1260,Ruma Kaksingri,Asiago,Titus Okello,Orange Democratic Movement,ODM,1584,Elected,Orange Democratic Movement
+044,Migori,253,Rongo,1261,North Kamagambo,Oluoch,Osewe Collince,Independent,IND,3289,Elected,Independent
+044,Migori,253,Rongo,1262,Central Kamagambo,Akal,Jacob Calebs,Orange Democratic Movement,ODM,12541,Elected,Orange Democratic Movement
+044,Migori,253,Rongo,1263,East Kamagambo,Nyaoke,Simon,Orange Democratic Movement,ODM,5861,Elected,Orange Democratic Movement
+044,Migori,253,Rongo,1264,South Kamagambo,Agai,Collins Ochieng’,Orange Democratic Movement,ODM,5011,Elected,Orange Democratic Movement
+044,Migori,254,Awendo,1265,North Sakwa,Mikwaya,William Obonyo,Orange Democratic Movement,ODM,4363,Elected,Orange Democratic Movement
+044,Migori,254,Awendo,1266,South Sakwa,Ouma,Edward Ooro,Orange Democratic Movement,ODM,6684,Elected,Orange Democratic Movement
+044,Migori,254,Awendo,1267,West Sakwa,Owiyo,Otieno Nestory,Independent,IND,4479,Elected,Independent
+044,Migori,254,Awendo,1268,Central Sakwa,Migose,Esther Auma,Independent,IND,4862,Elected,Independent
+044,Migori,255,Suna East,1269,God Jope,Koyoo,Onyando Charles,Orange Democratic Movement,ODM,4595,Elected,Orange Democratic Movement
+044,Migori,255,Suna East,1270,Suna Central,Ochieng,Samwel Obrien,Orange Democratic Movement,ODM,6691,Elected,Orange Democratic Movement
+044,Migori,255,Suna East,1271,Kakrao,Martine,Tobius Okelo,Orange Democratic Movement,ODM,5873,Elected,Orange Democratic Movement
+044,Migori,255,Suna East,1272,Kwa,Ongele,Caleb Owuor,Orange Democratic Movement,ODM,3742,Elected,Orange Democratic Movement
+044,Migori,256,Suna West,1273,Wiga,Were,Robert John,Orange Democratic Movement,ODM,5538,Elected,Orange Democratic Movement
+044,Migori,256,Suna West,1274,Wasweta II,Omondi,Erickson Odhiambo,Independent,IND,3232,Elected,Independent
+044,Migori,256,Suna West,1275,Oruba- Ragana,Onyancha,Beatrice Akomo,Orange Democratic Movement,ODM,7354,Elected,Orange Democratic Movement
+044,Migori,256,Suna West,1276,Wasimbete,Mirimbo,Julius Otieno,Orange Democratic Movement,ODM,3786,Elected,Orange Democratic Movement
+044,Migori,257,Uriri,1277,West Kanyamkago,Mijungu,Peter Ochieng’,Independent,IND,5261,Elected,Independent Candidate
+044,Migori,257,Uriri,1278,North Kanyamkago,Omamba,George Okinyi,Orange Democratic Movement,ODM,6183,Elected,Orange Democratic Movement
+044,Migori,257,Uriri,1279,Central Kanyamkago,Odii,Eunice Apiyo,Orange Democratic Movement,ODM,4512,Elected,Orange Democratic Movement
+044,Migori,257,Uriri,1280,South Kanyamkago,Angogo,Graham Kagali,Orange Democratic Movement,ODM,4323,Elected,Orange Democratic Movement
+044,Migori,257,Uriri,1281,East Kanyamkago,Ogolla,Norman Otieno,Orange Democratic Movement,ODM,2452,Elected,Orange Democratic Movement
+044,Migori,258,Nyatike,1282,Kachieng,Osodo,Brian Odhiambo,Independent,IND,3360,Elected,Independnet
+044,Migori,258,Nyatike,1283,Kanyasa,Okeyo,Paul Ndiege,United Party of Independent Alliance,UPIA,2349,Elected,United Party of Independent Alliance
+044,Migori,258,Nyatike,1284,North Kadem,Obonyo,Samson Olima,Orange Democratic Movement,ODM,6156,Elected,Orange Democratic Movement
+044,Migori,258,Nyatike,1285,Macalder Kanyarwanda,Okwanyo,Felix Odiambo,Orange Democratic Movement,ODM,3819,Elected,Orange Democratic Movement
+044,Migori,258,Nyatike,1286,Kaler,Akungo,Thomas Omondi,Independent,IND,1353,Elected,Independent
+044,Migori,258,Nyatike,1287,Got Kachola,Achola,Seko Calvine,Orange Democratic Movement,ODM,2838,Elected,Orange Democratic Movement
+044,Migori,258,Nyatike,1288,Muhuru,Munico,Lawrence Magubo Jeremiah,Orange Democratic Movement,ODM,3611,Elected,Orange Democratic Movement
+044,Migori,259,Kuria West,1289,Bukira East,Mathew,David Chacha,Orange Democratic Movement,ODM,1398,Elected,Orange Democratic Movement
+044,Migori,259,Kuria West,1290,Bukiracentral/Ikerege,Tibaya,Gimasejohnson,Independent,IND,2131,Elected,Independent
+044,Migori,259,Kuria West,1291,Isibania,Nyamohanga,Piusichobwe,Orange Democratic Movement,ODM,1372,Elected,Orange Democratic Movement
+044,Migori,259,Kuria West,1292,Makerero,Simion,Patrickmarwa,Jubilee Party,JP,2198,Elected,Jubilee Party
+044,Migori,259,Kuria West,1293,Masaba,Mwita,Mohonoclackson,Kenya African National Union,KANU,2113,Elected,Kenya African National Union
+044,Migori,259,Kuria West,1294,Tagare,Maroa,Moses Magwe,Jubilee Party,JP,2128,Elected,Jubilee Party
+044,Migori,259,Kuria West,1295,Nyamosense/Komosoko,Machumbe,Joseph Rioba,United Democratic Alliance,UDA,2335,Elected,United Democratic Alliance
+044,Migori,260,Kuria East,1296,Gokeharaka /Getambwega,Nildad,Joseph Bageni,Orange Democratic Movement,ODM,2511,Elected,Orange Democratic Movement
+044,Migori,260,Kuria East,1297,Ntimaru West,Wambura,Caleb Philip,Orange Democratic Movement,ODM,2928,Elected,Orange Democratic Movement
+044,Migori,260,Kuria East,1298,Ntimaru East,Nyamosi,James Wansima,Progressive Party of Kenya,PPOK,1609,Elected,Progressive Party of Kenya
+044,Migori,260,Kuria East,1299,Nyabasi East,Daniel,Maroa Nyamohanga,Progressive Party of Kenya,PPOK,1738,Elected,Progressive Party of Kenya
+044,Migori,260,Kuria East,1300,Nyabasi West,Magige,Sarara David,Progressive Party of Kenya,PPOK,2934,Elected,Progressive Party of Kenya
+045,Kisii,261,Bonchari,1301,Bomariba,Tirisa,Dismas Onsombi,Kenya National Congress,KNC,2832,Elected,Kenya National Congress
+045,Kisii,261,Bonchari,1302,Bogiakumu,Matundura,Ismael Bosire,Orange Democratic Movement,ODM,3692,Elected,Orange Democratic Movement
+045,Kisii,261,Bonchari,1303,Bomorenda,Maisaba,John Ombati,United Progressive Alliance,UPA,3212,Elected,United Progressive Alliance
+045,Kisii,261,Bonchari,1304,Riana,Omwando,Victor Ombasa,Maendeleo Chap Chap Party,MCCP,3696,Elected,Maendeleo Chap Chap
+045,Kisii,262,South Mugirango,1305,Tabaka,Kenyanya,Jim,Orange Democratic Movement,ODM,4329,Elected,Orange Democratic Movement
+045,Kisii,262,South Mugirango,1306,Boikang'a,Ayiema,Paul Okombo,United Democratic Alliance,UDA,2056,Elected,United Democratic Alliance
+045,Kisii,262,South Mugirango,1307,Bogetenga,Makori,Samuel Mauti,Kenya National Congress,KNC,2217,Elected,Kenya National Congress
+045,Kisii,262,South Mugirango,1308,Chitago Borabu,Nyambane,Felix Ombati,Independent,IND,2493,Elected,Independent
+045,Kisii,262,South Mugirango,1309,Moticho,Achira,Ronald Ongaga,United Democratic Alliance,UDA,2899,Elected,United Democratic Alliance
+045,Kisii,262,South Mugirango,1310,Getenga,Oyari,Joseph Oroko,Kenya National Congress,KNC,1721,Elected,Kenya National Congress
+045,Kisii,263,Bomachoge Borabu,1311,Bombaba Borabu,Makwae,Beatrice Kerubo,Orange Democratic Movement,ODM,3443,Elected,Orange Democratic Movement
+045,Kisii,263,Bomachoge Borabu,1312,Boochi Borabu,Omwamba,Nicodemus Willy,Kenya National Congress,KNC,1422,Elected,Kenya National Congress
+045,Kisii,263,Bomachoge Borabu,1313,Bokimonge,Onderi,Amos Begi,Orange Democratic Movement,ODM,3981,Elected,Orange Democratic Movement
+045,Kisii,263,Bomachoge Borabu,1314,Magenche,Ogugu,Timothy Okiomeri,Kenya Social Congress,KSC,2785,Elected,Kenya Social Congress
+045,Kisii,264,Bobasi,1315,Masige West,Bagaka,Jacob Barongo,United Progressive Alliance,UPA,4435,Elected,United Progressive Alliance
+045,Kisii,264,Bobasi,1316,Masige East,Motume,Michael Onchiri,Independent,IND,1908,Elected,Independent
+045,Kisii,264,Bobasi,1317,Basi Cenrtal,Moracha,Henry,Orange Democratic Movement,ODM,1877,Elected,Orange Democratic Movement
+045,Kisii,264,Bobasi,1318,Nyacheki,Onkoba,Naftal Nyaberi,Jubilee Party,JP,3576,Elected,Jubilee Party
+045,Kisii,264,Bobasi,1319,Basi Bogetaorio,Machuki,Ibrahim Morang’a,National Rainbow Coalition - Kenya,NARC-K,3256,Elected,National Rainbow Coalition -Kenya
+045,Kisii,264,Bobasi,1320,Bobasi Chache,Mainama,John Sambo,United Progressive Alliance,UPA,1595,Elected,United Progressive Alliance
+045,Kisii,264,Bobasi,1321,Sameta/Mokwerero,Ondari,Joseph Sonye,Wiper Democratic Movement,WDM,2547,Elected,Wiper Democractic Movement
+045,Kisii,264,Bobasi,1322,Basi Boitangare,Obare,Thomas Nyabaro,Independent,IND,1611,Elected,Independent
+045,Kisii,265,Bomachoge Chache,1323,Majoge Basi,Ongeri,Jeremiah Obwogi,People’s Democratic Party,PDP,3983,Elected,People's Democratic Party
+045,Kisii,265,Bomachoge Chache,1324,Boochi/Tendere,Ondari,James Mogoa Omare,Jubilee Party,JP,2576,Elected,Jubilee Party
+045,Kisii,265,Bomachoge Chache,1325,Bosoti/Sengera,Okerio,Peter Mokua,Orange Democratic Movement,ODM,5193,Elected,Orange Democratic Movement
+045,Kisii,266,Nyaribari Masaba,1326,Ichuni,Gesongori,Wycliff Siocha,Orange Democratic Movement,ODM,3850,Elected,Orange Democratic Movement
+045,Kisii,266,Nyaribari Masaba,1327,Nyamasibi,Onsaga,Christopher Ogoti,Maendeleo Chap Chap Party,MCCP,1755,Elected,Maendeleo Chap Chap
+045,Kisii,266,Nyaribari Masaba,1328,Masimba,Mairura,Bouse,United Democratic Alliance,UDA,4082,Elected,United Democratic Alliance
+045,Kisii,266,Nyaribari Masaba,1329,Gesusu,Kerage,Antony Onkundi,United Democratic Alliance,UDA,2808,Elected,United Democratic Alliance
+045,Kisii,266,Nyaribari Masaba,1330,Kiamokama,Malack,Mainya Matara,Orange Democratic Movement,ODM,2886,Elected,Orange Democratic Movement
+045,Kisii,267,Nyaribari Chache,1331,Bobaracho,Mose,Ibrahim Ongubo,Kenya Social Congress,KSC,3429,Elected,Kenya Social Congress
+045,Kisii,267,Nyaribari Chache,1332,Kisii Central,Yoge,Wilfred Monyenye,Orange Democratic Movement,ODM,4383,Elected,Orange Democratic Movement
+045,Kisii,267,Nyaribari Chache,1333,Keumbu,Gekanana,Peter Moindi,Wiper Democratic Movement,WDM,1505,Elected,Wiper Democratic Movement
+045,Kisii,267,Nyaribari Chache,1334,Kiogoro,Walter,Obare Mochache,Wiper Democratic Movement,WDM,3766,Elected,Wiper Democratic Movement
+045,Kisii,267,Nyaribari Chache,1335,Birongo,Nyamwaya,Shem Mogesa,Jubilee Party,JP,2282,Elected,Jupilee Party
+045,Kisii,267,Nyaribari Chache,1336,Ibeno,Arika,Stephens,United Progressive Alliance,UPA,4146,Elected,United Progressive Alliance
+045,Kisii,268,Kitutu Chache North,1337,Monyerero,Gichana,Otachi Peter,Orange Democratic Movement,ODM,4135,Elected,Orange Democratic Movemnet
+045,Kisii,268,Kitutu Chache North,1338,Sensi,Saisi,Nyagaka Onchonga,People’s Democratic Party,PDP,1815,Elected,People’s Democraric Party
+045,Kisii,268,Kitutu Chache North,1339,Marani,Ochwangi,Ombachi Denis,People’s Democratic Party,PDP,3002,Elected,People’s Democratic Party
+045,Kisii,268,Kitutu Chache North,1340,Kegogi,Kimori,Masieka Jared Jacktone,United Democratic Alliance,UDA,2671,Elected,United Democratic Alliance
+045,Kisii,269,Kitutu Chache South,1341,Bogusero,Onyangore,Abuga Vincent,Orange Democratic Movement,ODM,3090,Elected,Orange Democratic Movement
+045,Kisii,269,Kitutu Chache South,1342,Bogeka,Rayori,Manani Richmond,Democratic Action Party - Kenya,DAP-K,1291,Elected,Democratic Action Party-Kenya
+045,Kisii,269,Kitutu Chache South,1343,Nyakoe,Oyagi,Asimundi Cosmas,Kenya National Congress,KNC,2280,Elected,Kenya National Congress
+045,Kisii,269,Kitutu Chache South,1344,Kitutu Central,Nyarango,Duke Samwel,Orange Democratic Movement,ODM,2612,Elected,Orange Democratic Movement
+045,Kisii,269,Kitutu Chache South,1345,Nyatieko,Mokaya,Amos Omweri,Kenya Social Congress,KSC,2646,Elected,Kenya Social Congress
+046,Nyamira,270,Kitutu Masaba,1346,Rigoma,Gisesa,Emmanuel Nyambega,United Progressive Alliance,UPA,4453,Elected,United Progressive Alliance
+046,Nyamira,270,Kitutu Masaba,1347,Gachuba,Obwaya,Henry Onsinyo,Kenya National Congress,KNC,2132,Elected,Kenya National Congress
+046,Nyamira,270,Kitutu Masaba,1348,Kemera,Nyachaki,James Matinga,Wiper Democratic Movement,WDM,3566,Elected,Wiper Democratic Movement- Kenya
+046,Nyamira,270,Kitutu Masaba,1349,Magombo,Riechi,Reuben Miinda,Forum for Restoration of Democracy - Kenya,FORD-K,2542,Elected,Forum for the Restoration of Democracy-Kenya
+046,Nyamira,270,Kitutu Masaba,1350,Manga,Ogeto,Samwel G,Progressive Party of Kenya,PPOK,3455,Elected,Progressive Party of Kenya
+046,Nyamira,270,Kitutu Masaba,1351,Gesima,Nyameino,Kenneth Atuth,United Democratic Alliance,UDA,2886,Elected,United Democratic Alliance
+046,Nyamira,271,West Mugirango,1352,Nyamaiya,Thomas,Elijah Osiemo,United Progressive Alliance,UPA,4247,Elected,United Progressive Alliance
+046,Nyamira,271,West Mugirango,1353,Bogichora,Abuga,George Morara,Orange Democratic Movement,ODM,3686,Elected,Orange Democratic Movement
+046,Nyamira,271,West Mugirango,1354,Bosamaro,Nyarango,Charles Keganda,Jubilee Party,JP,4326,Elected,Jubille
+046,Nyamira,271,West Mugirango,1355,Bonyamatuta,Matwere,Julius Kimwom,Independent,IND,2999,Elected,Independent
+046,Nyamira,271,West Mugirango,1356,Township,Masira,Duke Oyagi,Orange Democratic Movement,ODM,2884,Elected,Orange Democratic Movement
+046,Nyamira,272,North Mugirango,1357,Itibo,Sikweya,Lameck Nyakianga,Amani National Congress,ANC,2555,Elected,Amani National Congress
+046,Nyamira,272,North Mugirango,1358,Bomwagamo,Nyangana,Julius Obonyo,Forum for Restoration of Democracy - Kenya,FORD-K,1911,Elected,Ford Kenya
+046,Nyamira,272,North Mugirango,1359,Bokeira,Nyang’au,Joel Ombongi,United Progressive Alliance,UPA,5351,Elected,United Progressive Alliance
+046,Nyamira,272,North Mugirango,1360,Magwagwa,Mose,Abel Mokaya,United Progressive Alliance,UPA,3831,Elected,United Progressive Alliance
+046,Nyamira,272,North Mugirango,1361,Ekerenyo,Ndubi,Thaddeus Momanyi,United Progressive Alliance,UPA,1934,Elected,United Progressive Alliance
+046,Nyamira,273,Borabu,1362,Mekenene,Mabera,Alfayo Ngeresa,United Progressive Alliance,UPA,2252,Elected,United Progressive Alliance
+046,Nyamira,273,Borabu,1363,Kiabonyoru,Benecha,Thomas Vincent,Orange Democratic Movement,ODM,3787,Elected,Orange Democratic Movement
+046,Nyamira,273,Borabu,1364,Nyansiongo,Nyaribo,Denis Kebaso,Wiper Democratic Movement,WDM,2792,Elected,Wiper Democratic Movement- Kenya
+046,Nyamira,273,Borabu,1365,Esise,Mang’era,Josiah Obegi,Orange Democratic Movement,ODM,2419,Elected,Orange Democratic Movement
+047,Nairobi City,274,Westlands,1366,Kitisuru,Palapala,Alvin Olando,Orange Democratic Movement,ODM,5857,Elected,Orange Democratic Movement
+047,Nairobi City,274,Westlands,1367,Parklands/Highridge,Ndegwa,Stephen Gitau,Orange Democratic Movement,ODM,5005,Elected,Orange Democratic Movement
+047,Nairobi City,274,Westlands,1368,Karura,Fiunifiu,Kamau Thuo,Jubilee Party,JP,4302,Elected,Jubilee Party
+047,Nairobi City,274,Westlands,1369,Kangemi,Maleya,Hamisi Suleiman,Orange Democratic Movement,ODM,8094,Elected,Orange Democratic Movement
+047,Nairobi City,274,Westlands,1370,Mountain View,Onyango,Maurice Ochieng,Orange Democratic Movement,ODM,5374,Elected,Orange Democratic Movement
+047,Nairobi City,275,Dagoretti North,1371,Kilimani,Nyangaresi,Moses Ogeto,Orange Democratic Movement,ODM,12244,Elected,Orange Democratic Movement
+047,Nairobi City,275,Dagoretti North,1372,Kawangware,Njoroge,Fredrick Njogu,United Democratic Alliance,UDA,5672,Elected,United Democratic Alliance
+047,Nairobi City,275,Dagoretti North,1373,Gatina,Swaka,Kennedy,Orange Democratic Movement,ODM,10632,Elected,Orange Democratic Movement
+047,Nairobi City,275,Dagoretti North,1374,Kileleshwa,Onyango,Robert Alai,Orange Democratic Movement,ODM,6416,Elected,Orange Democratic Movement
+047,Nairobi City,275,Dagoretti North,1375,Kabiro,Munga,Clarence,Orange Democratic Movement,ODM,6537,Elected,Orange Democratic Movement
+047,Nairobi City,276,Dagoretti South,1376,Mutuini,Mwangi,Martin Mbugua,Chama Cha Kazi,CCK,4221,Elected,Chama Cha Kazi
+047,Nairobi City,276,Dagoretti South,1377,Ngando,Mubea,Cyrus Mugo,Jubilee Party,JP,4866,Elected,Jubilee Party
+047,Nairobi City,276,Dagoretti South,1378,Riruta,Murigu,Eric Kiogora,United Democratic Alliance,UDA,10137,Elected,United Democratic Alliance
+047,Nairobi City,276,Dagoretti South,1379,Uthiru/Ruthimitu,Mwangi,Peter Maina,United Democratic Alliance,UDA,5304,Elected,United Democratic Alliance
+047,Nairobi City,276,Dagoretti South,1380,Waithaka,Karanja,Anthony Kiragu,United Democratic Alliance,UDA,6986,Elected,United Democratic Alliance
+047,Nairobi City,277,Langata,1381,Karen,Muthoni,Antony Maragu,Orange Democratic Movement,ODM,8642,Elected,Orange Democratic Movement
+047,Nairobi City,277,Langata,1382,Nairobi West,Omolleh,John Rex,Orange Democratic Movement,ODM,4379,Elected,Orange Democratic Movement
+047,Nairobi City,277,Langata,1383,Mugumu-Ini,Akama,Jared Ondieki,Orange Democratic Movement,ODM,8707,Elected,Orange Democratic Movement
+047,Nairobi City,277,Langata,1384,South C,Khalif,Abass Ibrahim,Orange Democratic Movement,ODM,8813,Elected,Orange Democratic Movement
+047,Nairobi City,277,Langata,1385,Nyayo Highrise,Oyugi,Kennedy Odhiambo,Orange Democratic Movement,ODM,4038,Elected,Orange Democratic Movement
+047,Nairobi City,278,Kibra,1386,Laini Saba,Musila,John Ndile,Wiper Democratic Movement,WDM,3536,Elected,Wiper Democratic Movement
+047,Nairobi City,278,Kibra,1387,Lindi,Ooko,Samson Ochieng’ Jera,Orange Democratic Movement,ODM,4510,Elected,Orange Democratic Movement
+047,Nairobi City,278,Kibra,1388,Makina,Shitote,Rosemary Masitsa,Orange Democratic Movement,ODM,8075,Elected,Orange Democratic Movement
+047,Nairobi City,278,Kibra,1389,Woodley/Kenyatta Golf Course,Ngibuini,Davidson DNG,United Democratic Alliance,UDA,6845,Elected,United Democratic Alliance
+047,Nairobi City,278,Kibra,1390,Sarangombe,Odhiambo,Lawrence Otieno,Orange Democratic Movement,ODM,15812,Elected,Orange Democratic Movement
+047,Nairobi City,279,Roysambu,1391,Githurai,Waithira,Deonysias Mwangi,United Democratic Alliance,UDA,9051,Elected,United Democratic Alliance
+047,Nairobi City,279,Roysambu,1392,Kahawa West,Kamaru,Clement Nganga,United Democratic Alliance,UDA,15227,Elected,United Democratic Alliance
+047,Nairobi City,279,Roysambu,1393,Zimmerman,Kimani,Stephen Mugo,United Democratic Alliance,UDA,10035,Elected,United Democratic Alliance
+047,Nairobi City,279,Roysambu,1394,Roysambu,Mumbi,Sospeter Gathahu,Independent,IND,6317,Elected,Independent Candidate
+047,Nairobi City,279,Roysambu,1395,Kahawa,Muriuki,Eutychus Mukiri,United Democratic Alliance,UDA,5843,Elected,United Democratic Alliance
+047,Nairobi City,280,Kasarani,1396,Claycity,Wacira,Samora Mwaura,United Democratic Alliance,UDA,9515,Elected,United Democratic Alliance
+047,Nairobi City,280,Kasarani,1397,Mwiki,Kago,Kanyi Samuel,United Democratic Alliance,UDA,10642,Elected,United Democratic Alliance
+047,Nairobi City,280,Kasarani,1398,Kasarani,Ngaruiyah,Mburu Jasho Anthony,United Democratic Alliance,UDA,6638,Elected,United Democratic Alliance
+047,Nairobi City,280,Kasarani,1399,Njiru,Heho,Gichunji Carrington,United Democratic Alliance,UDA,5006,Elected,United Democratic Alliance
+047,Nairobi City,280,Kasarani,1400,Ruai,Kariuki,Karanja Karis James,United Democratic Alliance,UDA,14774,Elected,United Democratic Alliance
+047,Nairobi City,281,Ruaraka,1401,Babadogo,Majiwa,Geophrey Odhiambo,Orange Democratic Movement,ODM,9612,Elected,Orange Democratic Movement
+047,Nairobi City,281,Ruaraka,1402,Utalii,Atito,Abel Osumba,Orange Democratic Movement,ODM,10358,Elected,Orange Democratic Movement
+047,Nairobi City,281,Ruaraka,1403,Mathare North,Lore,Oscar Otieno,Orange Democratic Movement,ODM,9635,Elected,Orange Democratic Movement
+047,Nairobi City,281,Ruaraka,1404,Lucky Summer,Ochola,Victor Omondi,Orange Democratic Movement,ODM,5907,Elected,Orange Democratic Movement
+047,Nairobi City,281,Ruaraka,1405,Korogocho,Onyango,Absalom Odhiambo,Orange Democratic Movement,ODM,4685,Elected,Orange Democratic Movement
+047,Nairobi City,282,Embakasi South,1406,Imara Daima,Nyangicha,Evans Okaru,Orange Democratic Movement,ODM,6594,Elected,Orange Democratic Movement
+047,Nairobi City,282,Embakasi South,1407,Kwa Njenga,,,,,,Election postponed,-
+047,Nairobi City,282,Embakasi South,1408,Kwa Reuben,Mande,Scolastica Muthoni,Wiper Democratic Movement,WDM,5510,Elected,Wiper Democratic Movement
+047,Nairobi City,282,Embakasi South,1409,Pipeline,Maithya,Musango,Wiper Democratic Movement,WDM,7159,Elected,Wiper Democratic Movement
+047,Nairobi City,282,Embakasi South,1410,Kware,Kitema,Moses Mutinda,Wiper Democratic Movement,WDM,6023,Elected,Wiper Democratic Movement
+047,Nairobi City,283,Embakasi North,1411,Kariobangi North,Kimanzi,Joel Munuve,Independent,IND,5359,Elected,Independent
+047,Nairobi City,283,Embakasi North,1412,Dandora Area I,Gathuku,Allan Maina,United Democratic Alliance,UDA,4180,Elected,United Democratic Alliance
+047,Nairobi City,283,Embakasi North,1413,Dandora Area II,Ongwae,Silas Matara,Jubilee Party,JP,5326,Elected,Jubilee Party
+047,Nairobi City,283,Embakasi North,1414,Dandora Area III,Njambi,Paul Mathu,United Democratic Alliance,UDA,6536,Elected,United Democratic Alliance
+047,Nairobi City,283,Embakasi North,1415,Dandora Area IV,Odhiambo,Daniel Oria,Orange Democratic Movement,ODM,7279,Elected,Orange Democratic Movement
+047,Nairobi City,284,Embakasi Central,1416,Kayole North,Kariuki,Paul Wachira,United Democratic Alliance,UDA,8222,Elected,United Democratic Alliance
+047,Nairobi City,284,Embakasi Central,1417,Kayole Central,Themendu,Jeremiah Karani,United Democratic Alliance,UDA,6318,Elected,United Democratic Alliance
+047,Nairobi City,284,Embakasi Central,1418,Kayole South,Ogenga,Colins Omondi,Orange Democratic Movement,ODM,11579,Elected,Orange Democratic Movement
+047,Nairobi City,284,Embakasi Central,1419,Komarock,Mutumishi,Hon Chris Wanjohi Githinji,United Democratic Alliance,UDA,6057,Elected,United Democratic Alliance
+047,Nairobi City,284,Embakasi Central,1420,Matopeni/ Spring Valley,Karanja,James Koria,United Democratic Alliance,UDA,3524,Elected,United Democratic Alliance
+047,Nairobi City,0285,Embakasi East,1421,Upper Savannah,Omung’ala,Angila Stazo Elijah,Orange Democratic Movement,ODM,6675,Elected,Orange Democratic Movement
+047,Nairobi City,0285,Embakasi East,1422,Lower Savannah,Odhiambo,Magoba David,Orange Democratic Movement,ODM,6818,Elected,Orange Democaratic Movement
+047,Nairobi City,0285,Embakasi East,1423,Embakasi,Billy,Nyantika Ricardo,Orange Democratic Movement,ODM,12877,Elected,Orange Democratic Movement
+047,Nairobi City,0285,Embakasi East,1424,Utawala Ward,,,,,,Election postponed,-
+047,Nairobi City,0285,Embakasi East,1425,Mihango,Muiruri,Kiguathi Kados Paul,Jubilee Party,JP,7103,Elected,Jubilee Party
+047,Nairobi City,286,Embakasi West,1426,Umoja 1,Macharia,Kevin Mark Mugambi,United Democratic Alliance,UDA,10082,Elected,United Demorcratic Alliance
+047,Nairobi City,286,Embakasi West,1427,Umoja 2,Machanje,Namunyu Shadrack,Orange Democratic Movement,ODM,12829,Elected,Orange Democratic Movement
+047,Nairobi City,286,Embakasi West,1428,Mowlem,Waithaka,Wairobi Martin,United Democratic Alliance,UDA,4041,Elected,United Democratic Alliance
+047,Nairobi City,286,Embakasi West,1429,K.South,Mbatia,Robert,Jubilee Party,JP,10656,Elected,Jubilee Party
+047,Nairobi City,287,Makadara,1430,Maringo/Hamza,Macharia,Patrick Mwangi,United Democratic Alliance,UDA,13255,Elected,United Democratic Alliance
+047,Nairobi City,287,Makadara,1431,Viwandani,Wangare,Aaron Kangara,United Democratic Alliance,UDA,4279,Elected,United Democratic Alliance
+047,Nairobi City,287,Makadara,1432,Harambee,Gathumbi,Antony Kimemia,Jubilee Party,JP,8290,Elected,Jubilee Party
+047,Nairobi City,287,Makadara,1433,Makongeni,Imwatok,Jateso Peter,Orange Democratic Movement,ODM,5536,Elected,Orange Democratic Movement
+047,Nairobi City,288,Kamukunji,1434,Pumwani,Ndungu,Irungu Paul,United Democratic Alliance,UDA,6066,Elected,United Democratic Alliance
+047,Nairobi City,288,Kamukunji,1435,Eastleigh North,Mohamed,Dabar Ahmedqadar,Orange Democratic Movement,ODM,3124,Elected,Orange Democratic Movement
+047,Nairobi City,288,Kamukunji,1436,Eastleigh South,Okwacho,Juma Nicholas,Orange Democratic Movement,ODM,6502,Elected,Orange Democratic Movement
+047,Nairobi City,288,Kamukunji,1437,Airbase,Hussein,Mohamed Fuad,Orange Democratic Movement,ODM,3106,Elected,Orange Democratic Movement
+047,Nairobi City,288,Kamukunji,1438,California,Kamau,Athman Hashim,United Democratic Alliance,UDA,2646,Elected,United Democratic Alliance
+047,Nairobi City,289,Starehe,1439,Nairobi Central,Kwenya,John Mwaniki,United Democratic Alliance,UDA,14625,Elected,United Democratic Alliance
+047,Nairobi City,289,Starehe,1440,Ngara,Mwaura,Chege,United Democratic Alliance,UDA,7535,Elected,United Democratic Alliance
+047,Nairobi City,289,Starehe,1441,Pangani,Njau,Peter Wahinya,United Democratic Alliance,UDA,3950,Elected,United Democratic Alliance
+047,Nairobi City,289,Starehe,1442,Ziwani/Kariokor,Mukuru,Gerald Irungu,United Democratic Alliance,UDA,3257,Elected,United Democratic Alliance
+047,Nairobi City,289,Starehe,1443,Landimawe,Mugo,Simon Maina,United Democratic Alliance,UDA,2900,Elected,United Democratic Alliance
+047,Nairobi City,289,Starehe,1444,Nairobi South,Chege,Esther Waithira,United Democratic Alliance,UDA,7655,Elected,United Democratic Alliance
+047,Nairobi City,290,Mathare,1445,Hospital,Ruyi,Mark Thiga,United Democratic Alliance,UDA,2350,Elected,United Democratic Alliance
+047,Nairobi City,290,Mathare,1446,Mabatini,Odalo,Wilfred Oluoch,Orange Democratic Movement,ODM,5192,Elected,Orange Democratic Movement
+047,Nairobi City,290,Mathare,1447,Huruma,Owera,Oluoch Peter,Orange Democratic Movement,ODM,5641,Elected,Orange Democratic Movement
+047,Nairobi City,290,Mathare,1448,Ngei Ward,Onyango,Redson Otieno,Orange Democratic Movement,ODM,3683,Elected,Orange Democratic Movement
+047,Nairobi City,290,Mathare,1449,Mlango Kubwa,Kavaya,Susan Makungu,United Democratic Alliance,UDA,5790,Elected,United Democratic Alliance
+047,Nairobi City,290,Mathare,1450,Kiamaiko,Ndung’u,Joseph Karanja,United Democratic Alliance,UDA,4251,Elected,United Democratic Alliance
