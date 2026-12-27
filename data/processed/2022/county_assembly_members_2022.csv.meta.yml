@@ -1,20 +1,20 @@
-title: "2022 Elected Governors, Deputy Governors, MPs and Women Representatives"                      # e.g. "2022 Presidential Results by County"
+title: "2022 PERSONS ELECTED AS MEMBERS OF THE COUNTY ASSEMBLIES"                      # e.g. "2022 Presidential Results by County"
 election_year: 2022
-election_type: national_assembly   # presidential | senate | governor | national_assembly | woman_rep | mca | by_election | referendum
-geographic_level: national       # national | county | constituency | ward | polling_station
+election_type: county_assembly   # presidential | senate | governor | national_assembly | woman_rep | mca | by_election | referendum
+geographic_level: county       # national | county | constituency | ward | polling_station
 boundary_version: "2013-onwards"           # e.g. "2013-onwards (47 counties, 290 constituencies)"
 status: gazetted                  # provisional | final | gazetted
 source:
   name: "IEBC"                     # e.g. IEBC
-  document: "Gazette Notice 23rd Aug 2022"                 # e.g. "Form 34C", "Gazette Notice No. ..."
-  url: "https://www.iebc.or.ke/uploads/resources/p3sivVm8LM.pdf"
+  document: "Gazette Notice 24th Aug 2022"                 # e.g. "Form 34C", "Gazette Notice No. ..."
+  url: "https://www.iebc.or.ke/uploads/resources/t5KQ6O4YGp.pdf"
   accessed_on: 2026-12-17
   source_license: ""           # "public record", "CC BY", or "unknown"
 original_format: "PDF"            # PDF | Excel | CSV | HTML | scanned image
 processing:                    # plain-language list of what you did
   - ""
 transformations_script: ""     # path, e.g. scripts/clean_2022_presidential.py
-checksum_sha256: "fccc53843cb7f9a4799c0fd334cc9bb864f050d7"            # sha256sum <datafile>
+checksum_sha256: "d5d0ce17cb0f1b07733e948b1687b891b37a2da6b4d08563ce8b8f59039c0bb0"            # sha256sum <datafile>
 known_issues: ""               # gaps, rounding, missing rows, doubts
 contributor: "@aiden-riddler"                # GitHub handle
-date_contributed: 2026-12-17
+date_contributed: 2026-12-23
