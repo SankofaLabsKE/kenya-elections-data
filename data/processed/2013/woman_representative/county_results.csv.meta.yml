@@ -1,0 +1,20 @@
+title: "2013 Woman Representative Results by County"
+election_year: 2013
+election_type: woman_representative
+geographic_level: county
+boundary_version: "2013-onwards (47 counties, 290 constituencies)"
+status: final
+source:
+  name: "IEBC"
+  document: "4th March 2013 General Election: Election Data, section 8 (PDF pages 196-213)"
+  url: "https://www.iebc.or.ke/uploads/resources/EIqEo3LuiB.pdf"
+  accessed_on: 2026-12-28
+  source_license: "unknown"
+original_format: "PDF"
+processing:
+  - "Extracted all candidate rows with pdfplumber; each county total and the national total checked against the report; county names re-cased and one broken county name (028) repaired; votes stored as integers"
+transformations_script: "scripts/clean_2013_woman_representative.py"
+checksum_sha256: "83fac1f541ddd105baf2063a7bc9de0a5d986b2273aaa874cf7cf9e07c18b618"
+known_issues: "Names and parties are as printed, including spelling errors and inconsistent party spellings. Winners not yet cross-checked against the Gazette notice."
+contributor: "https://github.com/kevingtonee"
+date_contributed: 2026-12-28
