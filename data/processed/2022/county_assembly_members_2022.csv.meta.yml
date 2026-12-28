@@ -12,9 +12,9 @@ source:
   source_license: ""           # "public record", "CC BY", or "unknown"
 original_format: "PDF"            # PDF | Excel | CSV | HTML | scanned image
 processing:                    # plain-language list of what you did
-  - ""
-transformations_script: ""     # path, e.g. scripts/clean_2022_presidential.py
-checksum_sha256: "d5d0ce17cb0f1b07733e948b1687b891b37a2da6b4d08563ce8b8f59039c0bb0"            # sha256sum <datafile>
-known_issues: ""               # gaps, rounding, missing rows, doubts
+  - "Rows checked against the gazette tables; corrections applied by scripts/fix_2022_results.py"
+transformations_script: "scripts/fix_2022_results.py"     # path, e.g. scripts/clean_2022_presidential.py
+checksum_sha256: "a81e7befeed3aa12ce2b2706978092667fab0532b6045ad0d81d8a64f242e936"            # sha256sum <datafile>
+known_issues: "Nyaki West and Kwa Njenga voted on 29 August 2022 (Gazette Notice 10535 of 6 September 2022). Kyome/Thaana, Oloimasani, Mumias North, South Gem and Utawala were filled at by-elections on 8 December 2022 (Gazette Notice 15569 of 16 December 2022, https://www.iebc.or.ke/uploads/resources/Tf9F34eDJZ.pdf). Fourteen rows follow the corrigenda in Gazette Notice 10534. The gazette prints constituency code 0285 for Embakasi East; corrected here to 285. Sabena and Ravine were not contested, so votes are blank. Winners only."               # gaps, rounding, missing rows, doubts
 contributor: "@aiden-riddler"                # GitHub handle
 date_contributed: 2026-12-23

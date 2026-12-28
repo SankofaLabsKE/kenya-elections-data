@@ -1,0 +1,20 @@
+title: "2022 Persons Elected as Members of the Senate and County Assemblies"
+election_year: 2022
+election_type: senate | mca
+geographic_level: county | ward
+boundary_version: "2013-onwards"
+status: gazetted
+source:
+  name: "IEBC"
+  document: "Kenya Gazette Vol. CXXIV No. 170, 24 August 2022, Gazette Notices 9955 and 9956"
+  url: "https://www.iebc.or.ke/uploads/resources/t5KQ6O4YGp.pdf"
+  accessed_on: 2026-12-17
+  source_license: "unknown"
+original_format: "PDF"
+processing:
+  - "None, file is as published"
+transformations_script: ""
+checksum_sha256: "eafe12d9e632fa70229f00acd6638b3fec3ca95368a5124d2f6960228db23e2a"
+known_issues: "Notice 9956 was corrected by Gazette Notice 10534 of 6 September 2022. Seven wards are listed as postponed."
+contributor: "@aiden-riddler"
+date_contributed: 2026-12-23

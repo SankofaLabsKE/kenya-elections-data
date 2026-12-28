@@ -1,5 +1,5 @@
-county_code,county_name, county_governor,deputy_county_governor,political_party_name,abbrev,votes_garnered
-001,Mombasa,,,,,"Election Postponed"
+county_code,county_name,county_governor,deputy_county_governor,political_party_name,abbrev,votes_garnered
+001,Mombasa,Nassir Abdullswamad Sheriff,Foleni Francis Thoya,Orange Democratic Movement,ODM,"119,083"
 002,Kwale,Achani Fatuma Mohamed,Chirema Josephat Kombo,United Democratic Alliance,UDA,"59,674"
 003,Kilifi,Mung'aro Maitha Gideon,Chibule Flora Margaret,Orange Democratic Movement,ODM,"143,773"
 004,Tana River,Dhadho Gaddae Godana,Mahadh Ali Loka,Orange Democratic Movement,ODM,"26,892"
@@ -7,13 +7,13 @@ county_code,county_name, county_governor,deputy_county_governor,political_party_
 006,Taita Taveta,Mwadime Andrew,Christine Ruth Saru Kilalo,Independent,IND,"49,901"
 007,Garissa,Adan Nathif Jama,Muhumed Abdi Dagane,Orange Democratic Movement,ODM,"69,342"
 008,Wajir,Jiir Ahmed Abdullahi Mohamad,Ahmed Muhumed Abdi,Orange Democratic Movement,ODM,"35,533"
-600,Mandera,Mohamed Adan Khalif,Mohamud Ali Maalim,United Democratic Movement,UDM,"53,861"
+009,Mandera,Mohamed Adan Khalif,Mohamud Ali Maalim,United Democratic Movement,UDM,"53,861"
 010,Marsabit,Ali Mohamud Mohamed,Riwe Solomon Gubo,United Democratic Movement,UDM,"38,803"
 011,Isiolo,Hassan Abdi Ibrahim,Lowasa James,Jubilee Party,JP,"28,946"
-012,Meru,Mwangaza Kawira,M Ethingia Mutuma Isaac,Independent,IND,"209,148"
+012,Meru,Mwangaza Kawira,M'Ethingia Mutuma Isaac,Independent,IND,"209,148"
 013,"Tharaka Nithi",Muthomi Onesmus Njuki,Muisrael Nyagah Derebia,United Democratic Alliance,UDA,"97,608"
 014,Embu,Mbarire Cecily Mutitu,Mugo Justus Kinywa,United Democratic Alliance,UDA,"108,610"
-015,Kitui,Malombe Julius Makau,"Kanani Augustine Wambua","Wiper Democratic Movement-Kenya",WDM-K,1904
+015,Kitui,Malombe Julius Makau,Kanani Augustine Wambua,Wiper Democratic Movement-Kenya,WDM-K,"198,004"
 016,Machakos,Ndeti Wavinya,"Francis Mwangangi Kilonzo","Wiper Democratic Movement-Kenya",WDM-K,"226,609"
 017,Makueni,Junior Mutula Kilonzo,Mulili Lucy Mumbua,"Wiper Democratic Movement-Kenya",WDM-K,"214,088"
 018,Nyandarua,"Kiarie Moses Ndirangu Badilisha",Mwangi John Mathara,United Democratic Alliance,UDA,"158,263"
@@ -35,7 +35,7 @@ county_code,county_name, county_governor,deputy_county_governor,political_party_
 034,Kajiado,Lenku Joseph Jama ole,Martine Martin Moshisho,Orange Democratic Movement,ODM,"117,600"
 035,Kericho,Erick Mutai Kipkoech,Kirui Fredrick Kipng'etich,United Democratic Alliance,UDA,"316,768"
 036,Bomet,Barchok Kipng'eno Hillary,David Shadrack Rotich,United Democratic Alliance,UDA,"158,798"
-037,Kakamega,,,,,"Election postponed"
+037,Kakamega,Barasa Fernandes Odinga,Ayub Savula Angatia,Orange Democratic Movement,ODM,"192,929"
 038,Vihiga,Ottichilo Wilber Khasilwa,"Gwadoya Wilberforce Kitiezo",Orange Democratic Movement,ODM,"82,367"
 039,Bungoma,Lusaka Kenneth Makelo,"Mbatiany Janepher Chemtai","Forum for Restoration of Democracy","FORD KENYA","244,298"
 040,Busia,Otuoma Paul Nyongesa,Odera Arthur Papa,Orange Democratic Movement,ODM,"164,478"

@@ -12,9 +12,9 @@ source:
   source_license: ""           # "public record", "CC BY", or "unknown"
 original_format: "PDF"            # PDF | Excel | CSV | HTML | scanned image
 processing:                    # plain-language list of what you did
-  - ""
-transformations_script: ""     # path, e.g. scripts/clean_2022_presidential.py
-checksum_sha256: "b18e0e531bb395573fe253f66030efd31e26696091be25bfb25997469dea6088"            # sha256sum <datafile>
-known_issues: ""               # gaps, rounding, missing rows, doubts
+  - "Rows checked against the gazette tables; corrections applied by scripts/fix_2022_results.py"
+transformations_script: "scripts/fix_2022_results.py"     # path, e.g. scripts/clean_2022_presidential.py
+checksum_sha256: "4817442461e3cf8951c013074670e268c61d591cf3c9dd025eba8e9612972aea"            # sha256sum <datafile>
+known_issues: "Kitui Rural, Kacheliba, Pokot South and Rongai voted on 29 August 2022, not 9 August; results are from Gazette Notice 10535 of 6 September 2022. The Bura name follows the corrigendum in Gazette Notice 10533. The gazette prints county code 045 for Kasipul; corrected here to 043. Some constituency, county and party names keep the variant spellings printed in the gazette (e.g. Kibwei East, Endebes, Homabay). Winners only."               # gaps, rounding, missing rows, doubts
 contributor: "@aiden-riddler"                # GitHub handle
 date_contributed: 2026-12-17

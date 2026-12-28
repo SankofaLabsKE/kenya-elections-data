@@ -18,7 +18,7 @@ county_code,county_name,const_code,const_name,surname,other_names,political_part
 003,Kilifi,017,Magarini,Kombe,Harrison Garama,Orange Democratic Movement,ODM,"11,946"
 004,Tana River,018,Garsen,Guyo,Ali Wario,Orange Democratic Movement,ODM,"13,664"
 004,Tana River,019,Galole,Hiribae,Said Buya,Orange Democratic Movement,ODM,"15,107"
-004,Tana River,020,Bura,Kuno,Yakub Dubow,"United Party of Independent Alliance",UPIA,"12,468"
+004,Tana River,020,Bura,Yakub,Adow Kuno,United Party of Independent Alliance,UPIA,"12,468"
 005,Lamu,021,Lamu East,Obo,Ruweida Mohamed,Jubilee Party,JP,"5,498"
 005,Lamu,022,Lamu West,Muiruri,Muthama Stanley,Jubilee,JP,"14,515"
 006,Taita Taveta,023,Taveta,Bwire,John Okano,"Wiper Democratic Movement-Kenya",WDM-K,"18,742"
@@ -42,7 +42,7 @@ county_code,county_name,const_code,const_name,surname,other_names,political_part
 009,Mandera,041,Mandera North,Abdullahi,Bashir Sheikh,United Democratic Movement,UDM,"9,214"
 009,Mandera,042,Mandera South,Haro,Abdul Ebrahim,United Democratic Movement,UDM,"7,832"
 009,Mandera,043,Mandera East,Abdirahman,"Husseinweytan Mohamed",Orange Democratic Movement,ODM,"11,645"
-009,Mandera,044,Lafey,Abdirahman,Abdi Mohamed,Jubilee Party,JP,"8,061"
+009,Mandera,044,Lafey,Abdirahman,Mohamed Abdi,Jubilee Party,JP,"8,061"
 010,Marsabit,045,Moyale,Jaldesa,Guyo Waqo,United Party of Independent Alliance,UPIA,"15,993"
 010,Marsabit,046,North Horr,Guyo,Adhe Wario,Kenya African National Union,KANU,"14,750"
 010,Marsabit,047,Saku,Raso,Dido Ali,United Democratic Alliance,UDA,7192
@@ -60,16 +60,16 @@ county_code,county_name,const_code,const_name,surname,other_names,political_part
 012,Meru,059,South Imenti,Ithinji,Dr Shadrack Mwiti,Jubilee,JP,"38,171"
 013,"Tharaka-Nithi",060,Maara,Mbiuki,Japhet Miriti Kareke,United Democratic Alliance,UDA,"26,985"
 013,"Tharaka-Nithi",061,"Chuka-Igambang'ombe",Ntwiga,Patrick Munene,United Democratic Alliance,UDA,"26,732"
-013,"Tharaka-Nithi",062,Tharaka,Murugara,George Gitonga,United Democratic Alliance,UDA,2401
+013,Tharaka-Nithi,062,Tharaka,Murugara,George Gitonga,United Democratic Alliance,UDA,"24,011"
 014,Embu,063,Manyatta,Mukunji,John Gitonga Mwaniki,United Democratic Alliance,UDA,"58,408"
 014,Embu,064,Runyenjes,Karemba,Eric Muchangi Njiru,United Democratic Alliance,UDA,"50,519"
 014,Embu,065,Mbeere South,Nebart,Bernard Muriuki,Independent,IND,"17,329"
 014,Embu,066,Mbeere North,Ruku,"Geoffrey Kariuki Kiringa",Democratic Party,DP,"17,069"
 015,Kitui,067,Mwingi North,Nzengu,Paul Musyimi,"Wiper Democratic Movement-Kenya",WDM-K,"23,560"
 015,Kitui,068,Mwingi West,Nguna,Charles Ngusya,"Wiper Democratic Movement-Kenya",WDM-K,"19,432"
-015,kitui,069,mwingi_central,mulyungi,gideon_mutemi,wiper_democratic_movement_kenya,wdm_k,35_846
+015,Kitui,069,Mwingi Central,Mulyungi,Gideon Mutemi,Wiper Democratic Movement-Kenya,WDM-K,"35,846"
 015,Kitui,070,Kitui West,Nyenze,Edith Vethi,"Wiper Democratic Movement-Kenya",WDM-K,"18,050"
-015,Kitui,071,Kitui Rural,,,,,"Electionpostponed"
+015,Kitui,071,Kitui Rural,Mboni,David Mwalika,Wiper Democratic Movement-Kenya,WDM-K,"19,745"
 015,Kitui,072,Kitui Central,Mulu,Makali Benson,"Wiper Democratic Movement-Kenya",WDM-K,"30,954"
 015,Kitui,073,Kitui East,Mbai,Nimrod Mbithuka,United Democratic Alliance,UDA,"22,273"
 015,Kitui,074,Kitui South,Nyamai,Rachael Kaki,Jubilee,JP,"24,989"
@@ -87,7 +87,7 @@ county_code,county_name,const_code,const_name,surname,other_names,political_part
 017,Makueni,086,Makueni,Kiamba,Suzanne Ndunge,"Wiper Democratic Movement-Kenya",WDM-K,"26,909"
 017,Makueni,087,Kibwezi West,Mutuse,Eckomas Mwengi,Maendeleo Chap Chap Party,MCCP,"30,821"
 017,Makueni,088,Kibwei East,Mbalu,Jessica Nduku Kiko,"Wiper Democratic Movement-Kenya",WDM-K,"11,395"
-018,Nyandarua,089,kinangop,kwenya,thuku_zachary,jubilee_party,jp,39_331
+018,Nyandarua,089,Kinangop,Kwenya,Thuku Zachary,Jubilee Party,JP,"39,331"
 018,Nyandarua,090,Kipipiri,Muhia,Wanjiku,United Democratic Alliance,UDA,"15,196"
 018,Nyandarua,091,Olkalou,Kiaraho,David Njuguna,Jubilee Party,JP,"24,058"
 018,Nyandarua,092,Oljorok,Muchira,Michael Mwangi,United Democratic Alliance,UDA,26980
@@ -126,11 +126,11 @@ county_code,county_name,const_code,const_name,surname,other_names,political_part
 023,Turkana,125,Turkana Central,Emathe,Joseph Namuar,United Democratic Alliance,UDA,"15,624"
 023,Turkana,126,Loima,Akuja,Protus Ewesit,United Democratic Alliance,UDA,"11,974"
 023,Turkana,127,Turkana South,Namoit,John Ariko,Orange Democratic Movement,ODM,"12,893"
-023,Turkana,128,Turkana East,ngikolong,nicholas_ngikor_nixon,Jubilee Party,JP,4_868
+023,Turkana,128,Turkana East,Ngikolong,Nicholas Ngikor Nixon,Jubilee Party,JP,"4,868"
 024,West Pokot,129,Kapenguria,Chumel,Samwel Moroto,United Democratic Alliance,UDA,"19,448"
 024,West Pokot,130,Sigor,Lochakapong,Peter,United Democratic Alliance,UDA,"20,338"
-024,West Pokot,131,Kacheliba,,,,,"Election Postponed"
-024,West Pokot,132,Pokot South,,=,,,"Election Postponed"
+024,West Pokot,131,Kacheliba,Titus,Lotee,Kenya Union Party,KUP,"20,073"
+024,West Pokot,132,Pokot South,Pkosing,David Losiakou,Kenya Union Party,KUP,"28,225"
 025,Samburu,133,Samburu West,Lesuuda,Josephine Naisula,Kenya African National Union,KANU,15855
 025,Samburu,134,Samburu North,Letipila,Dominic Eli,United Democratic Alliance,UDA,13768
 025,Samburu,135,Samburu East,Lentoijoni,Jackson Lekumontare,Kenya African National Union,KANU,7271
@@ -155,7 +155,7 @@ county_code,county_name,const_code,const_name,surname,other_names,political_part
 029,Nandi,154,Chesumei,Biego,Paul Kibichy,United Democratic Alliance,UDA,"52,912"
 029,Nandi,155,Emgwen,Lelmengit,Josses Kiptoo Kosgey,United Democratic Alliance,UDA,"34,803"
 029,Nandi,156,Mosop,Kirwa,Abraham Kipsang,United Democratic Alliance,UDA,"46,209"
-030,baringo,157,tiaty,tiaty_2,kassait,william_kamket,kanu,17_933
+030,Baringo,157,Tiaty,Kassait,William Kamket,Kenya African National Union,KANU,"17,933"
 030,Baringo,158,Baringo North,Kipkoros,Joseph Makilap,United Democratic Alliance,UDA,21182
 030,Baringo,159,Baringo Central,Kandie,Joshua Chepyegon,United Democratic Alliance,UDA,"25,044"
 030,Baringo,160,Baringo South,Kamuren,Charles,United Democratic Alliance,UDA,15340
@@ -171,7 +171,7 @@ county_code,county_name,const_code,const_name,surname,other_names,political_part
 032,Nakuru,170,Kuresoi South,Tonui,Joseph Kipkosgei,United Democratic Alliance,UDA,45797
 032,Nakuru,171,Kuresoi North,Kiprono,Mutai Alfred,United Democratic Alliance,UDA,"25,509"
 032,Nakuru,172,Subukia,Gachobe,Samuel Kinuthia,United Democratic Alliance,UDA,27843
-032,Nakuru,173,Rongai,,,,,"Election Postponed"
+032,Nakuru,173,Rongai,Chebor,Paul Kibet,United Democratic Alliance,UDA,"27,021"
 032,Nakuru,174,Bahati,Mrembo,Irene Njoki,Jubilee Party,JP,"34,308"
 032,Nakuru,175,Nakuru Town West,Arama,Samwel,Jubilee Party,JP,"34,904"
 032,Nakuru,176,Nakuru Town East,Gikaria,David,United Democratic Alliance,UDA,"30,810"
@@ -198,7 +198,7 @@ county_code,county_name,const_code,const_name,surname,other_names,political_part
 036,Bomet,197,Bomet Central,Kilel,Richard Cheruiyot,United Democratic Alliance,UDA,"43,609"
 036,Bomet,198,Konoin,Yegon,Brighton Leonard,United Democratic Alliance,UDA,"43,137"
 037,Kakamega,199,Lugari,Nabii,Nabwera Daraja,Orange Democratic Movement,ODM,"23,159"
-037,Kakamega,200,Likuyani,Mugabe,Innocent Maino,Orange Democratic Movement,ODM,17.543
+037,Kakamega,200,Likuyani,Mugabe,Innocent Maino,Orange Democratic Movement,ODM,"17,543"
 037,Kakamega,201,Malava,Injendi,Moses Malulu,Amani National Congress,ANC,"22,891"
 037,Kakamega,202,Lurambi,Mukhwana,Titus Khamala,Orange Democratic Movement,ODM,"32,309"
 037,Kakamega,203,Navakholo,Wangwe,Emmanuel,Orange Democratic Movement,ODM,"23,753"
@@ -207,8 +207,8 @@ county_code,county_name,const_code,const_name,surname,other_names,political_part
 037,Kakamega,206,Matungu,Nabulindo,Peter Oscar,Orange Democratic Movement,ODM,"22,528"
 037,Kakamega,207,Butere,Mwale,Nicholas S. Tindi,Orange Democratic Movement,ODM,"23,898"
 037,Kakamega,208,Khwisero,Wangaya,Christopher Aseka,Orange Democratic Movement,ODM,"28,856"
-037,Kakamega,209,Shinyalu,Ikana,Fredrick Lusuli,Amani National Congress,ANC,17.696
-037,Kakamega,210,Ikolomani,Shinali,Bernard Masaka,Orange Democratic Movement,ODM,24.738
+037,Kakamega,209,Shinyalu,Ikana,Fredrick Lusuli,Amani National Congress,ANC,"17,696"
+037,Kakamega,210,Ikolomani,Shinali,Bernard Masaka,Orange Democratic Movement,ODM,"24,738"
 038,Vihiga,211,Vihiga,Kagesi,Kivai Ernest Ogesi,Amani National Congress,ANC,"13,890"
 038,Vihiga,212,Sabatia,Logova,Sloya Clement,United Democratic Alliance,UDA,"23,835"
 038,Vihiga,213,Hamisi,Gimose,Charles Gumini,Amani National Congress,ANC,"22,716"
@@ -223,14 +223,14 @@ county_code,county_name,const_code,const_name,surname,other_names,political_part
 039,Bungoma,222,Webuye West,Sitati,Daniel Wanyama,United Democratic Alliance,UDA,"14,576"
 039,Bungoma,223,Kimilili,Mutua,Didmus Wekesa Barasa,United Democratic Alliance,UDA,"26,861"
 039,Bungoma,224,Tongaren,Murumba,John Chikati,Ford Kenya,FORD-K,"28,278"
-040,busia,225,teso_north,oku,edward_kaunya,orange_democratic_movement,odm,23_403
+040,Busia,225,Teso North,Oku,Edward Kaunya,Orange Democratic Movement,ODM,"23,403"
 040,Busia,226,Teso South,Otucho,Mary Emaase,United Democratic Alliance,UDA,"18,051"
 040,Busia,227,Nambale,Mulanya,Geoffrey Ekesa,Independent,IND,"19,018"
 040,Busia,228,Matayos,Odanga,Geoffrey Makokha,Orange Democratic Movement,ODM,"19,186"
 040,Busia,229,Butula,Oyula,Joseph H Maero,Orange Democratic Movement,ODM,"28,961"
 040,Busia,230,Funyula,Oundo,Wilberforce Ojiambo,Orange Democratic Movement,ODM,"26,551"
 040,Busia,231,Budalangi,Wanjala,Raphael Sauti Bitta,Orange Democratic Movement,ODM,"15,572"
-041,Siaya,232,Ugenya,OCchieng,David Ouma,"Movement for Democracy and Growth",MDG,"25,520"
+041,Siaya,232,Ugenya,Ochieng,David Ouma,Movement for Democracy and Growth,MDG,"25,520"
 041,Siaya,233,Ugunja,Wandayi,James Opiyo,Orange Democratic Movement,ODM,"32,359"
 041,Siaya,234,Alego Usonga,Atandi,Samuel Onunga,Orange Democratic Movement,ODM,"69,129"
 041,Siaya,235,Gem,Odhiambo,Elisha Ochieng,Orange Democratic Movement,ODM,"48,456"
@@ -243,7 +243,7 @@ county_code,county_name,const_code,const_name,surname,other_names,political_part
 042,Kisumu,242,Nyando,Odoyo,Okello Jared,Orange Democratic Movement,ODM,"43,299"
 042,Kisumu,243,Muhoroni,Oyoo,James Onyango,Orange Democratic Movement,ODM,"54,883"
 042,Kisumu,244,Nyakach,Owuor,Joshua Aduma,Orange Democratic Movement,ODM,"31,444"
-045,Homabay,245,Kasipul,Were,Charles Ong'ondo,Orange Democratic Movement,ODM,"40,921"
+043,Homabay,245,Kasipul,Were,Charles Ong'ondo,Orange Democratic Movement,ODM,"40,921"
 043,Homabay,246,Kabondo Kasipul,Obara,Eve Akinyi,Orange Democratic Movement,ODM,"31,104"
 043,Homabay,247,Karachuonyo,Okuome,Andrew Adipo,Orange Democratic Movement,ODM,"45,846"
 043,Homa Bay,248,Rangwe,Gogo,Lilian Achieng,Orange Democratic Movement,ODM,"22,266"
@@ -267,7 +267,7 @@ county_code,county_name,const_code,const_name,surname,other_names,political_part
 045,Kisii,266,Nyaribari Masaba,Manduku,Daniel Ogwoka,Orange Democratic Movement,ODM,"16,303"
 045,Kisii,267,Nyaribari Chache,Jhanda,Zaheer,United Democratic Alliance,UDA,"31,648"
 045,Kisii,268,"Kitutu Chache North",Mokaya,Nyakundi Japheth,United Democratic Alliance,UDA,"11,834"
-045,Kisii,269,"Kitutu Chache South",Kibagendi,Antoney,Orange Democratic Movement,ODM,14°478
+045,Kisii,269,Kitutu Chache South,Kibagendi,Antoney,Orange Democratic Movement,ODM,"14,478"
 046,Nyamira,270,Kitutu Masaba,Gisairo,Clive Ombane,Orange Democratic Movement,ODM,"31,815"
 046,Nyamira,271,West Mugirango,Mogaka,Stephen M.,Jubilee,JP,"17,097"
 046,Nyamira,272,North Mugirango,Nyamoko,Joash Nyamache,United Democratic Alliance,UDA,"15,351"
