@@ -1,0 +1,20 @@
+title: "IEBC 2013 General Election Data report"
+election_year: 2013
+election_type: woman_representative
+geographic_level: county
+boundary_version: "2013-onwards (47 counties, 290 constituencies)"
+status: final
+source:
+  name: "IEBC"
+  document: "4th March 2013 General Election: Election Data, section 8 (PDF pages 196-213)"
+  url: "https://www.iebc.or.ke/uploads/resources/EIqEo3LuiB.pdf"
+  accessed_on: 2026-12-28
+  source_license: "unknown"
+original_format: "PDF"
+processing:
+  - "None: file as downloaded"
+transformations_script: "scripts/clean_2013_woman_representative.py"
+checksum_sha256: "73c4f6ae9ebe917fed4e3bed67221a10328383ba79ced3ea5f172c1dc1716a98"
+known_issues: "Whole report, covering all elective positions"
+contributor: "https://github.com/kevingtonee"
+date_contributed: 2026-12-28
