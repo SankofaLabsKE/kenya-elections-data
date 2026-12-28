@@ -1,0 +1,289 @@
+county_code,county_name,constituency_code,constituency_name,surname,other_names,party_code,political_party_name,abbreviation,votes_garnered
+001,Mombasa,001,Changamwe,Shimbwa,Omar Mwinyi,021,Orange Democratic Movement,ODM,31584
+001,Mombasa,002,Jomvu,Bady,Bady Twalib,021,Orange Democratic Movement,ODM,17058
+001,Mombasa,003,Kisauni,Mbogo,Ali Menza,012,Wiper Democratic Movement- Kenya,WDM-K,34898
+001,Mombasa,004,Nyali,Mohamed,Mohamed Ali,IND,Independent,IND,26798
+001,Mombasa,005,Likoni,Mboko,Mishi Juma Khamisi,021,Orange Democratic Movement,ODM,27462
+001,Mombasa,006,Mvita,Nassir,Abdullswamad Sheriff,021,Orange Democratic Movement,ODM,46575
+002,Kwale,007,Msambweni,Ramadhani,Suleiman Dori,021,Orange Democratic Movement,ODM,22564
+002,Kwale,008,Lungalunga,Mwashetani,Khatib Abdallah,027,Jubilee Party,JP,12159
+002,Kwale,009,Matuga,Tandaza,Kassim Sawa,062,Amani National Congress,ANC,4815
+002,Kwale,010,Kinango,Tayari,Benjamin Dalu Stephen,021,Orange Democratic Movement,ODM,37081
+003,Kilifi,011,Kilifi North,Baya,Owen Yaa,021,Orange Democratic Movement,ODM,27782
+003,Kilifi,012,Kilifi South,Kiti,Richard Ken Chonga,021,Orange Democratic Movement,ODM,36450
+003,Kilifi,013,Kaloleni,Katana,Paul Kahindi,021,Orange Democratic Movement,ODM,17093
+003,Kilifi,014,Rabai,Mwamkale,William Kamoti,021,Orange Democratic Movement,ODM,18025
+003,Kilifi,015,Ganze,Mwambire,Teddy Ngumbao,021,Orange Democratic Movement,ODM,14703
+003,Kilifi,016,Malindi,Katana,Aisha Jumwa Karisa,021,Orange Democratic Movement,ODM,28788
+003,Kilifi,017,Magarini,Kingi,Michael Thoyah,021,Orange Democratic Movement,ODM,19216
+004,Tana River,018,Garsen,Guyo,Ali Wario,012,Wiper Democratic Movement- Kenya,WDM-K,8705
+004,Tana River,019,Galole,Hiribae,Said Buya,023,Forum For Restoration Of Democracy-Kenya,FORD-KENYA,16026
+004,Tana River,020,Bura,Wario,Ali,027,Jubilee Party,JP,10459
+005,Lamu,021,Lamu East,Ali,Sharif Athman,027,Jubilee Party,JP,4717
+005,Lamu,022,Lamu West,Muthama,Stanley Muiruri,067,Maendeleo Chap Chap Party,MCCP,11084
+006,Taita Taveta,023,Taveta,Shaban,Naomi Namsi,027,Jubilee Party,JP,11322
+006,Taita Taveta,024,Wundanyi,Mwakuwona,Danson Mwashako,012,Wiper Democratic Movement- Kenya,WDM-K,8373
+006,Taita Taveta,025,Mwatate,Mwadime,Andrew,021,Orange Democratic Movement,ODM,15396
+006,Taita Taveta,026,Voi,Mlolwa,Jones Mwagogo,021,Orange Democratic Movement,ODM,18408
+007,Garissa,027,Garissa Township,Duale,Aden Bare,027,Jubilee Party,JP,21300
+007,Garissa,028,Balambala,Shurie,Abdi Omar,027,Jubilee Party,JP,8899
+007,Garissa,029,Lagdera,Garane,Mohamed Hire,033,Kenya African National Union,KANU,5426
+007,Garissa,030,Dadaab,Duale,Mohamed Dahir,033,Kenya African National Union,KANU,9359
+007,Garissa,031,Fafi,Mohamed,Abdikhaim Osman,033,Kenya African National Union,KANU,5845
+007,Garissa,032,Ijara,Noor,Sophia Abdi,015,Party For Development And Reform,PDR,6001
+008,Wajir,033,Wajir North,Ibrahim,Ahmed Abdisalan,021,Orange Democratic Movement,ODM,8474
+008,Wajir,034,Wajir East,Amin,Rashid Kassim,012,Wiper Democratic Movement- Kenya,WDM-K,7815
+008,Wajir,035,Tarbaj,Gaal,Ahmed Bashane,015,Party For Development And Reform,PDR,6836
+008,Wajir,036,Wajir West,Mohamed,Ahmed Kolosh,021,Orange Democratic Movement,ODM,6701
+008,Wajir,037,Eldas,Wehliye,Adan Keynan,027,Jubilee Party,JP,7674
+008,Wajir,038,Wajir South,Mohammed,Mohamud Sheikh,027,Jubilee Party,JP,13444
+009,Mandera,039,Mandera West,Yussuf,Adan Haji,048,Economic Freedom Party,EFP,12362
+009,Mandera,040,Banissa,Hassan,Kulow Maalim,048,Economic Freedom Party,EFP,9982
+009,Mandera,041,Mandera North,Abdullah,Bashir Sheikh,027,Jubilee Party,JP,24999
+009,Mandera,042,Mandera South,Ali,Adan Haji,027,Jubilee Party,JP,11609
+009,Mandera,043,Mandera East,Hassan,Omar Mohamed Maalim,048,Economic Freedom Party,EFP,11441
+009,Mandera,044,Lafey,Ibrahim,Abdi Mude,048,Economic Freedom Party,EFP,5717
+010,Marsabit,045,Moyale,Wario,Qalicha Gufu,027,Jubilee Party,JP,15140
+010,Marsabit,046,North Horr,Ganya,Francis Chachu,046,Frontier Alliance Party,FAP,11131
+010,Marsabit,047,Saku,Raso,Dido Ali,027,Jubilee Party,JP,13484
+010,Marsabit,048,Laisamis,Arbelle,Marselino Malimo,027,Jubilee Party,JP,12557
+011,Isiolo,049,Isiolo North,Hulufo,Hassan Oda,031,Kenya Patriots Party,KPP,12506
+011,Isiolo,050,Isiolo South,Tepo,Abdi Koropu,031,Kenya Patriots Party,KPP,3676
+012,Meru,051,Igembe South,Mwirigi,John Paul,IND,Independent,IND,18867
+012,Meru,052,Igembe Central,Iringo,Cyprian Kubai,027,Jubilee Party,JP,30220
+012,Meru,053,Igembe North,Maoka,Richard Maore,027,Jubilee Party,JP,17592
+012,Meru,054,Tigania West,Mutunga,John Kanyuithia,027,Jubilee Party,JP,18324
+012,Meru,055,Tigania East,Kabeabea,Josphat Gichunge Mwirabua,014,Party Of National Unity,PNU,32539
+012,Meru,056,North Imenti,Dawood,Abdul Rahim,027,Jubilee Party,JP,29042
+012,Meru,057,Buuri,Rindikiri,Mugambi Murwithania,027,Jubilee Party,JP,17480
+012,Meru,058,Central Imenti,Kirima,Moses Nguchine,027,Jubilee Party,JP,12554
+012,Meru,059,South Imenti,Murungi,Kathuri,IND,Independent,IND,32942
+013,Tharaka-Nithi,060,Maara,Mbiuki,Japhet Miriti Kareke,027,Jubilee Party,JP,36468
+013,Tharaka-Nithi,061,Chuka Igambang'ombe,Ntwiga,Patrick Munene,027,Jubilee Party,JP,30042
+013,Tharaka-Nithi,062,Tharaka,Murugara,George Gitonga,013,Democratic Party Of Kenya,DP,23533
+014,Embu,063,Manyatta,Nyaga,John Muchiri,027,Jubilee Party,JP,33962
+014,Embu,064,Runyenjes,Njiru,Eric Muchangi,027,Jubilee Party,JP,59447
+014,Embu,065,Mbeere South,Muturi,Geoffrey Kingagi,027,Jubilee Party,JP,18028
+014,Embu,066,Mbeere North,Njagagua,Charles Muriuki,027,Jubilee Party,JP,26073
+015,Kitui,067,Mwingi North,Nzengu,Paul Musyimi,012,Wiper Democratic Movement- Kenya,WDM-K,23582
+015,Kitui,068,Mwingi West,Nguna,Charles Ngusya,012,Wiper Democratic Movement- Kenya,WDM-K,14818
+015,Kitui,069,Mwingi Central,Mulyungi,Gideon Mutemi,012,Wiper Democratic Movement- Kenya,WDM-K,29776
+015,Kitui,070,Kitui West,Nyenze,Francis Mwanzia,012,Wiper Democratic Movement- Kenya,WDM-K,21640
+015,Kitui,071,Kitui Rural,Mboni,David Mwalika,036,Chama Cha Uzalendo,CCU,14008
+015,Kitui,072,Kitui Central,Mulu,Benson Makali,012,Wiper Democratic Movement- Kenya,WDM-K,22316
+015,Kitui,073,Kitui East,Mbai,Nimrod Mbithuka,027,Jubilee Party,JP,14340
+015,Kitui,074,Kitui South,Nyamai,Rachael Kaki,027,Jubilee Party,JP,22753
+016,Machakos,075,Masinga,Mwalyo,Joshua Mbithi,012,Wiper Democratic Movement- Kenya,WDM-K,23015
+016,Machakos,076,Yatta,Kilonzo,Charles Mutavi,IND,Independent,IND,18320
+016,Machakos,077,Kangundo,Muli,Fabian Kyule,050,Muungano Party,MUUNGANO,15354
+016,Machakos,078,Matungulu,Mule,Stephen Mutinda,012,Wiper Democratic Movement- Kenya,WDM-K,21837
+016,Machakos,079,Kathiani,Mbui,Robert,012,Wiper Democratic Movement- Kenya,WDM-K,40082
+016,Machakos,080,Mavoko,King'ola,Patrick Makau,012,Wiper Democratic Movement- Kenya,WDM-K,49728
+016,Machakos,081,Machakos Town,Munyaka,Victor Kioko,027,Jubilee Party,JP,44185
+016,Machakos,082,Mwala,Musau,Vincent Musyoka,067,Maendeleo Chap Chap Party,MCCP,35724
+017,Makueni,083,Mbooni,Nzioka,Erastus Kivasu,040,New Democrats,ND,16587
+017,Makueni,084,Kilome,Nzambia,Thuddeus Kithua,012,Wiper Democratic Movement- Kenya,WDM-K,21392
+017,Makueni,085,Kaiti,Kimilu,Joshua Kivinda,012,Wiper Democratic Movement- Kenya,WDM-K,22593
+017,Makueni,086,Makueni,Maanzo,Daniel Kitonga,012,Wiper Democratic Movement- Kenya,WDM-K,52382
+017,Makueni,087,Kibwezi West,Musimba,Patrick Mweu,IND,Independent,IND,44514
+017,Makueni,088,Kibwezi East,Mbalu,Jessica Nduku Kiko,012,Wiper Democratic Movement- Kenya,WDM-K,26131
+018,Nyandarua,089,Kinangop,Thuku,Zachary Kwenya,027,Jubilee Party,JP,75385
+018,Nyandarua,090,Kipipiri,Kimunyah,Amos Muhinga,027,Jubilee Party,JP,30594
+018,Nyandarua,091,Ol Kalou,Kiaraho,David Njuguna,027,Jubilee Party,JP,37751
+018,Nyandarua,092,Ol Jorok,Muchira,Michael Mwangi,027,Jubilee Party,JP,31532
+018,Nyandarua,093,Ndaragwa,Kioni,Jeremiah Ng'ayu,027,Jubilee Party,JP,30382
+019,Nyeri,094,Tetu,Mwangi,James Gichuhi,027,Jubilee Party,JP,24813
+019,Nyeri,095,Kieni,Kega,Mathenge James Kanini,027,Jubilee Party,JP,66203
+019,Nyeri,096,Mathira,Gachagua,Rigathi,027,Jubilee Party,JP,52757
+019,Nyeri,097,Othaya,Mugambi,James Gichuki,027,Jubilee Party,JP,31651
+019,Nyeri,098,Mukurweini,Kiai,Anthony Githiaka,027,Jubilee Party,JP,25267
+019,Nyeri,099,Nyeri Town,Wambugu,Martin Deric Ngunjiri,027,Jubilee Party,JP,48353
+020,Kirinyaga,100,Mwea,Wachira,Josphat Kabinga,027,Jubilee Party,JP,70472
+020,Kirinyaga,101,Gichugu,Githinji,Robert Gichimu,027,Jubilee Party,JP,68521
+020,Kirinyaga,102,Ndia,Gk,George Macharia Kariuki,027,Jubilee Party,JP,30220
+020,Kirinyaga,103,Kirinyaga Central,Wambugu,John Munene,027,Jubilee Party,JP,28019
+021,Murang'a,104,Kangema,Kigano,Clement Muturi,027,Jubilee Party,JP,32958
+021,Murang'a,105,Mathioya,Kihara,Peter Kimari,027,Jubilee Party,JP,32369
+021,Murang'a,106,Kiharu,Nyoro,Samson Ndindi,027,Jubilee Party,JP,60968
+021,Murang'a,107,Kigumo,Mwaniki,Ruth W,027,Jubilee Party,JP,41041
+021,Murang'a,108,Maragwa,Njoroge,Mary Wamaua Waithira,027,Jubilee Party,JP,46688
+021,Murang'a,109,Kandara,Wahome,Alice Muthoni,027,Jubilee Party,JP,48925
+021,Murang'a,110,Gatanga,Ngugi,Joseph Nduati,027,Jubilee Party,JP,56214
+022,Kiambu,111,Gatundu South,Kuria,Moses Kiarie,027,Jubilee Party,JP,60867
+022,Kiambu,112,Gatundu North,Kibeh,Annie Wanjiku,027,Jubilee Party,JP,39316
+022,Kiambu,113,Juja,Waititu,Francis Munyua,027,Jubilee Party,JP,66190
+022,Kiambu,114,Thika Town,Jungle,Patrick Kimani Wainaina,IND,Independent,IND,60143
+022,Kiambu,115,Ruiru,Kingara,Simon Nganga,027,Jubilee Party,JP,108675
+022,Kiambu,116,Githunguri,Mukuha,Gabriel Kago,027,Jubilee Party,JP,76906
+022,Kiambu,117,Kiambu,Njomo,Jude L Kangethe,027,Jubilee Party,JP,66116
+022,Kiambu,118,Kiambaa,Koinange,Paul,027,Jubilee Party,JP,60166
+022,Kiambu,119,Kabete,Wamacukuru,James Githua Kamau,027,Jubilee Party,JP,67711
+022,Kiambu,121,Limuru,Mwathi,Peter Mungai,027,Jubilee Party,JP,43282
+022,Kiambu,122,Lari,Mwangi,Jonah Mburu,027,Jubilee Party,JP,51454
+023,Turkana,123,Turkana North,Nakuleu,Christopher Doye,027,Jubilee Party,JP,13673
+023,Turkana,124,Turkana West,Nanok,Daniel Epuyo,027,Jubilee Party,JP,9555
+023,Turkana,125,Turkana Central,Nakara,John Lodepe,021,Orange Democratic Movement,ODM,19698
+023,Turkana,126,Loima,Lomorukai,Jeremiah Ekamais,021,Orange Democratic Movement,ODM,11377
+023,Turkana,127,Turkana South,James,Ekomwa Lomenen,027,Jubilee Party,JP,12152
+023,Turkana,128,Turkana East,Mohammed,Lokiru Ali,021,Orange Democratic Movement,ODM,5528
+024,West Pokot,129,Kapenguria,Chumel,Samwel Moroto,027,Jubilee Party,JP,16706
+024,West Pokot,130,Sigor,Lochakapong,Peter,027,Jubilee Party,JP,14791
+024,West Pokot,131,Kacheliba,Lomunokol,Mark,015,Party For Development And Reform,PDR,17045
+024,West Pokot,132,Pokot South,Pkosing,David Losiakou,027,Jubilee Party,JP,19033
+025,Samburu,133,Samburu West,Lesuuda,Josephine Naisula,033,Kenya African National Union,KANU,14560
+025,Samburu,134,Samburu North,Lentoimaga,Alois Musa,027,Jubilee Party,JP,10971
+025,Samburu,135,Samburu East,Lekumontare,Lentoi Joni L Jackson,033,Kenya African National Union,KANU,5683
+026,Trans Nzoia,136,Kwanza,Wanyonyi,Ferdinard Kevin,023,Forum For Restoration Of Democracy-Kenya,FORD-KENYA,20516
+026,Trans Nzoia,137,Endebess,Pukose,Dr Robert,027,Jubilee Party,JP,16397
+026,Trans Nzoia,138,Saboti,Luyai,Caleb Amisi,021,Orange Democratic Movement,ODM,20010
+026,Trans Nzoia,139,Kiminini,Wakhungu,Chrisantus Wamalwa,023,Forum For Restoration Of Democracy-Kenya,FORD-KENYA,35426
+026,Trans Nzoia,140,Cherangany,Serem,Joshua Kutuny,027,Jubilee Party,JP,25849
+027,Uasin Gishu,141,Soy,Kositany,Caleb Kipkemei,027,Jubilee Party,JP,34610
+027,Uasin Gishu,142,Turbo,Sitienei,Janet Jepkemboi,IND,Independent,IND,37854
+027,Uasin Gishu,143,Moiben,Tiren,Silas Kipkoech,027,Jubilee Party,JP,46831
+027,Uasin Gishu,144,Ainabkoi,Chepkut,William Kamuren Chirchir,IND,Independent,IND,23216
+027,Uasin Gishu,145,Kapseret,Sudi,Oscar Kipchumba,027,Jubilee Party,JP,35340
+027,Uasin Gishu,146,Kesses,Mishra,Swarup Ranjan,027,Jubilee Party,JP,45850
+028,Elgeyo Marakwet,147,Marakwet East,Bowen,David Kangogo,027,Jubilee Party,JP,14812
+028,Elgeyo Marakwet,148,Marakwet West,Kisang,William Kipkemoi,027,Jubilee Party,JP,23635
+028,Elgeyo Marakwet,149,Keiyo North,Murgor,James Kipkosgei,027,Jubilee Party,JP,16827
+028,Elgeyo Marakwet,150,Keiyo South,Rono,Daniel Kipkogei,027,Jubilee Party,JP,34192
+029,Nandi,151,Tinderet,Kipbiwot,Julius,027,Jubilee Party,JP,23532
+029,Nandi,152,Aldai,Serem,Cornelly,027,Jubilee Party,JP,28907
+029,Nandi,153,Nandi Hills,Keter,Alfred Kiptoo,027,Jubilee Party,JP,23923
+029,Nandi,154,Chesumei,Kogo,Wilson Kipngetich,027,Jubilee Party,JP,31959
+029,Nandi,155,Emgwen,Kosgey,Alexander Kimutai Kigen,027,Jubilee Party,JP,22896
+029,Nandi,156,Mosop,Tuwei,Vincent Kipkurui,027,Jubilee Party,JP,46698
+030,Baringo,157,Tiaty,Kamket Kassait,William,033,Kenya African National Union,KANU,14466
+030,Baringo,158,Baringo North,Kipkiror,William Cheptumo,027,Jubilee Party,JP,12413
+030,Baringo,159,Baringo Central,Kandie,Joshua Chepyegon,067,Maendeleo Chap Chap Party,MCCP,15171
+030,Baringo,160,Baringo South,Kipchoim,Grace Jelagat,027,Jubilee Party,JP,10300
+030,Baringo,161,Mogotio,Tuitoek,Daniel Kamuren,027,Jubilee Party,JP,14750
+030,Baringo,162,Eldama Ravine,Lessonet,Moses K,027,Jubilee Party,JP,20669
+031,Laikipia,163,Laikipia West,Mariru,Patrick Kariuki,027,Jubilee Party,JP,63197
+031,Laikipia,164,Laikipia East,Ali,Amin Deddy Mohamed,027,Jubilee Party,JP,56623
+031,Laikipia,165,Laikipia North,Korere,Sarah Paulata,027,Jubilee Party,JP,10767
+032,Nakuru,166,Molo,Kimani,Francis Kuria,027,Jubilee Party,JP,39095
+032,Nakuru,167,Njoro,Chepkwony,Charity Kathambi,027,Jubilee Party,JP,62049
+032,Nakuru,168,Naivasha,Kihara,Jayne Njeri Wanjiru,027,Jubilee Party,JP,83988
+032,Nakuru,169,Gilgil,Wanjira,Martha Wangari,027,Jubilee Party,JP,51943
+033,Nakuru,171,Kuresoi South,Kipkosgei,Joseph Tonui,027,Jubilee Party,JP,35055
+032,Nakuru,171,Kuresoi North,Cheboi,Moses Kipkemboi,027,Jubilee Party,JP,36120
+032,Nakuru,172,Subukia,Gachobe,Samuel Kinuthia,027,Jubilee Party,JP,27123
+032,Nakuru,173,Rongai,Moi,Kipruto,033,Kenya African National Union,KANU,32297
+032,Nakuru,174,Bahati,Ngunjiri,Onesmas Kimani,027,Jubilee Party,JP,60650
+032,Nakuru,175,Nakuru Town West,Arama,Samuel,027,Jubilee Party,JP,29682
+032,Nakuru,176,Nakuru Town East,Gikaria,David,027,Jubilee Party,JP,63108
+033,Narok,177,Kilgoris,Konchela,Gideon Sitelu,027,Jubilee Party,JP,23812
+033,Narok,178,Emurua Dikirr,Kipyegon,Johana Ngeno,033,Kenya African National Union,KANU,16098
+033,Narok,179,Narok North,Kenta,Richard Moitalei Ole,021,Orange Democratic Movement,ODM,33306
+033,Narok,180,Narok East,Aramat,Lemanken,027,Jubilee Party,JP,13558
+033,Narok,181,Narok South,Lemein,Korei Ole,027,Jubilee Party,JP,30474
+033,Narok,182,Narok West,Tongoyo,Gabriel Koshal,054,Chama Cha Mashinani,CCM,14746
+034,Kajiado,183,Kajiado North,Manje,Joseph Wathigo,027,Jubilee Party,JP,63595
+034,Kajiado,184,Kajiado Central,Kanchory,Elijah Memusi,021,Orange Democratic Movement,ODM,23013
+034,Kajiado,185,Kajiado East,Tobiko,Peris Pesi,027,Jubilee Party,JP,39937
+034,Kajiado,186,Kajiado West,Sunkuyia,George Risa,027,Jubilee Party,JP,18696
+034,Kajiado,187,Kajiado South,Katoo,Metito Judah,027,Jubilee Party,JP,31744
+035,Kericho,188,Kipkelion East,Limo,Kirui Joseph,027,Jubilee Party,JP,27402
+035,Kericho,189,Kipkelion West,Kosgei,Hilary Kiplang'at,027,Jubilee Party,JP,24403
+035,Kericho,190,Ainamoi,Maritim,Sylvanus,027,Jubilee Party,JP,32987
+035,Kericho,191,Bureti,Mutai,Japheth Kiplangat,027,Jubilee Party,JP,46055
+035,Kericho,192,Belgut,Koech,Nelson,027,Jubilee Party,JP,34293
+035,Kericho,193,Sigowet Soin,Koros,Benard Kipsengeret,IND,Independent,IND,20284
+036,Bomet,194,Sotik,Koskei,Dominic Kipkoech,027,Jubilee Party,JP,39918
+036,Bomet,195,Chepalungu,Koske,Gideon Kimutai,054,Chama Cha Mashinani,CCM,19432
+036,Bomet,196,Bomet East,Kones,Beatrice Pauline Cherono,027,Jubilee Party,JP,22796
+036,Bomet,197,Bomet Central,Tonui,Ronald Kiprotich,027,Jubilee Party,JP,41924
+036,Bomet,198,Konoin,Leonard,Yegon Brighton,027,Jubilee Party,JP,33839
+037,Kakamega,199,Lugari,Angatia,Ayub Savula,062,Amani National Congress,ANC,40979
+037,Kakamega,200,Likuyani,Kibunguchy,Enoch Wamalwa,023,Forum For Restoration Of Democracy-Kenya,FORD-KENYA,16010
+037,Kakamega,201,Malava,Injendi,Moses Malulu,027,Jubilee Party,JP,20562
+037,Kakamega,202,Lurambi,Mukhwana,Titus Khamala,062,Amani National Congress,ANC,25713
+037,Kakamega,203,Navakholo,Wangwe,Emmanuel,027,Jubilee Party,JP,17876
+037,Kakamega,204,Mumias West,Naicca,Johnson Manya,021,Orange Democratic Movement,ODM,17191
+037,Kakamega,205,Mumias East,Washiali,Benjamin Jomo,027,Jubilee Party,JP,13848
+037,Kakamega,206,Matungu,Makokha,Justus Murunga,062,Amani National Congress,ANC,18088
+037,Kakamega,207,Butere,Mwale,Nicholas Scott Tindi,062,Amani National Congress,ANC,18235
+037,Kakamega,208,Khwisero,Wangaya,Christopher Aseka,062,Amani National Congress,ANC,20973
+037,Kakamega,209,Shinyalu,M'mbaya,Justus Gesito Mugali,021,Orange Democratic Movement,ODM,20572
+037,Kakamega,210,Ikolomani,Shinali,Benard Masaka,027,Jubilee Party,JP,15731
+038,Vihiga,211,Vihiga,Kivai,Ernest Ogesi,062,Amani National Congress,ANC,12276
+038,Vihiga,212,Sabatia,Masadia,Alfred Agoi,062,Amani National Congress,ANC,32029
+038,Vihiga,213,Hamisi,Gimose,Charles Gumini,023,Forum For Restoration Of Democracy-Kenya,FORD-KENYA,25037
+038,Vihiga,214,Luanda,Omulele,Christopher,021,Orange Democratic Movement,ODM,15117
+038,Vihiga,215,Emuhaya,Milemba,Jeremiah Omboko,062,Amani National Congress,ANC,15101
+039,Bungoma,216,Mt. Elgon,Chesebe,Fred Kapondi,027,Jubilee Party,JP,24859
+039,Bungoma,217,Sirisia,Koyi,John Waluke,027,Jubilee Party,JP,18077
+039,Bungoma,218,Kabuchai,Mukwe,James Lusweti,023,Forum For Restoration Of Democracy-Kenya,FORD-KENYA,18485
+039,Bungoma,219,Bumula,Mabonga,Moses Wekesa Mwambu,IND,Independent,IND,18652
+039,Bungoma,220,Kanduyi,Wamunyinyi,Athanas Misiko Wafula,023,Forum For Restoration Of Democracy-Kenya,FORD-KENYA,33208
+039,Bungoma,221,Webuye East,Sambu,Bernard Alfred Wekesa,062,Amani National Congress,ANC,11532
+039,Bungoma,222,Webuye West,Sitati,Daniel Wanyama,027,Jubilee Party,JP,14925
+039,Bungoma,223,Kimilili,Mutua,Didmus Wekesa Barasa,027,Jubilee Party,JP,19510
+039,Bungoma,224,Tongaren,Simiyu,David Eseli,023,Forum For Restoration Of Democracy-Kenya,FORD-KENYA,33879
+040,Busia,225,Teso North,Kaunya,Edward Oku,062,Amani National Congress,ANC,14442
+040,Busia,226,Teso South,Omuse,Geoffrey,021,Orange Democratic Movement,ODM,22840
+040,Busia,227,Nambale,Bunyasi,Sakwa John,062,Amani National Congress,ANC,15639
+040,Busia,228,Matayos,Odanga,Geoffrey Makokha,021,Orange Democratic Movement,ODM,22922
+040,Busia,229,Butula,Oyula,Joseph H Maero,021,Orange Democratic Movement,ODM,13204
+040,Busia,230,Funyula,Oundo,Wilberforce Ojiambo,021,Orange Democratic Movement,ODM,21597
+040,Busia,231,Budalangi,Wanjala,Raphael Bitta Sauti,021,Orange Democratic Movement,ODM,13547
+041,Siaya,232,Ugenya,Karani,Christopher Odhiambo,021,Orange Democratic Movement,ODM,23765
+041,Siaya,233,Ugunja,Wandayi,James Opiyo,021,Orange Democratic Movement,ODM,34199
+041,Siaya,234,Alego Usonga,Atandi,Samuel Onunga,021,Orange Democratic Movement,ODM,58976
+041,Siaya,235,Gem,Odhiambo,Elisha Ochieng,021,Orange Democratic Movement,ODM,34693
+041,Siaya,236,Bondo,Ogolla,Gideon Ochanda,021,Orange Democratic Movement,ODM,63846
+041,Siaya,237,Rarieda,Amollo,Paul Otiende,021,Orange Democratic Movement,ODM,47182
+042,Kisumu,238,Kisumu East,Ahmed,Shakeel Ahmed Shabbir,IND,Independent,IND,33923
+042,Kisumu,239,Kisumu West,Aluoch,John Olago,023,Forum For Restoration Of Democracy-Kenya,FORD-KENYA,32703
+042,Kisumu,240,Kisumu Central,Ouda,Fred Odhiambo,021,Orange Democratic Movement,ODM,82186
+042,Kisumu,241,Seme,Nyikal,James Wambura,021,Orange Democratic Movement,ODM,32294
+042,Kisumu,242,Nyando,Okelo,Jared Odoyo,021,Orange Democratic Movement,ODM,60301
+042,Kisumu,243,Muhoroni,Oyoo,James Onyango,021,Orange Democratic Movement,ODM,50080
+042,Kisumu,244,Nyakach,Owuor,Joshua Aduma,021,Orange Democratic Movement,ODM,55772
+043,Homa Bay,245,Kasipul,Were,Charles Ong'ondo,021,Orange Democratic Movement,ODM,34971
+043,Homa Bay,246,Kabondo Kasipul,Obara,Eve Akinyi,021,Orange Democratic Movement,ODM,27496
+043,Homa Bay,247,Karachuonyo,Okuome,Andrew Adipo,021,Orange Democratic Movement,ODM,58651
+043,Homa Bay,248,Rangwe,Gogo,Lilian Achieng,021,Orange Democratic Movement,ODM,23998
+043,Homa Bay,249,Homa Bay Town,Kaluma,George Peter Opondo,021,Orange Democratic Movement,ODM,26600
+043,Homa Bay,250,Ndhiwa,Owino,Martin Peters,021,Orange Democratic Movement,ODM,52642
+043,Homa Bay,251,Suba North,Odhiambo,Millie Grace Akoth,021,Orange Democratic Movement,ODM,27208
+043,Homa Bay,252,Suba South,Ng'ongo,Mbadi John,021,Orange Democratic Movement,ODM,20650
+044,Migori,253,Rongo,Abuor,Paul Odalo Mak' Ojuando,021,Orange Democratic Movement,ODM,29030
+044,Migori,254,Awendo,Owino,John Walter,021,Orange Democratic Movement,ODM,20956
+044,Migori,255,Suna East,Nuh,Junet Sheikh,021,Orange Democratic Movement,ODM,21661
+044,Migori,256,Suna West,Masara,Peter Francis,IND,Independent,IND,19341
+044,Migori,257,Uriri,Nyamita,Mark Ogolla,021,Orange Democratic Movement,ODM,34108
+044,Migori,258,Nyatike,Odege,Tom Mboya,021,Orange Democratic Movement,ODM,26872
+044,Migori,259,Kuria West,Robi,Mathias Nyamabe,027,Jubilee Party,JP,16930
+044,Migori,260,Kuria East,Kitayama,Marwa Kemero Maisori,027,Jubilee Party,JP,15632
+045,Kisii,261,Bonchari,Oyioka,John Oroo,039,Peoples Democratic Party,PDP,11934
+045,Kisii,262,South Mugirango,Onyiego,Silvanus Osoro,009,Kenya National Congress,KNC,11168
+045,Kisii,263,Bomachoge Borabu,Ogutu,Zadoc Abel,IND,Independent,IND,14012
+045,Kisii,264,Bobasi,Obiri,Innocent Momanyi,039,Peoples Democratic Party,PDP,25457
+045,Kisii,265,Bomachoge Chache,Alfah,Miruka Ondieki,009,Kenya National Congress,KNC,19639
+045,Kisii,266,Nyaribari Masaba,Ombaki,Ezekiel Machogu,037,National Agenda Party Of Kenya,NAPK,15902
+045,Kisii,267,Nyaribari Chache,Tongi,Richard Nyagaka,027,Jubilee Party,JP,14140
+045,Kisii,268,Kitutu Chache North,Angwenyi,Jimmy Nuru Ondieki,027,Jubilee Party,JP,16121
+046,Nyamira,270,Kitutu Masaba,Mose,Shadrack John,027,Jubilee Party,JP,33386
+046,Nyamira,271,West Mugirango,Mogaka,Vincent Kemosi,023,Forum For Restoration Of Democracy-Kenya,FORD-KENYA,12004
+046,Nyamira,272,North Mugirango,Nyamoko,Joash Nyamache,027,Jubilee Party,JP,11810
+046,Nyamira,273,Borabu,Momanyi,Ben George Orori,012,Wiper Democratic Movement- Kenya,WDM-K,17050
+047,Nairobi City,274,Westlands,Wetangula,Timothy Wanyonyi,021,Orange Democratic Movement,ODM,58455
+047,Nairobi City,275,Dagoretti North,Arati,Paul Simba,021,Orange Democratic Movement,ODM,50598
+047,Nairobi City,276,Dagoretti South,Waweru,John Kiarie,027,Jubilee Party,JP,55675
+047,Nairobi City,277,Langata,Korir,Generali Nixon Kiprotich,027,Jubilee Party,JP,41086
+047,Nairobi City,278,Kibra,Okoth,Kenneth Odhiambo,021,Orange Democratic Movement,ODM,66914
+047,Nairobi City,279,Roysambu,Ndirangu,Isaac Waihenya,027,Jubilee Party,JP,74349
+047,Nairobi City,280,Kasarani,Gakuya,Mercy Wanjiku,027,Jubilee Party,JP,78698
+047,Nairobi City,281,Ruaraka,Francis,Kajwang' Tom Joseph,021,Orange Democratic Movement,ODM,36892
+047,Nairobi City,282,Embakasi South,Mawathe,Julius Musili,012,Wiper Democratic Movement- Kenya,WDM-K,33348
+047,Nairobi City,283,Embakasi North,Gakuya,James Mwangi,027,Jubilee Party,JP,43733
+047,Nairobi City,284,Embakasi Central,Mwangi,Benjamin Gathiru,027,Jubilee Party,JP,49854
+047,Nairobi City,285,Embakasi East,Babu,Owino Paul Ongili,021,Orange Democratic Movement,ODM,46587
+047,Nairobi City,286,Embakasi West,Theuri,George,027,Jubilee Party,JP,55819
+047,Nairobi City,287,Makadara,Omwera,George Aladwa,021,Orange Democratic Movement,ODM,45516
+047,Nairobi City,288,Kamukunji,Abdi,Yusuf Hassan,027,Jubilee Party,JP,39842
+047,Nairobi City,289,Starehe,Njagua,Charles Kanyi,027,Jubilee Party,JP,61266
+047,Nairobi City,290,Mathare,Oluoch,Anthony Tom,021,Orange Democratic Movement,ODM,44196

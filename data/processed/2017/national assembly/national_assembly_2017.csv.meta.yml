@@ -1,0 +1,17 @@
+dataset:
+  title: "2017 Kenya National Assembly Election Results (Elected Members)"
+  year: 2017
+  election_date: "2017-08-08"
+  office: "Member of the National Assembly"
+  geography_level: "constituency"
+  total_records: 288
+source:
+  institution: "Independent Electoral and Boundaries Commission (IEBC)"
+  publication: "The Kenya Gazette, Vol. CXIX - No. 121 (Special Issue)"
+  notice_number: "Gazette Notice No. 8239"
+  published_date: "2017-08-22"
+  raw_file: "data/raw/2017/Gazette Notice No 8239 - National Assembly 2017.pdf"
+notes:
+  - "Extracted directly from Gazette Notice No. 8239 (pages 1-8)."
+  - "Contains 288 constituencies declared on 20 August 2017; Kikuyu (120) and Kitutu Chache South (269) were omitted from Gazette Notice No. 8239 due to unopposed/postponed election declarations."
+  - "Typographical anomalies in the original Gazette printing (e.g., County Code 033 and Constituency Code 171 printed for Kuresoi South, and mixed-case OCR/print artifacts like KivINDa/NdINDi normalized to title case) are noted."
