@@ -277,7 +277,7 @@
 012,Meru,056,North Imenti,0276,Municipality,Kibuko,Caleb Mutethia,United Democratic Alliance,UDA,6147,Elected,United Democratic Alliance
 012,Meru,056,North Imenti,0277,Ntima East,Mikwa,Daniel Mukoronia,Independent,IND,2579,Elected,Independent
 012,Meru,056,North Imenti,0278,Ntima West,Ntururu,Patrick Kathurima,Democratic Party,DP,5451,Elected,Democratic Party
-012,Meru,056,North Imenti,0279,Nyaki West,,,,,,Election postponed,-
+012,Meru,056,North Imenti,0279,Nyaki West,Kirima,Fredrick Mubichi,United Democratic Alliance,UDA,2026,Elected,United Democratic Alliance
 012,Meru,056,North Imenti,0280,Nyaki East,Josphat,Nicholas Kinyua,Party of National Unity,PNU,3190,Elected,Party of National Unity
 012,Meru,057,Buuri,0281,Timau,Muriungi,Martin Kimathi,Independent,IND,3498,Elected,Independent
 012,Meru,057,Buuri,0282,Kisima,Mutuma,Patrick,United Democratic Alliance,UDA,3087,Elected,United Democratic Alliance
@@ -334,7 +334,7 @@
 015,Kitui,067,Mwingi North,0333,Mumoni,Kasinga,Titus Munyoki,Chama Cha Uzalendo,CCU,3460,Elected,Chama Cha Uzalendo
 015,Kitui,067,Mwingi North,0334,Tseikuru,Muange,Daniel Kimanzi,Wiper Democratic Movement,WDM,5521,Elected,Wiper Democratic Movement
 015,Kitui,067,Mwingi North,0335,Tharaka,Ndagara,Godfrey Muthengi,Wiper Democratic Movement,WDM,2675,Elected,Wiper Democratic Movement
-015,Kitui,068,Mwingi West,0336,Kyome/Thaana,,,,,,Election postponed,-
+015,Kitui,068,Mwingi West,0336,Kyome/Thaana,Musyimi,Alphonce Mukwayu,Wiper Democratic Movement,WDM,2365,Elected,Wiper Democratic Movement Party
 015,Kitui,068,Mwingi West,0337,Nguutani,Katana,Stephen Ileve,Independent,IND,3110,Elected,Independent
 015,Kitui,068,Mwingi West,0338,Migwani,Mawia,Harrison Maluki,Wiper Democratic Movement,WDM,3067,Elected,Wiper Democratic Movement
 015,Kitui,068,Mwingi West,0339,Kiomo /Kyethani,Musyoka,Anthony Musyimi,Wiper Democratic Movement,WDM,2264,Elected,Wiper Democratic Movement
@@ -886,7 +886,7 @@
 033,Narok,177,Kilgoris,0885,Kimintet,Ntokoyuan,Sangau Ole,Chama Cha Mashinani,CCM,3107,Elected,Chama Cha Mashinani
 033,Narok,177,Kilgoris,0886,Lolgorian,Seme,Michael Ololdikir,Jubilee Party,JP,5662,Elected,Jubilee Party
 033,Narok,178,Emurua Dikirr,0887,Ilkerin,Koskey,Kiprono Ezekiel,Amani National Congress,ANC,2552,Elected,Amani National Congress
-033,Narok,178,Emurua Dikirr,0888,Oloimasani,,,,,,Election postponed,-
+033,Narok,178,Emurua Dikirr,0888,Oloimasani,Towett,Samwel Kipkoech,United Democratic Alliance,UDA,5819,Elected,United Democratic Alliance
 033,Narok,178,Emurua Dikirr,0889,Mogondo,Kipsang,Mibei Kennedy,United Democratic Alliance,UDA,3003,Elected,United Democratic Alliance
 033,Narok,178,Emurua Dikirr,0890,Kapsasian,Kipkorir,Ngok Jackson,United Democratic Alliance,UDA,3493,Elected,United Democratic Alliance
 033,Narok,179,Narok North,0891,Olpusimoru,Naimodu,James Leparan,Orange Democratic Movement,ODM,2175,Elected,Orange Democratic Movement
@@ -1019,7 +1019,7 @@
 037,Kakamega,203,Navakholo,1018,Bunyala East,Nato,Rodgers Mwangala,Amani National Congress,ANC,2087,Elected,Amani National Congress
 037,Kakamega,203,Navakholo,1019,Bunyala Central,Were,Benjamin ochwaya,Orange Democratic Movement,ODM,2471,Elected,Orange Democratic Movement
 037,Kakamega,204,Mumias West,1020,Mumias Central,Nyangweso,Ali Okomba,Orange Democratic Movement,ODM,2926,Elected,Orange Democratic Movement
-037,Kakamega,204,Mumias West,1021,Mumias North,,,,,,Election postponed,-
+037,Kakamega,204,Mumias West,1021,Mumias North,Muchelule,Yassin Waluchio,Kenya African National Union,KANU,1525,Elected,Kenya African National Union
 037,Kakamega,204,Mumias West,1022,Etenje,Obwakah,Eddie Makokha,Kenya African National Union,KANU,2547,Elected,Kenya African National Union
 037,Kakamega,204,Mumias West,1023,Musanda,Omusula,Joseph Omusinde,Orange Democratic Movement,ODM,4093,Elected,Orange Democratic Movement
 037,Kakamega,205,Mumias East,1024,Lusheya/Lubinu,Anzetse,Timothy Mayabi,Orange Democratic Movement,ODM,3702,Elected,Orange Democratic Movement
@@ -1172,7 +1172,7 @@
 041,Siaya,235,Gem,1171,Central Gem,Anyango,Sylas Madingu,Orange Democratic Movement,ODM,7337,Elected,Orange Democratic Movement
 041,Siaya,235,Gem,1172,Yala Township,Onyango,William Kinyanyi,Orange Democratic Movement,ODM,6824,Elected,Orange Democratic Movement
 041,Siaya,235,Gem,1173,East Gem,Ochieng,Seth Baraka,Orange Democratic Movement,ODM,4107,Elected,Orange Democratic Movement
-041,Siaya,235,Gem,1174,South Gem,,,,,,Election postponed,-
+041,Siaya,235,Gem,1174,South Gem,Obiero,Brian Chieng’ Anyango,Independent,IND,3469,Elected,Independent
 041,Siaya,236,Bondo,1175,West Yimbo,Angule,Simon Otieno,Independent,IND,5552,Elected,Independent
 041,Siaya,236,Bondo,1176,Central Sakwa,Otieno,Joseph Bismark Olang’o,Orange Democratic Movement,ODM,5848,Elected,Orange Democratic Movement
 041,Siaya,236,Bondo,1177,South Sakwa,Achieng,Eunice Rahel,Orange Democratic Movement,ODM,6554,Elected,Orange Democratic Movement
@@ -1405,7 +1405,7 @@
 047,Nairobi City,281,Ruaraka,1404,Lucky Summer,Ochola,Victor Omondi,Orange Democratic Movement,ODM,5907,Elected,Orange Democratic Movement
 047,Nairobi City,281,Ruaraka,1405,Korogocho,Onyango,Absalom Odhiambo,Orange Democratic Movement,ODM,4685,Elected,Orange Democratic Movement
 047,Nairobi City,282,Embakasi South,1406,Imara Daima,Nyangicha,Evans Okaru,Orange Democratic Movement,ODM,6594,Elected,Orange Democratic Movement
-047,Nairobi City,282,Embakasi South,1407,Kwa Njenga,,,,,,Election postponed,-
+047,Nairobi City,282,Embakasi South,1407,Kwa Njenga,Kimondo,Francis Kiragu,Independent,IND,2098,Elected,Independent
 047,Nairobi City,282,Embakasi South,1408,Kwa Reuben,Mande,Scolastica Muthoni,Wiper Democratic Movement,WDM,5510,Elected,Wiper Democratic Movement
 047,Nairobi City,282,Embakasi South,1409,Pipeline,Maithya,Musango,Wiper Democratic Movement,WDM,7159,Elected,Wiper Democratic Movement
 047,Nairobi City,282,Embakasi South,1410,Kware,Kitema,Moses Mutinda,Wiper Democratic Movement,WDM,6023,Elected,Wiper Democratic Movement
@@ -1422,7 +1422,7 @@
 047,Nairobi City,285,Embakasi East,1421,Upper Savannah,Omung’ala,Angila Stazo Elijah,Orange Democratic Movement,ODM,6675,Elected,Orange Democratic Movement
 047,Nairobi City,285,Embakasi East,1422,Lower Savannah,Odhiambo,Magoba David,Orange Democratic Movement,ODM,6818,Elected,Orange Democaratic Movement
 047,Nairobi City,285,Embakasi East,1423,Embakasi,Billy,Nyantika Ricardo,Orange Democratic Movement,ODM,12877,Elected,Orange Democratic Movement
-047,Nairobi City,285,Embakasi East,1424,Utawala Ward,,,,,,Election postponed,-
+047,Nairobi City,285,Embakasi East,1424,Utawala Ward,Karani,Patrick,Jubilee Party,JP,1109,Elected,Jubilee Party
 047,Nairobi City,285,Embakasi East,1425,Mihango,Muiruri,Kiguathi Kados Paul,Jubilee Party,JP,7103,Elected,Jubilee Party
 047,Nairobi City,286,Embakasi West,1426,Umoja 1,Macharia,Kevin Mark Mugambi,United Democratic Alliance,UDA,10082,Elected,United Demorcratic Alliance
 047,Nairobi City,286,Embakasi West,1427,Umoja 2,Machanje,Namunyu Shadrack,Orange Democratic Movement,ODM,12829,Elected,Orange Democratic Movement
