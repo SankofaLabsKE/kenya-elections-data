@@ -14,7 +14,7 @@ original_format: "PDF"            # PDF | Excel | CSV | HTML | scanned image
 processing:                    # plain-language list of what you did
   - ""
 transformations_script: ""     # path, e.g. scripts/clean_2022_presidential.py
-checksum_sha256: "678e8f6997d67f633438dd4f58afda5fe885dcc3341b2fcfbc88670e7602996f"            # sha256sum <datafile>
+checksum_sha256: "8a9ae32bd3c3488de8b173db74a382df84c814e3e376422b3ed64560c143a0b3"            # sha256sum <datafile>
 known_issues: ""               # gaps, rounding, missing rows, doubts
 contributor: "@aiden-riddler"                # GitHub handle
 date_contributed: 2026-12-17
