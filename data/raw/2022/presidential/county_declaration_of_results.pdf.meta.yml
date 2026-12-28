@@ -1,0 +1,20 @@
+title: "2022 presidential declaration of results by county"
+election_year: 2022
+election_type: presidential
+geographic_level: county
+boundary_version: "2013-onwards (47 counties, 290 constituencies)"
+status: final
+source:
+  name: "IEBC"
+  document: "Declaration of Results for the Election of President of the Republic of Kenya at the National Tallying Centre, 15 August 2022"
+  url: "https://www.iebc.or.ke/uploads/resources/QLTlLJx0Vr.pdf"
+  accessed_on: 2026-12-28
+  source_license: "unknown"
+original_format: "PDF"
+processing:
+  - "None: file as downloaded"
+transformations_script: "scripts/clean_2022_presidential.py"
+checksum_sha256: "7c9fd9b760be9c89e772b51c370a0a2a350b4e0c4f976cb24a04735bebf556a9"
+known_issues: "The printed valid votes exceed the sum of candidate votes by 10 in Kilifi and 100 in West Pokot, which explains the 110-vote gap in the printed national total (14,213,137 against 14,213,027)."
+contributor: "@0xbrayo"
+date_contributed: 2026-12-28
