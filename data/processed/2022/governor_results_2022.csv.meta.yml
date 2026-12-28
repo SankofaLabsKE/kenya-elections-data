@@ -12,9 +12,9 @@ source:
   source_license: ""           # "public record", "CC BY", or "unknown"
 original_format: "PDF"            # PDF | Excel | CSV | HTML | scanned image
 processing:                    # plain-language list of what you did
-  - ""
-transformations_script: ""     # path, e.g. scripts/clean_2022_presidential.py
+  - "Rows checked against the gazette tables; corrections applied by scripts/fix_2022_results.py"
+transformations_script: "scripts/fix_2022_results.py"     # path, e.g. scripts/clean_2022_presidential.py
 checksum_sha256: "38a74a462b5f96c1279c35d3006e9840be21a5dd28972d102c699805a70050bf"            # sha256sum <datafile>
-known_issues: ""               # gaps, rounding, missing rows, doubts
+known_issues: "Mombasa and Kakamega voted on 29 August 2022, not 9 August; results are from Gazette Notice 10535 of 6 September 2022. Winners only: losing candidates, turnout and rejected ballots are not included."               # gaps, rounding, missing rows, doubts
 contributor: "@aiden-riddler"                # GitHub handle
 date_contributed: 2026-12-17

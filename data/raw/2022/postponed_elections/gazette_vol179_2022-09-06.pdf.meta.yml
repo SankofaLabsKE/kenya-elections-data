@@ -1,0 +1,20 @@
+title: "2022 corrigenda and persons elected in the postponed elections of 29 August 2022"
+election_year: 2022
+election_type: governor | national_assembly | mca
+geographic_level: county | constituency | ward
+boundary_version: "2013-onwards"
+status: gazetted
+source:
+  name: "IEBC"
+  document: "Kenya Gazette Vol. CXXIV No. 179, 6 September 2022, Gazette Notices 10533, 10534 and 10535"
+  url: "https://www.iebc.or.ke/uploads/resources/jx75CDXcFm.pdf"
+  accessed_on: 2026-12-28
+  source_license: "unknown"
+original_format: "PDF"
+processing:
+  - "None, file is as published"
+transformations_script: ""
+checksum_sha256: "d7003952fc1e561383d9865eef1e09f54a46d517e5d918c7c76c251f94686d7c"
+known_issues: "Notice 10535 lists Kwa Njenga ward (1407) under Embakasi East (285); Gazette Notice 9948 places it in Embakasi South (282)."
+contributor: "@0xbrayo"
+date_contributed: 2026-12-28
