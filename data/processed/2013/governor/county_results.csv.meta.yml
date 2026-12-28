@@ -1,0 +1,20 @@
+title: "2013 Governor Results by County"
+election_year: 2013
+election_type: governor
+geographic_level: county
+boundary_version: "2013-onwards (47 counties, 290 constituencies)"
+status: final
+source:
+  name: "IEBC"
+  document: "4th March 2013 General Election: Election Data, section 10 (PDF pages 232-243)"
+  url: "https://www.iebc.or.ke/uploads/resources/EIqEo3LuiB.pdf"
+  accessed_on: 2026-12-27
+  source_license: "unknown"
+original_format: "PDF"
+processing:
+  - "Extracted all candidate rows with pdfplumber and checked county totals; county names re-cased; votes stored as integers; blank county code or name filled from the row above"
+transformations_script: "scripts/clean_2013_governor.py"
+checksum_sha256: "79f38d282e2bdf129563024b18e47507645b28b0d2f8d3dcd63796637317227f"
+known_issues: "Uasin Gishu candidate rows add to 281,594 but the report prints 281,585; rows kept as printed, so the national sum is 12,162,742 against a printed 12,162,733. Names and parties as printed. Winners not yet cross-checked against the Gazette notice."
+contributor: "https://github.com/kevingtonee"
+date_contributed: 2026-12-28
