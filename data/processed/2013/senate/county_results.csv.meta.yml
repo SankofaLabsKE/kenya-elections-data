@@ -1,0 +1,20 @@
+title: "2013 Senate Results by County"
+election_year: 2013
+election_type: senate
+geographic_level: county
+boundary_version: "2013-onwards (47 counties, 290 constituencies)"
+status: final
+source:
+  name: "IEBC"
+  document: "4th March 2013 General Election: Election Data, section 9 (PDF pages 215-230)"
+  url: "https://www.iebc.or.ke/uploads/resources/EIqEo3LuiB.pdf"
+  accessed_on:  2026-12-28
+  source_license: "unknown"
+original_format: "PDF"
+processing:
+  - "Extracted all candidate rows with pdfplumber; each county total and the national total checked against the report; county names re-cased; votes stored as integers"
+transformations_script: "scripts/clean_2013_senate.py"
+checksum_sha256: "405be6f1dddec89455d4f007241a6fa8f49a21e2489f284925f5620ca8df7e1b"
+known_issues: "Candidate names and parties are as printed, including inconsistent party spellings (e.g. FORD K / FORD-K, NATIONA VISION PARTY). Surnames are not split out. Winners not yet cross-checked against the Gazette notice."
+contributor: "https://github.com/kevingtonee"
+date_contributed: 2026-12-28
